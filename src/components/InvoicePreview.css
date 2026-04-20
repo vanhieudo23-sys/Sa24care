@@ -1,0 +1,160 @@
+.invoice-document {
+  background-color: white;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+  color: #000;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40mm;
+}
+
+.company-info h2 { font-size: 1.4rem; margin-bottom: 5px; }
+.company-info p { font-size: 0.85rem; line-height: 1.3; }
+
+.recipient-info { text-align: left; margin-top: 20mm; }
+.recipient-info p { font-size: 0.95rem; line-height: 1.4; }
+
+.invoice-meta {
+  margin-bottom: 10mm;
+}
+
+.invoice-title {
+  display: inline-block;
+  border: 1px solid #000;
+  padding: 4px 15px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.invoice-date { font-size: 0.85rem; }
+
+.invoice-items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20mm;
+}
+
+.invoice-items-table th {
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+  padding: 8px 4px;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.invoice-items-table td {
+  padding: 10px 4px;
+  font-size: 0.85rem;
+  vertical-align: top;
+}
+
+.text-right { text-align: right !important; }
+
+.total-row td {
+  border-top: 1px solid #000;
+  border-bottom: 2px solid #000;
+}
+
+.payment-terms { font-size: 0.85rem; margin-top: 10mm; line-height: 1.4; }
+
+/* QR SECTION */
+.qr-invoice-section {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 105mm;
+  background-color: white;
+}
+
+.scissors-line {
+  font-size: 0.7rem;
+  color: #000;
+  margin-bottom: 5mm;
+  padding-left: 5mm;
+}
+
+.qr-container {
+  display: grid;
+  grid-template-columns: 62mm 1fr;
+  height: 100%;
+  padding: 0 5mm;
+}
+
+.qr-receipt {
+  border-right: 1px solid #000;
+  padding-right: 5mm;
+}
+
+.qr-receipt h4, .payment-left-col h4 { font-size: 0.8rem; margin-bottom: 5mm; font-weight: 700; }
+
+.qr-block { margin-bottom: 4mm; }
+.qr-block span { display: block; font-size: 0.65rem; font-weight: 700; margin-bottom: 1mm; }
+.qr-block strong { display: block; font-size: 0.75rem; margin-bottom: 1mm; }
+.qr-block p { font-size: 0.75rem; line-height: 1.2; }
+
+.qr-amount-row { display: flex; gap: 5mm; margin-top: 10mm; }
+.qr-amount-row span { font-size: 0.6rem; display: block; margin-bottom: 1mm; }
+.qr-amount-row strong { font-size: 0.85rem; }
+
+.depot-point { font-size: 0.6rem; text-align: right; margin-top: 10mm; }
+
+.qr-payment-main {
+  display: grid;
+  grid-template-columns: 46mm 1fr;
+  padding-left: 5mm;
+}
+
+.qr-code-placeholder {
+  width: 46mm;
+  height: 46mm;
+  border: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.qr-border { width: 40mm; height: 40mm; background-color: #000; position: relative; }
+.qr-swiss-cross {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 7mm;
+  height: 7mm;
+  background-color: #000;
+  border: 1px solid #fff;
+}
+/* Visual cross inside */
+.qr-swiss-cross::after {
+  content: '+';
+  color: white;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+.qr-amount-row.large { margin-top: 25mm; }
+
+@media print {
+  body * { visibility: hidden; }
+  .invoice-document, .invoice-document * { visibility: visible; }
+  .invoice-document {
+    position: absolute;
+    left: 0;
+    top: 0;
+    box-shadow: none;
+    padding: 0;
+  }
+}

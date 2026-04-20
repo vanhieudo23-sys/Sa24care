@@ -1,0 +1,1175 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  password  String
+  name      String
+  role      String // ADMIN, NURSE, HR, ACCOUNTANT
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  approvedAbsences AbsenceRequest[]
+  aiHealthReports  AIHealthReport[]
+  auditLogs        AuditLog[]
+  companyDocuments CompanyDocument[]
+}
+
+model Patient {
+  id              String   @id @default(uuid())
+  firstName       String
+  lastName        String
+  dob             DateTime?
+  gender          String?
+  address         String?
+  phone           String?
+  email           String?
+  insuranceName   String?
+  insuranceNumber String?
+  status          String   @default("ACTIVE") // ACTIVE, INACTIVE, HOSPITALIZED
+
+  medications     Medication[]
+  observations    Observation[]
+  vitalSigns      VitalSign[]
+  invoices        Invoice[]
+  daycareVisits   DaycareAttendance[]
+  aiHealthReports AIHealthReport[]
+  appointments    Appointment[]
+  avancesArgent   AvanceArgentPatient[]
+  careContracts   CareContract[]
+  planOPASPatient PlanOPASPatient[]     @relation("PatientPlanOPAS")
+  planNettoyage   PlanNettoyage[]       @relation("PatientPlanNettoyage")
+
+  createdAt           DateTime              @default(now())
+  updatedAt           DateTime              @updatedAt
+  ClinicalObservation ClinicalObservation[]
+  Dette               Dette[]
+}
+
+model Staff {
+  id           String   @id @default(uuid())
+  firstName    String
+  lastName     String
+  role         String
+  contractType String? // CDI, CDD
+  entryDate    DateTime? @default(now())
+  status       String   @default("ACTIVE")
+  bankInfo     String?
+
+  shifts               Shift[]
+  absences             AbsenceRequest[]
+  appointments         Appointment[]
+  availabilities       Availability[]
+  avancesArgent        AvanceArgentPatient[]
+  chomageDeclarations  ChomageDeclaration[]
+  clinicalObservations ClinicalObservation[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Tour {
+  id        String  @id @default(uuid())
+  name      String
+  startTime String
+  endTime   String
+  area      String?
+
+  shifts Shift[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Shift {
+  id      String   @id @default(uuid())
+  date    DateTime
+  staffId String
+  tourId  String
+
+  staff Staff @relation(fields: [staffId], references: [id])
+  tour  Tour  @relation(fields: [tourId], references: [id])
+
+  createdAt DateTime @default(now())
+}
+
+model Medication {
+  id        String  @id @default(uuid())
+  name      String
+  dosage    String // e.g. "1-0-1-0"
+  notes     String?
+  patientId String
+  patient   Patient @relation(fields: [patientId], references: [id])
+
+  createdAt DateTime @default(now())
+}
+
+model Observation {
+  id        String   @id @default(uuid())
+  content   String
+  author    String
+  date      DateTime @default(now())
+  patientId String
+  patient   Patient  @relation(fields: [patientId], references: [id])
+}
+
+model VitalSign {
+  id        String   @id @default(uuid())
+  type      String // BP, PULSE, TEMP
+  value     String
+  date      DateTime @default(now())
+  patientId String
+  patient   Patient  @relation(fields: [patientId], references: [id])
+}
+
+model Invoice {
+  id          String   @id @default(uuid())
+  invoiceNum  String   @unique
+  date        DateTime @default(now())
+  periodStart DateTime
+  periodEnd   DateTime
+  amount      Float
+  status      String   @default("PENDING") // PENDING, PAID, OVERDUE
+  type        String // PRIVATE, LAMAL
+
+  patientId String
+  patient   Patient @relation(fields: [patientId], references: [id])
+}
+
+model DaycareAttendance {
+  id        String   @id @default(uuid())
+  date      DateTime
+  meal      Boolean  @default(false)
+  patientId String
+  patient   Patient  @relation(fields: [patientId], references: [id])
+}
+
+model AbsenceRequest {
+  id                    String    @id @default(uuid())
+  employeeId            String
+  employee              Staff     @relation(fields: [employeeId], references: [id])
+  startDate             DateTime
+  endDate               DateTime
+  absenceType           String // vacation, sick_leave, personal, unpaid, maternity, other
+  reason                String?
+  status                String    @default("pending") // pending, approved, rejected, cancelled
+  approvedById          String?
+  approvedBy            User?     @relation(fields: [approvedById], references: [id])
+  approvalDate          DateTime?
+  rejectionReason       String?
+  medicalCertificateUrl String?
+  daysCount             Float?
+  notes                 String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AccountChart {
+  id            String  @id @default(uuid())
+  accountNumber String  @unique
+  name          String
+  type          String // actif, passif, produit, charge, salaire, amortissement
+  class         String? // 1, 2, 3, 4, 5, 6, 7, 8, 9
+  isActive      Boolean @default(true)
+  description   String?
+  normalBalance String? // debit, credit
+  parentNumber  String?
+  segment       String  @default("tous") // spitex, foyer_jour, commun, tous
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AlertTrigger {
+  id          String  @id @default(uuid())
+  name        String
+  description String?
+  triggerType String // prestation_cancelled, urgent_observation, planning_change, employee_delay, patient_alert, medication_reminder, vital_signs_alert, task_overdue, custom
+  conditions  String? // JSON stringified object
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AllocationConfig {
+  id                     String  @id @default(uuid())
+  canton                 String // Code canton (2 lettres) ou 'CH'
+  annee                  Int
+  montantEnfantMoins16   Float
+  montantEnfantFormation Float
+  notes                  String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Appointment {
+  id                 String    @id @default(uuid())
+  patientId          String
+  patient            Patient   @relation(fields: [patientId], references: [id])
+  employeeId         String
+  employee           Staff     @relation(fields: [employeeId], references: [id])
+  title              String
+  description        String?
+  appointmentType    String // soin, visite, evaluation, urgence, suivi, consultation
+  date               DateTime
+  startTime          String
+  endTime            String?
+  durationMinutes    Int?
+  location           String?
+  status             String    @default("scheduled") // scheduled, confirmed, in_progress, completed, cancelled, missed
+  priority           String    @default("normal") // low, normal, high, urgent
+  recurring          Boolean   @default(false)
+  recurringPattern   String? // JSON string
+  reminderSent       Boolean   @default(false)
+  reminderSentDate   DateTime?
+  notes              String?
+  cancellationReason String?
+  cancelledBy        String?
+  cancelledDate      DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Assurance {
+  id            String  @id @default(uuid())
+  nom           String
+  adresse       String?
+  codePostal    String?
+  ville         String?
+  telephone     String?
+  email         String?
+  siteWeb       String?
+  gln           String?
+  rcc           String?
+  typeAssurance String  @default("LAMal") // LAMal, LAA, LCA, LAI, LAM
+  notes         String?
+  isActive      Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AuditLog {
+  id         String  @id @default(uuid())
+  userId     String
+  user       User    @relation(fields: [userId], references: [id])
+  action     String
+  entityType String
+  entityId   String?
+  changes    String? // JSON stringified
+  oldValue   String?
+  newValue   String?
+  ipAddress  String?
+  userAgent  String?
+  status     String? // success, failure
+
+  createdAt DateTime @default(now())
+}
+
+model Availability {
+  id         String   @id @default(uuid())
+  employeeId String
+  employee   Staff    @relation(fields: [employeeId], references: [id])
+  date       DateTime
+  startTime  String?
+  endTime    String?
+  reason     String?
+  isFullDay  Boolean  @default(false)
+  type       String   @default("I") // C, M, A, Ma, Mi, Ec, Mat, D, I, V, T, C/T, T/C
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AvanceArgentPatient {
+  id             String   @id @default(uuid())
+  employeeId     String
+  employee       Staff    @relation(fields: [employeeId], references: [id])
+  patientId      String
+  patient        Patient  @relation(fields: [patientId], references: [id])
+  date           DateTime
+  categorie      String // achats_alimentaires, produits_hygiene, cafe, sortie, autres
+  montant        Float
+  ticketPhotoUrl String?
+  commentaires   String?
+  status         String   @default("en_attente") // en_attente, rembourse, valide
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model BankingInfo {
+  id            String  @id @default(uuid())
+  companyName   String
+  companyType   String // foyer_jour, soins_accompagnement
+  iban          String?
+  qrIban        String?
+  bic           String?
+  accountNumber String?
+  address       String?
+  postalCode    String?
+  city          String?
+  phone         String?
+  email         String?
+  isActive      Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Budget {
+  id             String  @id @default(uuid())
+  year           Int
+  month          String? // YYYY-MM
+  segment        String  @default("global") // spitex, foyer_jour, commun, global
+  category       String
+  accountNumber  String?
+  label          String?
+  type           String  @default("expense") // income, expense
+  budgetedAmount Float
+  notes          String?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AIHealthReport {
+  id              String  @id @default(uuid())
+  patientId       String
+  patient         Patient @relation(fields: [patientId], references: [id])
+  generatedById   String?
+  generatedBy     User?   @relation(fields: [generatedById], references: [id])
+  reportType      String // health_summary, medication_analysis, vital_signs_trend, care_plan, risk_assessment
+  content         String
+  summary         String?
+  recommendations String? // JSON stringified array
+  confidenceScore Float?
+  isShared        Boolean @default(false)
+  sharedWith      String? // JSON stringified array
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AlertRule {
+  id               String  @id @default(uuid())
+  name             String
+  description      String?
+  type             String // urgent_visit, low_stock, pending_invoice, prestation_unvalidated, patient_alert, absence_request, hospitalization, falls, custom
+  triggerCondition String? // JSON stringified object
+  isActive         Boolean @default(true)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model CantonHoliday {
+  id        String   @id @default(uuid())
+  date      DateTime
+  name      String
+  canton    String // Code canton (ex: GE, VD, VS) ou 'CH'
+  isFederal Boolean  @default(false)
+  year      Int
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model CareContract {
+  id            String    @id @default(uuid())
+  patientId     String
+  patient       Patient   @relation(fields: [patientId], references: [id])
+  contractType  String // soins, menage, soins_et_menage
+  startDate     DateTime
+  endDate       DateTime?
+  hoursPerWeek  Float?
+  hourlyRate    Float?
+  customContent String?
+  status        String    @default("active") // active, expired, cancelled
+  signedDate    DateTime?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Caregiver {
+  id              String  @id @default(uuid())
+  fullName        String
+  email           String?
+  phone           String?
+  address         String?
+  type            String  @default("independent") // independent, external_agency, volunteer
+  status          String  @default("active") // active, inactive, on_hold
+  competences     String? // JSON array
+  specializations String? // JSON array
+  languages       String? // JSON array
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ChomageDeclaration {
+  id                String    @id @default(uuid())
+  employeeId        String
+  employee          Staff     @relation(fields: [employeeId], references: [id])
+  avsNumber         String?
+  dateOfBirth       DateTime?
+  maritalStatus     String?
+  address           String?
+  activityExercised String?
+  month             String?
+  year              Int?
+  calendarDays      String? // JSON array
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ClinicalObservation {
+  id           String   @id @default(uuid())
+  patientId    String
+  patient      Patient  @relation(fields: [patientId], references: [id])
+  observedById String
+  observedBy   Staff    @relation(fields: [observedById], references: [id])
+  date         DateTime
+  category     String // general, pain, mobility, nutrition, hygiene, mental_state, skin, other
+  observation  String
+  severity     String   @default("normal") // normal, attention, urgent
+  attachments  String? // JSON array
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model CompanyDocument {
+  id           String   @id @default(uuid())
+  title        String
+  category     String // politique_interne, modele_contrat, guide_procedure, formulaire_administratif, allocation_familiale, formulaire_chomage, formation, securite, qualite, autre
+  description  String?
+  fileUrl      String?
+  fileName     String?
+  fileSize     Float?
+  fileType     String?
+  uploadedById String?
+  uploadedBy   User?    @relation(fields: [uploadedById], references: [id])
+  uploadDate   DateTime @default(now())
+  visibleTo    String   @default("all") // all, admin_only, specific_roles
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model CompanyIdentity {
+  id                 String  @id @default(uuid())
+  companyName        String
+  logoUrl            String?
+  address            String?
+  postalCode         String?
+  city               String?
+  phone              String?
+  email              String?
+  website            String?
+  registrationNumber String?
+  headerColor        String  @default("#1E3A5F")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model ContractTemplate {
+  id           String  @id @default(uuid())
+  name         String
+  positionType String // direction, direction_des_soins, infirmiere, assc, aide_soignante, ase, apprenti, general
+  contractType String  @default("all") // cdi, cdd, stage, temporaire, all
+  content      String
+  clauses      String? // JSON array
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model Dette {
+  id             String    @id @default(uuid())
+  patientId      String
+  patient        Patient   @relation(fields: [patientId], references: [id])
+  description    String?
+  montantInitial Float
+  tauxInteret    Float     @default(0)
+  dateDebut      DateTime
+  dateEcheance   DateTime?
+  remboursements String? // JSON array
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model PrestationOPAS {
+  id                  String  @id @default(uuid())
+  code                String
+  intitule            String
+  typeLamalCategorie  String // A, B, C, N
+  quantiteParPeriode  Float?
+  typePeriode         String? // jour, semaine, mois
+  dureeMinutesEstimee Int?
+  remarques           String?
+}
+
+model PrestationOPASTemplate {
+  id                  String  @id @default(uuid())
+  name                String
+  description         String?
+  prestationOpasId    String
+  codePrestation      String
+  intitulePrestation  String
+  typeLamalCategorie  String
+  quantiteParPeriode  Float?
+  typePeriode         String?
+  dureeMinutesEstimee Int?
+}
+
+model RecurringPrestationTemplate {
+  id                   String    @id @default(uuid())
+  templateName         String
+  employeeId           String
+  employeeName         String?
+  patientId            String
+  patientName          String?
+  prestationType       String
+  startTime            String?
+  endTime              String?
+  durationMinutes      Int?
+  notes                String?
+  requiredSkills       String? // JSON
+  recurrenceType       String // weekly, monthly
+  recurrenceDaysOfWeek String? // JSON [1,3,5]
+  recurrenceDayOfMonth Int?
+  recurrenceStartDate  DateTime?
+  recurrenceEndDate    DateTime?
+  confidenceScore      Float     @default(1.0)
+  sourceMonth          String?
+  occurrencesFound     Int?
+}
+
+model PlanOPASPatient {
+  id              String   @id @default(uuid())
+  patientId       String
+  patient         Patient  @relation("PatientPlanOPAS", fields: [patientId], references: [id])
+  dateDebut       DateTime
+  dateFin         DateTime
+  prescripteurId  String?
+  prescripteurNom String?
+  status          String   @default("brouillon") // brouillon, actif, termine, annule
+  documentUrl     String?
+  prestations     String? // JSON
+}
+
+model PlanNettoyage {
+  id                 String  @id @default(uuid())
+  patientId          String
+  patient            Patient @relation("PatientPlanNettoyage", fields: [patientId], references: [id])
+  frequence          String // quotidienne, hebdomadaire, bi_mensuelle, mensuelle
+  jours              String? // JSON
+  taches             String? // JSON
+  produitsFournisPar String  @default("patient") // patient, spitex
+  notes              String?
+}
+
+model PersonalDataForm {
+  id               String   @id @default(uuid())
+  employeeId       String
+  employeeName     String?
+  dateSubmitted    DateTime @default(now())
+  status           String   @default("submitted") // submitted, reviewed, validated
+  personalInfo     String? // JSON
+  contactInfo      String? // JSON
+  bankInfo         String? // JSON
+  emergencyContact String? // JSON
+  ahvNumber        String?
+  civilStatus      String?
+  childrenCount    Int      @default(0)
+  documents        String? // JSON
+}
+
+model PolicyAcknowledgement {
+  id             String   @id @default(uuid())
+  employeeId     String
+  employeeName   String?
+  policyId       String
+  policyName     String
+  version        String
+  acknowledgedAt DateTime @default(now())
+  signatureType  String   @default("digital") // digital, written
+  ipAddress      String?
+}
+
+model Role {
+  id          String  @id @default(uuid())
+  name        String  @unique
+  description String?
+  permissions String? // JSON
+}
+
+model SalarySlip {
+  id           String    @id @default(uuid())
+  employeeId   String
+  employeeName String?
+  periodMonth  String
+  periodStart  DateTime
+  periodEnd    DateTime
+  salaryBase   Float
+  hoursWorked  Float
+  grossSalary  Float
+  deductions   String? // JSON
+  allowances   String? // JSON
+  netSalary    Float
+  status       String    @default("draft") // draft, generated, sent, paid
+  pdfUrl       String?
+  sentDate     DateTime?
+  paymentDate  DateTime?
+}
+
+model PatientMessage {
+  id         String    @id @default(uuid())
+  patientId  String
+  senderId   String
+  senderType String // patient, employee, system
+  content    String
+  isRead     Boolean   @default(false)
+  readAt     DateTime?
+  createdAt  DateTime  @default(now())
+}
+
+model PatientNotification {
+  id        String   @id @default(uuid())
+  patientId String
+  title     String
+  message   String
+  type      String
+  actionUrl String?
+  isRead    Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model PatientNotificationPreference {
+  id        String  @id @default(uuid())
+  patientId String  @unique
+  email     Boolean @default(true)
+  sms       Boolean @default(false)
+  push      Boolean @default(true)
+  types     String? // JSON
+}
+
+model PatientPortalToken {
+  id        String   @id @default(uuid())
+  patientId String
+  token     String   @unique
+  expiresAt DateTime
+  isUsed    Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model PharmacyMessage {
+  id            String   @id @default(uuid())
+  pharmacyEmail String
+  subject       String
+  content       String
+  patientId     String?
+  status        String   @default("sent")
+  createdAt     DateTime @default(now())
+}
+
+model ScheduledMessage {
+  id            String   @id @default(uuid())
+  senderId      String
+  senderName    String?
+  recipientId   String?
+  groupId       String?
+  content       String
+  scheduledDate DateTime
+  sendCondition String   @default("at_time")
+  status        String   @default("pending") // pending, sent, cancelled, failed
+  createdAt     DateTime @default(now())
+}
+
+model SecureDocument {
+  id                   String   @id @default(uuid())
+  title                String
+  description          String?
+  fileUrl              String
+  fileType             String
+  fileSize             Float
+  category             String
+  patientId            String?
+  uploadedBy           String
+  confidentialityLevel String   @default("normal") // normal, strict, confidential
+  allowedRoles         String? // JSON
+  allowedUsers         String? // JSON
+  createdAt            DateTime @default(now())
+}
+
+model PrestationAuditLog {
+  id               String   @id @default(uuid())
+  prestationId     String
+  modifiedBy       String
+  modifiedByName   String?
+  modificationType String // create, update, cancel, status_change
+  previousData     String? // JSON
+  newData          String? // JSON
+  reason           String?
+  createdAt        DateTime @default(now())
+}
+
+model PrestationConflict {
+  id                      String    @id @default(uuid())
+  prestationId            String
+  conflictType            String // employee_overlap, patient_overlap, off_hours, skill_missing
+  description             String
+  severity                String    @default("medium") // low, medium, high, critical
+  conflictingPrestationId String?
+  isResolved              Boolean   @default(false)
+  resolvedBy              String?
+  resolvedAt              DateTime?
+  resolutionNotes         String?
+  createdAt               DateTime  @default(now())
+}
+
+model ReminderConfig {
+  id            String  @id @default(uuid())
+  reminderType  String  @default("prestation") // prestation, task, medication
+  minutesBefore Int
+  enabled       Boolean @default(true)
+  sendInApp     Boolean @default(true)
+  sendEmail     Boolean @default(false)
+  priority      String  @default("normal")
+}
+
+model Restock {
+  id             String    @id @default(uuid())
+  stockId        String
+  stockName      String?
+  quantityAdded  Float
+  quantityBefore Float
+  quantityAfter  Float
+  cost           Float?
+  supplier       String?
+  orderDate      DateTime?
+  receivedDate   DateTime?
+  receivedBy     String?
+  notes          String?
+  createdAt      DateTime  @default(now())
+}
+
+model Permission {
+  id          String  @id @default(uuid())
+  name        String  @unique
+  description String?
+  resource    String
+  action      String
+}
+
+model SocialDeclaration {
+  id                    String    @id @default(uuid())
+  employeeId            String
+  employeeName          String?
+  declarationType       String
+  recipient             String
+  recipientReference    String?
+  declarationDate       DateTime
+  effectiveDate         DateTime?
+  status                String    @default("a_faire")
+  priority              String    @default("normale")
+  data                  String? // JSON
+  documentUrl           String?
+  confirmationReference String?
+  confirmationDate      DateTime?
+  submittedById         String?
+  notes                 String?
+  rejectionReason       String?
+  amountChf             Float?
+  createdAt             DateTime  @default(now())
+}
+
+model StatistiqueOFS {
+  id                    String   @id @default(uuid())
+  annee                 Int
+  periode               String
+  nombreClientsActifs   Int?
+  nombreNouveauxClients Int?
+  nombreInterventions   Int?
+  totalMinA             Float?
+  totalMinB             Float?
+  totalMinC             Float?
+  soinsLamalTotalChf    Float?
+  aideMenagereTotalChf  Float?
+  participationChf      Float?
+  subventionChf         Float?
+  donneesGroupesAge     String? // JSON
+  notes                 String?
+  createdAt             DateTime @default(now())
+}
+
+model Stock {
+  id               String    @id @default(uuid())
+  name             String
+  limaCode         String?
+  limaDescription  String?
+  category         String    @default("consommable_soin")
+  isLima           Boolean   @default(false)
+  currentQuantity  Float     @default(0)
+  unit             String
+  minimumThreshold Float
+  alertThreshold   Float?
+  reorderQuantity  Float?
+  unitCost         Float?
+  limaTariff       Float?
+  supplier         String?
+  supplierContact  String?
+  supplierRef      String?
+  location         String?
+  expiryDate       DateTime?
+  batchNumber      String?
+  status           String    @default("in_stock")
+  lastRestockDate  DateTime?
+  alertSent        Boolean   @default(false)
+  alertSentDate    DateTime?
+  notes            String?
+  imageUrl         String?
+}
+
+model StockMovement {
+  id             String   @id @default(uuid())
+  stockId        String
+  stockName      String?
+  movementType   String
+  quantity       Float
+  quantityBefore Float?
+  quantityAfter  Float?
+  reason         String?
+  patientId      String?
+  patientName    String?
+  employeeId     String?
+  employeeName   String?
+  unitCost       Float?
+  totalCost      Float?
+  supplier       String?
+  orderRef       String?
+  date           DateTime
+  notes          String?
+}
+
+model Supplier {
+  id               String  @id @default(uuid())
+  name             String
+  type             String  @default("supplier")
+  category         String  @default("autre")
+  address          String?
+  postalCode       String?
+  city             String?
+  country          String  @default("Suisse")
+  phone            String?
+  email            String?
+  website          String?
+  iban             String?
+  bic              String?
+  tvaNumber        String?
+  paymentTermsDays Int     @default(30)
+  defaultAccount   String?
+  creditLimit      Float?
+  balanceDue       Float   @default(0)
+  notes            String?
+  isActive         Boolean @default(true)
+}
+
+model SupplyOrder {
+  id                     String    @id @default(uuid())
+  patientId              String
+  patientName            String?
+  orderDate              DateTime  @default(now())
+  deliveryDateRequested  DateTime
+  orderedByEmployeeId    String
+  orderedByEmployeeName  String?
+  status                 String    @default("draft")
+  pharmacyEmail          String    @default("soins@sa24.ch")
+  pharmacyEmailSentDate  DateTime?
+  receptionDate          DateTime?
+  receptionNotes         String?
+  receivedByEmployeeId   String?
+  receivedByEmployeeName String?
+  pharmacyResponse       String?
+  notes                  String?
+  aiReformulatedNotes    String?
+  documentsUrls          String? // JSON
+}
+
+model SupplyOrderItem {
+  id            String  @id @default(uuid())
+  supplyOrderId String
+  productName   String
+  productType   String
+  quantity      Float
+  unit          String
+  comments      String?
+}
+
+model Tariff {
+  id            String    @id @default(uuid())
+  name          String
+  code          String
+  type          String
+  category      String
+  value         Float
+  description   String?
+  isActive      Boolean   @default(true)
+  effectiveDate DateTime?
+  endDate       DateTime?
+}
+
+model Task {
+  id                 String    @id @default(uuid())
+  title              String
+  description        String?
+  assignedTo         String
+  assignedToName     String?
+  patientId          String?
+  patientName        String?
+  dueDate            DateTime?
+  priority           String    @default("medium")
+  status             String    @default("pending")
+  type               String    @default("other")
+  requiredSkills     String? // JSON
+  notes              String? // JSON
+  completedDate      DateTime?
+  progressPercentage Float     @default(0)
+  createdAt          DateTime  @default(now())
+}
+
+model TeamEvent {
+  id            String   @id @default(uuid())
+  title         String
+  description   String?
+  eventType     String
+  startDate     DateTime
+  endDate       DateTime
+  patientId     String?
+  patientName   String?
+  organizerId   String
+  organizerName String?
+  participants  String? // JSON
+  location      String?
+  isVirtual     Boolean  @default(false)
+  meetingLink   String?
+  documents     String? // JSON
+  notes         String?
+  reminderSent  Boolean  @default(false)
+  status        String   @default("scheduled")
+  createdAt     DateTime @default(now())
+}
+
+model TeleConsultation {
+  id                   String    @id @default(uuid())
+  patientId            String
+  patientName          String?
+  employeeId           String
+  employeeName         String?
+  scheduledDate        DateTime
+  startedAt            DateTime?
+  endedAt              DateTime?
+  durationMinutes      Float?
+  status               String    @default("scheduled")
+  meetingRoomId        String?
+  patientJoined        Boolean   @default(false)
+  employeeJoined       Boolean   @default(false)
+  consultationNotes    String?
+  summary              String?
+  recommendations      String?
+  followUpNeeded       Boolean   @default(false)
+  nextConsultationDate DateTime?
+  attachments          String? // JSON
+  reason               String?
+  patientNotified      Boolean   @default(false)
+}
+
+model TourGuide {
+  id          String  @id @default(uuid())
+  pageName    String
+  title       String
+  description String?
+  steps       String? // JSON
+  targetRoles String? // JSON
+  isActive    Boolean @default(true)
+  priority    Int     @default(0)
+}
+
+model TrainingCatalog {
+  id                  String    @id @default(uuid())
+  title               String
+  description         String?
+  category            String
+  trainingType        String
+  provider            String?
+  durationHours       Float?
+  costChf             Float?
+  location            String?
+  maxParticipants     Int?
+  certificateProvided Boolean   @default(false)
+  certificateValidity Int?
+  targetRoles         String? // JSON
+  isMandatory         Boolean   @default(false)
+  isActive            Boolean   @default(true)
+  nextSessionDate     DateTime?
+  tags                String? // JSON
+  objectives          String?
+  prerequisites       String?
+}
+
+model TrainingRequest {
+  id               String    @id @default(uuid())
+  employeeId       String
+  employeeName     String?
+  catalogId        String?
+  trainingTitle    String
+  category         String?
+  provider         String?
+  desiredDate      DateTime?
+  durationHours    Float?
+  costChf          Float?
+  justification    String?
+  status           String    @default("soumise")
+  priority         String    @default("normale")
+  adminNotes       String?
+  reviewedBy       String?
+  reviewedDate     DateTime?
+  approvedCostChf  Float?
+  linkedTrainingId String?
+  budgetYear       Int?
+}
+
+model TravelTracking {
+  id              String    @id @default(uuid())
+  employeeId      String
+  employeeName    String?
+  prestationId    String?
+  patientId       String?
+  patientName     String?
+  status          String    @default("active")
+  startTime       DateTime
+  endTime         DateTime?
+  durationMinutes Float?
+  distanceKm      Float?
+  startLatitude   Float?
+  startLongitude  Float?
+  endLatitude     Float?
+  endLongitude    Float?
+  routePolyline   String?
+  gpsPoints       String? // JSON
+  notes           String?
+}
+
+model UrgentAlert {
+  id               String    @id @default(uuid())
+  alertType        String
+  title            String
+  description      String
+  severity         String    @default("haute")
+  triggeredBy      String
+  triggeredByName  String?
+  patientId        String?
+  patientName      String?
+  prestationId     String?
+  observationId    String?
+  recipients       String? // JSON
+  status           String    @default("active")
+  acknowledgements String? // JSON
+  actionTaken      String?
+  resolvedBy       String?
+  resolvedByName   String?
+  resolvedAt       DateTime?
+  attachments      String? // JSON
+  createdAt        DateTime  @default(now())
+}
+
+model VerificationCode {
+  id        String   @id @default(uuid())
+  phone     String
+  code      String
+  verified  Boolean  @default(false)
+  expiresAt DateTime
+  createdAt DateTime @default(now())
+}
+
+
+model VitalAlert {
+  id                 String    @id @default(uuid())
+  patientId          String
+  patientName        String?
+  vitalSignId        String?
+  vitalType          String
+  measuredValue      Float
+  thresholdMin       Float?
+  thresholdMax       Float?
+  unit               String?
+  alertType          String
+  alertReason        String?
+  recordedBy         String?
+  recordedByName     String?
+  notifiedAdmins     String? // JSON
+  notifiedEmployees  String? // JSON
+  status             String    @default("new")
+  acknowledgedBy     String?
+  acknowledgedByName String?
+  acknowledgedAt     DateTime?
+  notes              String?
+  createdAt          DateTime  @default(now())
+}
+
+model VitalThreshold {
+  id             String  @id @default(uuid())
+  patientId      String
+  patientName    String?
+  vitalType      String
+  thresholdMin   Float
+  thresholdMax   Float
+  unit           String
+  alertEnabled   Boolean @default(true)
+  alertType      String  @default("warning")
+  notifyAdmin    Boolean @default(true)
+  notifyAssigned Boolean @default(false)
+  createdBy      String?
+  createdByName  String?
+}
+
+model WoundCare {
+  id                  String    @id @default(uuid())
+  patientId           String
+  patientName         String?
+  careBy              String
+  careByName          String?
+  date                DateTime
+  woundLocation       String
+  woundType           String?
+  size                String?
+  appearance          String?
+  exudate             String?
+  signsInfection      String?
+  painLevel           Float?
+  treatmentsApplied   String? // JSON
+  photos              String? // JSON
+  protocol            String?
+  protocolDocumentUrl String?
+  nextCareDate        DateTime?
+  notes               String?
+}
+

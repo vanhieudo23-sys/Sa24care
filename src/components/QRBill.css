@@ -1,0 +1,167 @@
+.qr-bill-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.qr-bill-modal {
+  background-color: #f1f5f9;
+  width: 90%;
+  max-width: 900px;
+  max-height: 90vh;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modal-header {
+  padding: 1.25rem 2rem;
+  background-color: white;
+  border-bottom: 1px solid var(--border-color);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.qr-bill-document {
+  flex: 1;
+  overflow-y: auto;
+  padding: 3rem;
+  background-color: white;
+  margin: 2rem;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.bill-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 3rem;
+}
+
+.bill-company {
+  font-size: 0.9rem;
+}
+
+.bill-meta {
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+.bill-recipient {
+  text-align: right;
+  font-size: 1rem;
+}
+
+.bill-recipient p {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+/* Swiss QR Section */
+.bill-qr-section {
+  border-top: 1px solid #000;
+  display: flex;
+  height: 105mm; /* Standard Swiss QR height */
+  font-family: Arial, sans-serif;
+  color: #000;
+}
+
+.qr-receipt {
+  width: 62mm;
+  border-right: 1px dashed #000;
+  padding: 5mm;
+  font-size: 8pt;
+}
+
+.receipt-part p {
+  margin: 2mm 0 1mm;
+  font-weight: bold;
+}
+
+.receipt-amount {
+  display: flex;
+  gap: 2rem;
+  margin-top: 10mm;
+}
+
+.qr-payment-part {
+  flex: 1;
+  padding: 5mm;
+  display: flex;
+  flex-direction: column;
+}
+
+.qr-main {
+  display: flex;
+  gap: 10mm;
+  margin-bottom: 5mm;
+}
+
+.qr-code-placeholder {
+  width: 46mm;
+  height: 46mm;
+  border: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.swiss-cross {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  width: 7mm;
+  height: 7mm;
+  border: 1px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 12pt;
+}
+
+.qr-info p {
+  margin: 2mm 0 1mm;
+  font-weight: bold;
+  font-size: 8pt;
+}
+
+.qr-info span {
+  font-size: 9pt;
+  display: block;
+}
+
+.qr-amount-payer {
+  display: flex;
+  gap: 10mm;
+}
+
+.qr-amount, .qr-payer {
+  flex: 1;
+}
+
+.qr-amount {
+  display: flex;
+  gap: 2rem;
+}
+
+.qr-amount p, .qr-payer p {
+  font-weight: bold;
+  font-size: 8pt;
+  margin-bottom: 1mm;
+}

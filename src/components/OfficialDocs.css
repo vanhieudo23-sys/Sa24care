@@ -1,0 +1,125 @@
+/* Base for all A4 official documents */
+.transfer-dossier-document, .care-contract-document {
+  background-color: white;
+  width: 210mm;
+  min-height: 297mm;
+  padding: 20mm;
+  margin: 0 auto;
+  font-family: 'Arial', sans-serif;
+  color: #1e293b;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  position: relative;
+}
+
+.doc-header, .contract-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #14532d;
+  padding-bottom: 15mm;
+  margin-bottom: 10mm;
+}
+
+.doc-type h1, .contract-title h1 {
+  font-size: 1.5rem;
+  color: #14532d;
+  font-weight: 800;
+  text-align: right;
+  margin: 0;
+}
+
+.doc-type p, .contract-title p {
+  text-align: right;
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 5px;
+}
+
+.doc-section, .contract-section {
+  margin-bottom: 8mm;
+}
+
+.section-title {
+  background-color: #f1f5f9;
+  padding: 5px 10px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-left: 4px solid #14532d;
+  margin-bottom: 5mm;
+}
+
+.identity-grid, .context-grid, .clinical-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5mm;
+}
+
+.i-item span { font-size: 0.8rem; color: #64748b; }
+.i-item strong { font-size: 1rem; color: #1e293b; display: block; }
+
+.clinical-box {
+  border: 1px solid #e2e8f0;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+.clinical-box strong { font-size: 0.85rem; color: #64748b; }
+.clinical-box p { font-size: 0.95rem; margin-top: 5px; }
+
+.treatment-table, .contract-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 5mm;
+}
+
+.treatment-table th, .contract-table th {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 8px;
+  font-size: 0.8rem;
+  text-align: left;
+}
+
+.treatment-table td, .contract-table td {
+  border: 1px solid #e2e8f0;
+  padding: 8px;
+  font-size: 0.9rem;
+}
+
+.doc-footer, .contract-signatures {
+  margin-top: 20mm;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 10mm;
+}
+
+.sig-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20mm;
+  margin-top: 10mm;
+}
+
+.sig-box {
+  height: 30mm;
+  border: 1px dashed #cbd5e1;
+  margin-top: 5mm;
+  background-color: #f8fafc;
+}
+
+.sig-item span { font-size: 0.85rem; font-weight: 700; }
+
+@media print {
+  body { background-color: white; }
+  .layout-container { display: block; }
+  .sidebar, .top-nav { display: none; }
+  .main-content { padding: 0; margin: 0; }
+  .transfer-dossier-document, .care-contract-document {
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+  }
+}

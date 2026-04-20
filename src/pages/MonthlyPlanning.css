@@ -1,0 +1,194 @@
+.monthly-planning-v3 {
+  background-color: #f8fafc;
+  min-height: calc(100vh - 100px);
+}
+
+/* Toolbar */
+.planning-toolbar-v3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  background-color: white;
+  border-bottom: 1px solid #e2e8f0;
+  gap: 1rem;
+}
+
+.t-left, .t-right {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.month-picker-v3 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  background-color: #f1f5f9;
+  border-radius: var(--radius-md);
+  font-weight: 700;
+  color: #1e293b;
+  cursor: pointer;
+}
+
+.period-badge {
+  background-color: #dbeafe;
+  color: #1e40af;
+  padding: 0.4rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.t-btn {
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.2s;
+}
+
+.t-btn.secondary { background-color: #f1f5f9; color: #475569; }
+.t-btn.accent { background-color: #0ea5e9; color: white; }
+
+/* Legend Bar */
+.legend-bar-v3 {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 1.5rem;
+  background-color: white;
+  border-bottom: 1px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+
+.legend-item-v3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.l-pill {
+  width: 32px;
+  height: 24px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: white;
+}
+
+.l-text { font-size: 0.8rem; color: #64748b; font-weight: 500; }
+
+.search-employee-v3 {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.search-employee-v3 input {
+  padding: 0.5rem 1rem;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+}
+
+.team-filter {
+  padding: 0.5rem 1rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Grid Table */
+.roster-wrapper-v3 {
+  overflow: auto;
+  max-height: calc(100vh - 250px);
+  background-color: white;
+}
+
+.roster-table-v3 {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.roster-table-v3 th, .roster-table-v3 td {
+  border: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.sticky-col-v3 {
+  position: sticky;
+  left: 0;
+  background-color: white;
+  z-index: 20;
+  min-width: 180px;
+  text-align: left !important;
+  padding: 0.75rem 1.25rem !important;
+}
+
+.emp-header { background-color: #f8fafc; font-size: 0.85rem; color: #64748b; }
+.emp-cell strong { font-size: 0.9rem; color: #1e293b; }
+
+.day-header-v3 {
+  min-width: 42px;
+  padding: 0.5rem 0;
+  background-color: #f8fafc;
+}
+
+.day-header-v3.weekend { background-color: #fff1f2; }
+.day-header-v3.weekend .d-num { color: #e11d48; }
+
+.d-label { font-size: 0.65rem; font-weight: 700; color: #94a3b8; margin-bottom: 2px; }
+.d-num { font-size: 0.85rem; font-weight: 800; color: #1e293b; }
+
+.shift-cell-v3 {
+  padding: 4px;
+  height: 48px;
+}
+
+.shift-cell-v3.weekend { background-color: #fdf2f2; }
+
+.shift-pill-v3 {
+  width: 32px;
+  height: 32px;
+  margin: 0 auto;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.1s;
+}
+
+.shift-pill-v3:hover { transform: scale(1.1); }
+
+.total-header-v3, .total-cell-v3 {
+  background-color: #f8fafc;
+  min-width: 45px;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.footer-row-v3 {
+  background-color: #f8fafc;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.footer-row-v3 td { padding: 0.75rem 0; font-size: 0.9rem; }

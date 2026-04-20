@@ -1,0 +1,174 @@
+.opas-pdf-container {
+  background-color: white;
+  padding: 40px;
+  max-width: 800px;
+  margin: 20px auto;
+  font-family: 'Inter', sans-serif;
+  color: #1a202c;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+}
+
+.pdf-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 2px solid #2d3748;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+.logo-placeholder {
+  width: 50px;
+  height: 50px;
+  background-color: #4f46e5;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.address {
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #4a5568;
+}
+
+.doc-type {
+  text-align: right;
+}
+
+.doc-type h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  color: #1a202c;
+}
+
+.doc-type span {
+  font-size: 0.9rem;
+  color: #718096;
+}
+
+.pdf-section {
+  margin-bottom: 30px;
+}
+
+.pdf-section h3 {
+  font-size: 0.9rem;
+  background-color: #f7fafc;
+  padding: 8px 12px;
+  border-left: 4px solid #4f46e5;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.pdf-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.info-block span {
+  display: block;
+  font-size: 0.75rem;
+  color: #718096;
+  margin-bottom: 4px;
+}
+
+.info-block strong {
+  font-size: 1rem;
+}
+
+.pdf-full-block {
+  margin-bottom: 15px;
+}
+
+.pdf-full-block span {
+  font-size: 0.75rem;
+  color: #718096;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.pdf-full-block p {
+  background-color: #fff;
+  padding: 10px;
+  border: 1px solid #edf2f7;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.pdf-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.pdf-table th {
+  text-align: left;
+  font-size: 0.75rem;
+  color: #718096;
+  border-bottom: 2px solid #edf2f7;
+  padding: 10px;
+}
+
+.pdf-table td {
+  padding: 10px;
+  border-bottom: 1px solid #edf2f7;
+  font-size: 0.9rem;
+}
+
+.pdf-footer {
+  margin-top: 50px;
+  border-top: 1px solid #edf2f7;
+  padding-top: 20px;
+}
+
+.signature-area {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+
+.signature-box {
+  width: 250px;
+  height: 120px;
+  border: 2px dashed #cbd5e0;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.sig-placeholder {
+  color: #a0aec0;
+  font-size: 0.85rem;
+}
+
+.sig-img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.pdf-disclaimer {
+  font-size: 0.7rem;
+  color: #a0aec0;
+  text-align: center;
+}
+
+@media print {
+  body * { visibility: hidden; }
+  .opas-pdf-container, .opas-pdf-container * { visibility: visible; }
+  .opas-pdf-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    box-shadow: none;
+    border: none;
+  }
+}
