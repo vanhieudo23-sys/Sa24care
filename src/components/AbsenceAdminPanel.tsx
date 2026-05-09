@@ -327,7 +327,6 @@ export default function AbsenceAdminPanel({ selectedMonth }: { selectedMonth: st
                     <SelectItem value="deduct_days">Déduire les jours</SelectItem>
                     <SelectItem value="full_pay">Salaire maintenu</SelectItem>
                   </SelectContent>
-                }
                 </Select>
               </div>
               <div>
