@@ -1,0 +1,18 @@
+.ns-wrapper { position: relative; }
+.ns-bell { position: relative; width: 40px; height: 40px; border-radius: var(--cf-radius-md); border: 1px solid var(--cf-border); background: var(--cf-white); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: all 0.2s; color: var(--cf-text-sub); }
+.ns-bell:hover { background: var(--cf-bg-hover); }
+.ns-bell.has-unread { border-color: var(--cf-primary); color: var(--cf-primary); }
+.ns-badge { position: absolute; top: -4px; right: -4px; background: var(--cf-danger); color: white; font-size: 0.65rem; font-weight: 700; min-width: 18px; height: 18px; border-radius: var(--cf-radius-full); display: flex; align-items: center; justify-content: center; padding: 0 4px; }
+.ns-dropdown { position: absolute; top: 48px; right: 0; width: 380px; max-height: 480px; overflow-y: auto; background: var(--cf-white); border: 1px solid var(--cf-border); border-radius: var(--cf-radius-lg); box-shadow: var(--cf-shadow-xl); z-index: 2000; }
+.ns-header { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1rem; border-bottom: 1px solid var(--cf-border); font-size: 0.8rem; font-weight: 700; color: var(--cf-text-main); }
+.ns-header button { background: none; border: none; color: var(--cf-primary); font-size: 0.75rem; cursor: pointer; display: flex; align-items: center; gap: 4px; }
+.ns-item { display: flex; gap: 10px; padding: 0.75rem 1rem; border-bottom: 1px solid var(--cf-border); cursor: pointer; transition: background 0.15s; }
+.ns-item:hover { background: var(--cf-bg-hover); }
+.ns-item-icon { flex-shrink: 0; width: 32px; height: 32px; border-radius: var(--cf-radius-full); background: color-mix(in srgb, var(--ns-color) 15%, transparent); color: var(--ns-color); display: flex; align-items: center; justify-content: center; }
+.ns-item-body strong { display: block; font-size: 0.82rem; font-weight: 700; color: var(--cf-text-main); }
+.ns-item-body p { font-size: 0.78rem; color: var(--cf-text-sub); margin: 2px 0; line-height: 1.3; }
+.ns-time { font-size: 0.68rem; color: var(--cf-text-placeholder); }
+.ns-list { display: flex; flex-direction: column; }
+.ns-empty { padding: 3rem 1rem; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1rem; color: var(--cf-text-placeholder); text-align: center; }
+.ns-empty p { font-size: 0.85rem; }
+@media (max-width: 480px) { .ns-dropdown { width: calc(100vw - 2rem); right: -60px; } }

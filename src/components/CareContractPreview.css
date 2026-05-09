@@ -1,0 +1,24 @@
+.care-contract-document .doc-toolbar {
+  margin-bottom: 5mm;
+}
+
+.care-contract-document p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+  margin: 0 0 3mm 0;
+}
+
+.care-contract-document .note {
+  font-size: 0.78rem;
+  color: #6b7280;
+  font-style: italic;
+}
+
+@media print {
+  .care-contract-document {
+    box-shadow: none;
+    margin: 0;
+    width: 100%;
+    padding: 15mm;
+  }
+}

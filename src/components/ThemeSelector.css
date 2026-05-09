@@ -1,0 +1,48 @@
+.theme-selector-v7 {
+  padding: 12px;
+  background: var(--cf-bg-hover);
+  border-radius: var(--cf-radius-lg);
+  margin-bottom: 12px;
+}
+
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.theme-swatch {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  background: var(--theme-color);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 0;
+  box-shadow: var(--cf-shadow-sm);
+}
+
+.theme-swatch:hover {
+  transform: scale(1.15);
+  box-shadow: var(--cf-shadow-md);
+}
+
+.theme-swatch.active {
+  border-color: var(--cf-primary);
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+}
+
+/* Specific icon colors if needed */
+.theme-swatch[title="Clair"] { background: #fff; color: #2563eb; border: 1px solid #e2e8f0; }
+.theme-swatch[title="Sombre"] { background: #1a1b1e; color: #fff; }
+.theme-swatch[title="Océan"] { background: #0078d4; color: #fff; }
+.theme-swatch[title="Forêt"] { background: #107c10; color: #fff; }
+.theme-swatch[title="Mystique"] { background: #5c2d91; color: #fff; }
+.theme-swatch[title="Feu"] { background: #d13438; color: #fff; }
+.theme-swatch[title="Orageux"] { background: #1b1a19; color: #fff; }

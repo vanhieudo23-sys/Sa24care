@@ -1,0 +1,102 @@
+/* Planning Quotidien — SA24 Data */
+
+.pq-page { display: flex; flex-direction: column; gap: 1rem; padding-bottom: 2rem; }
+
+/* Nav */
+.pq-nav {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; flex-wrap: wrap;
+}
+.pq-nav-left, .pq-nav-right { display: flex; align-items: center; gap: 8px; }
+
+.pq-nav-btn {
+  width: 34px; height: 34px; border: 1.5px solid var(--cf-border-strong);
+  border-radius: 8px; background: var(--cf-bg); color: var(--cf-text-main);
+  cursor: pointer; display: flex; align-items: center; justify-content: center;
+  transition: all 0.15s;
+}
+.pq-nav-btn:hover { border-color: var(--cf-primary); color: var(--cf-primary); }
+.pq-today {
+  width: auto; padding: 0 14px; font-size: 0.78rem; font-weight: 600;
+}
+
+.pq-date-picker { display: flex; align-items: center; gap: 4px; }
+.pq-month-select, .pq-day-select {
+  padding: 6px 10px; border: 1.5px solid var(--cf-border-strong);
+  border-radius: 8px; font-size: 0.82rem; font-weight: 700;
+  font-family: inherit; background: var(--cf-bg); color: var(--cf-text-main);
+  cursor: pointer; outline: none;
+}
+.pq-month-select { min-width: 130px; }
+.pq-day-select { min-width: 55px; }
+.pq-year { font-size: 0.82rem; font-weight: 700; color: var(--cf-text-muted); }
+
+.pq-search {
+  display: flex; align-items: center; gap: 8px;
+  background: var(--cf-bg); border: 1.5px solid var(--cf-border-strong);
+  border-radius: 8px; padding: 0 12px; height: 38px; width: 240px;
+}
+.pq-search input { border: none; background: none; outline: none; font-size: 0.82rem; font-family: inherit; width: 100%; }
+
+/* Stats */
+.pq-stats {
+  display: flex; gap: 20px; padding: 10px 16px;
+  background: var(--cf-bg); border: 1px solid var(--cf-border);
+  border-radius: var(--cf-radius-lg);
+}
+.pq-stat { display: flex; align-items: center; gap: 6px; font-size: 0.78rem; font-weight: 600; color: var(--cf-text-sub); }
+
+/* Day label */
+.pq-day-label {
+  font-size: 1.1rem; font-weight: 700; color: var(--cf-text-main);
+  text-transform: capitalize; padding: 0 4px;
+}
+
+.pq-caregiver-tag {
+  font-weight: 600;
+  color: var(--cf-primary);
+}
+
+/* Groups */
+.pq-groups { display: flex; flex-direction: column; gap: 1rem; }
+.pq-empty { display: flex; flex-direction: column; align-items: center; gap: 0.75rem; padding: 3rem; color: var(--cf-text-muted); }
+
+.pq-group-card {
+  background: var(--cf-bg); border: 1px solid var(--cf-border);
+  border-radius: var(--cf-radius-lg); overflow: hidden;
+  box-shadow: var(--cf-shadow-xs);
+}
+.pq-group-header {
+  display: flex; align-items: center; gap: 12px; padding: 12px 16px;
+  border-left: 4px solid; background: var(--cf-bg-page);
+}
+.pq-group-emp {
+  width: 36px; height: 36px; border-radius: var(--cf-radius-md);
+  color: #fff; display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.75rem;
+}
+.pq-group-info strong { display: block; font-size: 0.85rem; color: var(--cf-text-main); }
+.pq-group-info span { font-size: 0.72rem; color: var(--cf-text-muted); }
+
+.pq-group-prestations { padding: 8px 0; }
+.pq-presta-item {
+  display: flex; align-items: center; gap: 16px;
+  padding: 10px 20px; border-bottom: 1px solid var(--cf-border);
+  transition: background 0.1s; flex-wrap: wrap;
+}
+.pq-presta-item:last-child { border-bottom: none; }
+.pq-presta-item:hover { background: var(--cf-bg-hover); }
+
+.pq-presta-time {
+  font-size: 0.8rem; font-weight: 700; color: var(--cf-primary);
+  font-family: var(--cf-font-mono); min-width: 110px;
+}
+.pq-presta-patient {
+  display: flex; align-items: center; gap: 6px; font-size: 0.85rem;
+  font-weight: 600; color: var(--cf-text-main); min-width: 160px;
+}
+.pq-presta-details { display: flex; align-items: center; gap: 10px; font-size: 0.75rem; color: var(--cf-text-sub); margin-left: auto; }
+.pq-presta-type {
+  padding: 2px 8px; border-radius: 4px; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
+}
+.pq-presta-note { color: var(--cf-text-muted); font-style: italic; max-width: 200px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

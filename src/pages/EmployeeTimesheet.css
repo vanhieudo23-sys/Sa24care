@@ -1,0 +1,344 @@
+.cf-timesheet-view {
+  background-color: #f8fafc;
+  min-height: calc(100vh - 60px);
+  padding: 1.25rem 1.25rem 2rem;
+}
+
+/* Header */
+.ts-header-v4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.ts-header-v4 h1 {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.emp-pill {
+  background: #0ea5e9;
+  color: white;
+  font-size: 0.7rem;
+  padding: 3px 10px;
+  border-radius: 14px;
+}
+
+.ts-header-left p {
+  color: #64748b;
+  font-size: 0.75rem;
+  margin-top: 2px;
+}
+
+.ts-action-btn {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+.ts-action-btn.outline {
+  background: white;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+}
+
+.ts-action-btn.primary {
+  background: #1e293b;
+  color: white;
+}
+
+/* Stats Cards */
+.ts-stats-v4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.ts-stat-card {
+  background: white;
+  padding: 0.75rem 1rem;
+  border-radius: 14px;
+  border: 1px solid #f1f5f9;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.ts-stat-label {
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 2px;
+  display: block;
+}
+
+.ts-stat-main {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.ts-stat-value {
+  font-size: 1.25rem;
+  font-weight: 900;
+  color: #1e293b;
+  line-height: 1;
+}
+
+.ts-stat-main small {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #94a3b8;
+}
+
+/* Toolbar */
+.ts-toolbar-v4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.month-nav-v4 {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.month-nav-v4 strong {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #1e293b;
+  text-transform: capitalize;
+}
+
+/* Main Grid & Sections */
+.ts-main-grid {
+  display: flex; flex-direction: column; gap: 1rem;
+}
+
+.ts-section {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  padding: 1rem;
+}
+
+.ts-section-title {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.85rem; font-weight: 800; color: #0f172a;
+  margin-bottom: 0.5rem;
+}
+
+.month-nav-v4 {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ts-filters-v4 {
+  display: flex;
+  gap: 0.5rem;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 10px;
+}
+
+.ts-filter-btn {
+  padding: 6px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #64748b;
+}
+
+.ts-filter-btn.active {
+  background: white;
+  color: #1e293b;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Table Specifics */
+.type-cell-v4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.icon-sun { color: #f59e0b; }
+.icon-moon { color: #8b5cf6; }
+.icon-vac { color: #10b981; }
+
+/* Footer Summary */
+.ts-footer-v4 {
+  margin-top: 1.25rem;
+  max-width: 520px;
+}
+
+.ts-summary-card {
+  background: #1e293b;
+  padding: 1rem 1.25rem;
+  border-radius: 14px;
+  color: white;
+}
+
+.ts-summary-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  margin-bottom: 0.25rem;
+}
+
+.ts-summary-card p {
+  font-size: 0.72rem;
+  color: #94a3b8;
+  line-height: 1.4;
+  margin: 8px 0 0;
+}
+
+/* ── Stat Card Color Variants ── */
+.ts-stat-card.blue { border-left: 4px solid #3b82f6; }
+.ts-stat-card.purple { border-left: 4px solid #8b5cf6; }
+.ts-stat-card.green { border-left: 4px solid #10b981; }
+.ts-stat-card.orange { border-left: 4px solid #f97316; }
+
+.ts-stat-sub {
+  font-size: 12px;
+  color: #94a3b8;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+/* ── Month Nav ── */
+.nav-btn {
+  width: 36px; height: 36px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: white;
+  color: #475569;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; transition: all 0.2s;
+}
+.nav-btn:hover { background: #f1f5f9; border-color: #cbd5e1; }
+
+/* ── Main Grid & Sections ── */
+.ts-main-grid {
+  display: flex; flex-direction: column; gap: 2rem;
+}
+
+.ts-section {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  padding: 1.5rem;
+}
+
+.ts-section-title {
+  display: flex; align-items: center; gap: 8px;
+  font-size: 0.95rem; font-weight: 800; color: #0f172a;
+  margin-bottom: 1rem;
+}
+
+/* ── Table ── */
+.ts-table-v4 { overflow-x: auto; }
+
+.cf-table {
+  width: 100%; border-collapse: separate; border-spacing: 0;
+}
+.cf-table th {
+  background: #f8fafc; padding: 8px 12px;
+  font-size: 0.65rem; font-weight: 700; color: #64748b;
+  text-transform: uppercase; letter-spacing: 0.04em;
+  border-bottom: 2px solid #e2e8f0; text-align: left;
+}
+.cf-table td {
+  padding: 8px 12px; font-size: 0.8rem; color: #1e293b;
+  border-bottom: 1px solid #f1f5f9; vertical-align: middle;
+}
+.cf-table tbody tr:hover td { background: #f8fafc; }
+.cf-table tbody tr:last-child td { border-bottom: none; }
+
+.amount-cell { text-align: right; }
+
+/* ── Status Pills ── */
+.status-pill-v4 {
+  display: inline-block; padding: 4px 12px; border-radius: 20px;
+  font-size: 0.7rem; font-weight: 800; text-transform: uppercase;
+}
+.status-pill-v4.actif { background: #dcfce7; color: #15803d; }
+.status-pill-v4.hospitalisé { background: #fef3c7; color: #92400e; }
+
+/* ── Category Pills ── */
+.ts-cat-pill {
+  display: inline-block; padding: 4px 10px; border-radius: 8px;
+  font-size: 0.7rem; font-weight: 800; text-transform: uppercase;
+}
+.ts-cat-pill.frais { background: #eff6ff; color: #2563eb; }
+.ts-cat-pill.avance { background: #fef3c7; color: #b45309; }
+
+/* ── Summary Grid ── */
+.ts-summary-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+  margin-top: 12px;
+}
+.ts-summary-grid div {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 6px 0; border-bottom: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.8rem;
+}
+.ts-summary-grid div span { color: #94a3b8; }
+.ts-summary-grid div strong { color: white; }
+
+/* ── Submit Button ── */
+.primary-btn-v4 {
+  padding: 12px 24px; border-radius: 12px;
+  background: #10b981; color: white; font-weight: 800;
+  font-size: 0.85rem; border: none; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: all 0.2s;
+}
+.primary-btn-v4:hover { background: #059669; transform: translateY(-1px); }
+
+.mt-1 { margin-top: 1rem; }
+
+/* ── Utilities ── */
+.text-center { text-align: center; }
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+.text-muted { color: #94a3b8; }
+.text-sm { font-size: 0.82rem; color: #64748b; }
+
+/* ── Expense rows ── */
+.ts-expense-row {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 0.5rem 0; border-bottom: 1px solid #f1f5f9;
+}
+.ts-expense-row span { font-size: 0.8rem; color: #64748b; display: flex; align-items: center; gap: 6px; }
+.ts-expense-row strong { font-size: 1.05rem; color: #1e293b; }
+.ts-expense-row small { font-size: 0.7rem; color: #94a3b8; }
+.ts-row-inactive { opacity: 0.45; }
+.ts-row-inactive td { background: #fafbfc; }
+.ts-holiday { color: #d97706; font-weight: 600; }
+
+/* ── Holiday Badge ── */
+.holiday-badge {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 20px; height: 20px; border-radius: 50%;
+  background: #fef3c7; color: #d97706;
+  margin-left: 6px; vertical-align: middle; cursor: help;
+}

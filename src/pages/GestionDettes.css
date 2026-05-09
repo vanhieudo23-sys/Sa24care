@@ -1,0 +1,265 @@
+.gd-container {
+  height: calc(100vh - 64px);
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+/* Topbar */
+.gd-topbar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gd-search {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  padding: 0 8px;
+  width: 180px;
+}
+
+.gd-search svg {
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.gd-search input {
+  border: none;
+  background: transparent;
+  padding: 5px 6px;
+  width: 100%;
+  outline: none;
+  font-size: 0.7rem;
+  color: #334155;
+}
+
+.gd-topbar-spacer {
+  flex: 1;
+}
+
+.gd-btn-outline {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+  white-space: nowrap;
+}
+
+/* Summary Cards */
+.gd-cards {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  flex-shrink: 0;
+}
+
+.gd-card {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-left: 3px solid transparent;
+}
+
+.gd-card-total { border-left-color: #10b981; }
+.gd-card-retard { border-left-color: #ef4444; }
+.gd-card-legal { border-left-color: #6366f1; }
+
+.gd-card-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.gd-card-total .gd-card-icon { background: #f0fdf4; color: #10b981; }
+.gd-card-retard .gd-card-icon { background: #fef2f2; color: #ef4444; }
+.gd-card-legal .gd-card-icon { background: #eff6ff; color: #6366f1; }
+
+.gd-card-val {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #1e293b;
+  line-height: 1.1;
+}
+
+.gd-card-val small {
+  font-size: 0.6rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.gd-card span {
+  font-size: 0.62rem;
+  color: #94a3b8;
+  font-weight: 600;
+  display: block;
+  margin-top: 1px;
+}
+
+/* Table */
+.gd-table-wrap {
+  flex: 1;
+  overflow: auto;
+  background: #fff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.gd-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.gd-table th {
+  text-align: left;
+  padding: 7px 10px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.gd-table th.right { text-align: right; }
+
+.gd-table td {
+  padding: 7px 10px;
+  font-size: 0.73rem;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.gd-table td.right {
+  text-align: right;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.gd-muted {
+  font-size: 0.68rem !important;
+  color: #94a3b8 !important;
+}
+
+.gd-row:hover {
+  background: #f8fafc;
+}
+
+.gd-patient {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.gd-avatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.65rem;
+  background: #6366f1;
+  flex-shrink: 0;
+}
+
+.gd-patient strong {
+  font-size: 0.74rem;
+  color: #1e293b;
+}
+
+.gd-amount {
+  font-weight: 700;
+  color: #ef4444;
+}
+
+.gd-amount small {
+  font-size: 0.6rem;
+  color: #94a3b8;
+  margin-left: 2px;
+  font-weight: 600;
+}
+
+.gd-delay {
+  font-weight: 700;
+  font-size: 0.73rem;
+}
+
+.gd-delay.warning { color: #f59e0b; }
+.gd-delay.critical { color: #ef4444; }
+
+.gd-status {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.gd-st-ok { background: #f0fdf4; color: #10b981; }
+.gd-st-warning { background: #fffbeb; color: #f59e0b; }
+.gd-st-critical { background: #fef2f2; color: #ef4444; }
+.gd-st-legal { background: #fdf2f8; color: #be185d; }
+
+.gd-remind {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 3px 9px;
+  border-radius: 5px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #6366f1;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.gd-remind:hover {
+  background: #eff6ff;
+  border-color: #6366f1;
+}
+
+.gd-remind.sent {
+  color: #94a3b8;
+  cursor: default;
+}
+
+.gd-remind.sent:hover {
+  background: #fff;
+  border-color: #e2e8f0;
+}
+
+.gd-no-results {
+  text-align: center;
+  padding: 2rem;
+  color: #94a3b8;
+  font-size: 0.75rem;
+  font-weight: 600;
+}

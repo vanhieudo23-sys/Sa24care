@@ -1,0 +1,249 @@
+.gt-container {
+  height: calc(100vh - 64px);
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+}
+
+/* Topbar */
+.gt-topbar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.gt-chip {
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  background: #fff;
+  color: #64748b;
+  font-size: 0.7rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s;
+}
+
+.gt-chip:hover {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.gt-chip-active {
+  background: #10b981;
+  color: #fff;
+  border-color: #10b981;
+}
+
+.gt-chip-active:hover {
+  background: #059669;
+  color: #fff;
+}
+
+.gt-topbar-spacer {
+  flex: 1;
+}
+
+.gt-btn-add {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  background: #10b981;
+  color: #fff;
+  border: none;
+  white-space: nowrap;
+}
+
+/* Stats */
+.gt-stats {
+  display: flex;
+  gap: 8px;
+  padding: 8px 12px;
+  flex-shrink: 0;
+}
+
+.gt-stat {
+  flex: 1;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.gt-stat span {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.gt-stat strong {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #1e293b;
+}
+
+.gt-stat strong small {
+  font-size: 0.62rem;
+  font-weight: 600;
+  color: #94a3b8;
+  margin-left: 3px;
+}
+
+/* Table */
+.gt-table-wrap {
+  flex: 1;
+  overflow: auto;
+  background: #fff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.gt-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.gt-table th {
+  text-align: left;
+  padding: 7px 10px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  background: #f8fafc;
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+.gt-table th.right { text-align: right; }
+
+.gt-table td {
+  padding: 7px 10px;
+  font-size: 0.73rem;
+  color: #334155;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.gt-table td.right {
+  text-align: right;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.gt-row:hover {
+  background: #f8fafc;
+}
+
+.gt-code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #6366f1;
+  background: #eef2ff;
+  padding: 2px 7px;
+  border-radius: 4px;
+}
+
+.gt-price {
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.gt-price small {
+  font-size: 0.6rem;
+  color: #94a3b8;
+  margin-left: 2px;
+}
+
+.gt-unit {
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.62rem;
+  font-weight: 600;
+  background: #f8fafc;
+  color: #64748b;
+}
+
+.gt-cat {
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 0.62rem;
+  font-weight: 700;
+}
+
+.cat-soins { background: #eff6ff; color: #3b82f6; }
+.cat-menage { background: #f0fdf4; color: #10b981; }
+.cat-transport { background: #fffbeb; color: #f59e0b; }
+.cat-admin { background: #faf5ff; color: #8b5cf6; }
+.cat-eval { background: #fdf2f8; color: #ec4899; }
+
+.gt-edit-input {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: #1e293b;
+  border: 2px solid #10b981;
+  border-radius: 5px;
+  padding: 3px 7px;
+  width: 90px;
+  outline: none;
+  background: #f0fdf4;
+  text-align: right;
+}
+
+.gt-editing {
+  display: flex;
+  gap: 4px;
+}
+
+.gt-edit-save, .gt-edit-cancel {
+  width: 26px;
+  height: 26px;
+  border-radius: 5px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.gt-edit-save { background: #f0fdf4; color: #10b981; }
+.gt-edit-cancel { background: #fef2f2; color: #ef4444; }
+
+.gt-edit-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #94a3b8;
+  background: transparent;
+}
+
+.gt-edit-btn:hover {
+  color: #3b82f6;
+  background: #eff6ff;
+}
+
+.gt-no-results {
+  text-align: center;
+  padding: 2rem;
+  color: #94a3b8;
+  font-size: 0.75rem;
+  font-weight: 600;
+}

@@ -1,0 +1,307 @@
+.vda-view {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Toolbar (in header) */
+.vda-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #f1f5f9;
+  padding: 3px;
+  border-radius: 8px;
+}
+
+.vda-tab {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 14px;
+  border-radius: 6px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  white-space: nowrap;
+}
+
+.vda-tab.active {
+  background: white;
+  color: #6366f1;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.vda-badge {
+  background: #ef4444;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 8px;
+}
+
+/* Tab content */
+.vda-tab-content {
+  flex: 1;
+  overflow: auto;
+  padding: 1rem 1.25rem;
+}
+
+/* Empty State */
+.vda-empty {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+}
+
+.vda-empty h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 0.75rem;
+}
+
+.vda-empty p {
+  color: #94a3b8;
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+/* Grid */
+.vda-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+  gap: 1rem;
+}
+
+.vda-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.vda-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.vda-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.vda-emp {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vda-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #e2e8f0;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 12px;
+}
+
+.vda-emp strong {
+  display: block;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+.vda-type {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 4px;
+  margin-top: 2px;
+}
+
+.vda-card-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 3px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.vda-status-pending {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.vda-status-approved {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.vda-status-rejected {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.vda-dates {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+  flex-wrap: wrap;
+}
+
+.vda-date-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: #64748b;
+}
+
+.vda-date-item strong {
+  color: #1e293b;
+}
+
+.vda-days-badge {
+  margin-left: auto;
+  background: #6366f1;
+  color: white;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+}
+
+.vda-reason {
+  display: flex;
+  gap: 6px;
+  font-size: 12px;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.vda-reason svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: #94a3b8;
+}
+
+.vda-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding-top: 6px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.vda-btn {
+  padding: 7px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.2s;
+}
+
+.vda-btn.reject {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+.vda-btn.reject:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.vda-btn.approve {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.vda-btn.approve:hover {
+  background: #16a34a;
+  color: white;
+}
+
+/* History */
+.vda-history-list {
+  background: white;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  overflow: hidden;
+}
+
+.vda-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.vda-history-item:last-child {
+  border-bottom: none;
+}
+
+.vda-history-item:hover {
+  background: #f8fafc;
+}
+
+.vda-history-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.vda-history-left strong {
+  display: block;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+.vda-history-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+.vda-history-right {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.vda-decider {
+  font-size: 11px;
+  color: #94a3b8;
+  font-weight: 600;
+}

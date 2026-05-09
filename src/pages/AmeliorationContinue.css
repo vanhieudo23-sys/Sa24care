@@ -1,0 +1,290 @@
+/* ================================================================
+   AMELIORATION CONTINUE — PREMIUM PURE WHITE V7
+   ================================================================ */
+
+.ac-app {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Actions in Topbar */
+.ac-topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Deming Wheel Card */
+.ac-deming-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  padding: 2.5rem;
+  background: white;
+  border-radius: 28px;
+}
+
+.ac-deming-header h3 {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 0;
+}
+
+.ac-deming-header p {
+  color: #64748b;
+  margin-top: 4px;
+  font-weight: 500;
+}
+
+.ac-deming-wheel-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.ac-deming-wheel {
+  position: relative;
+  width: 280px;
+  height: 280px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ac-deming-center {
+  width: 90px;
+  height: 90px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  color: #2563eb;
+  border: 4px solid #f8fafc;
+}
+
+.ac-deming-quadrant {
+  position: absolute;
+  width: 130px;
+  height: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  font-weight: 800;
+  transition: all 0.3s;
+}
+
+.ac-deming-quadrant span { font-size: 0.75rem; text-transform: uppercase; opacity: 0.8; }
+.ac-deming-quadrant small { font-size: 1.5rem; margin-top: 4px; }
+
+.ac-dem-plan { top: 0; left: 0; background: #eff6ff; color: #2563eb; transform: translate(5px, 5px); }
+.ac-dem-do { top: 0; right: 0; background: #f0fdf4; color: #10b981; transform: translate(-5px, 5px); }
+.ac-dem-check { bottom: 0; right: 0; background: #fff7ed; color: #f59e0b; transform: translate(-5px, -5px); }
+.ac-dem-act { bottom: 0; left: 0; background: #fef2f2; color: #ef4444; transform: translate(5px, -5px); }
+
+/* Indicators */
+.section-header-v7 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.section-header-v7 h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin: 0;
+}
+
+.ac-indicators-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.ac-indicator-card {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ac-ind-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.ac-ind-label {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #64748b;
+  max-width: 70%;
+}
+
+.ac-ind-status {
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 6px;
+  text-transform: uppercase;
+}
+
+.ac-ind-status.ac-good { background: #f0fdf4; color: #10b981; }
+.ac-ind-status.ac-warning { background: #fff7ed; color: #f59e0b; }
+.ac-ind-status.ac-critical { background: #fef2f2; color: #ef4444; }
+
+.ac-ind-values {
+  display: flex;
+  flex-direction: column;
+}
+
+.ac-ind-current { font-size: 1.5rem; font-weight: 900; letter-spacing: -0.02em; }
+.ac-ind-target { font-size: 0.75rem; color: #94a3b8; font-weight: 600; }
+
+.ac-ind-trend {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.ac-ind-bar {
+  height: 6px;
+  background: #f1f5f9;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.ac-ind-fill { height: 100%; border-radius: 10px; transition: width 1s ease-out; }
+
+/* Actions */
+.ac-actions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ac-action-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.75rem;
+}
+
+.ac-act-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.ac-deming-badge {
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+}
+
+.ac-deming-badge.planned { background: #eff6ff; color: #2563eb; }
+.ac-deming-badge.in_progress { background: #f0fdf4; color: #10b981; }
+.ac-deming-badge.done { background: #fff7ed; color: #f59e0b; }
+.ac-deming-badge.blocked { background: #fef2f2; color: #ef4444; }
+
+.ac-act-title { font-size: 1rem; color: #1e293b; font-weight: 700; }
+
+.ac-act-meta {
+  display: flex;
+  gap: 15px;
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+.ac-act-meta span { display: flex; align-items: center; gap: 4px; }
+
+.ac-act-right {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.ac-act-progress-bar { width: 100px; height: 8px; background: #f1f5f9; border-radius: 10px; overflow: hidden; }
+.ac-act-progress-fill { height: 100%; border-radius: 10px; }
+
+.ac-act-progress-text { font-size: 0.8rem; font-weight: 800; color: #64748b; width: 40px; }
+
+.ac-act-status-badge {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.ac-act-actions { display: flex; gap: 8px; }
+
+/* Modals */
+.ac-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.4);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.ac-modal {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  border-radius: 28px;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+}
+
+.ac-modal-header {
+  padding: 1.5rem 2rem;
+  border-bottom: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.ac-modal-header h3 { margin: 0; font-size: 1.25rem; font-weight: 800; }
+
+.ac-modal-body { padding: 2rem; }
+
+.ac-mdetail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.ac-mdetail-grid label { font-size: 0.7rem; font-weight: 800; text-transform: uppercase; color: #94a3b8; }
+.ac-mdetail-grid p { margin: 4px 0 0; font-weight: 700; color: #1e293b; }
+
+.ac-modal-footer {
+  padding: 1.5rem 2rem;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}

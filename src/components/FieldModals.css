@@ -1,0 +1,75 @@
+/* Shared Field/Form Modals — KM, Parking, Advances, Protocols */
+.fm-container { display: flex; flex-direction: column; gap: 1.5rem; padding: 1.5rem; position: relative; }
+.fm-toast { position: fixed; bottom: 2rem; right: 2rem; background: var(--cf-success); color: white; padding: 0.75rem 1.5rem; border-radius: var(--cf-radius-md); font-weight: 600; font-size: 0.85rem; z-index: 2000; box-shadow: var(--cf-shadow-lg); }
+.fm-form-card { background: var(--cf-white); border: 1px solid var(--cf-border); border-radius: var(--cf-radius-lg); padding: 1.5rem; display: flex; flex-direction: column; gap: 1rem; }
+.fm-title { font-size: 1.05rem; font-weight: 700; color: var(--cf-text-main); margin: 0; display: flex; align-items: center; gap: 10px; }
+.fm-date { font-size: 0.8rem; color: var(--cf-text-sub); opacity: 0.7; margin: -0.5rem 0 0; }
+.fm-row { display: flex; gap: 1rem; }
+.fm-field { flex: 1; display: flex; flex-direction: column; gap: 4px; }
+.fm-field label { font-size: 0.75rem; font-weight: 700; color: var(--cf-text-sub); text-transform: uppercase; letter-spacing: 0.5px; }
+.fm-field input, .fm-field textarea, .fm-field select { padding: 0.55rem 0.65rem; border: 1px solid var(--cf-border-input); border-radius: var(--cf-radius-sm); font-size: 0.875rem; font-family: inherit; }
+.fm-field input:focus, .fm-field textarea:focus, .fm-field select:focus { outline: none; border-color: var(--cf-primary); box-shadow: 0 0 0 3px var(--cf-primary-soft); }
+.fm-select { cursor: pointer; }
+.fm-computed { padding: 0.55rem 0.65rem; background: var(--cf-bg-page); border: 1px solid var(--cf-border); border-radius: var(--cf-radius-sm); font-weight: 700; color: var(--cf-primary); font-size: 0.9rem; }
+.fm-photo-upload { border: 2px dashed var(--cf-border-input); border-radius: var(--cf-radius-md); padding: 1.5rem; display: flex; flex-direction: column; align-items: center; gap: 8px; cursor: pointer; color: var(--cf-text-sub); transition: all 0.2s; }
+.fm-photo-upload:hover { border-color: var(--cf-primary); color: var(--cf-primary); background: var(--cf-primary-light); }
+.fm-photo-upload img { max-width: 200px; max-height: 150px; border-radius: var(--cf-radius-sm); }
+.fm-submit { display: inline-flex; align-items: center; gap: 8px; padding: 0.7rem 1.5rem; background: var(--cf-primary); color: white; border: none; border-radius: var(--cf-radius-md); font-weight: 700; font-size: 0.875rem; cursor: pointer; transition: all 0.2s; width: fit-content; }
+.fm-submit:hover:not(:disabled) { background: var(--cf-primary-hover); }
+.fm-submit:disabled { opacity: 0.5; cursor: not-allowed; }
+.fm-history { background: var(--cf-white); border: 1px solid var(--cf-border); border-radius: var(--cf-radius-lg); padding: 1rem; }
+.fm-history h4 { font-size: 0.85rem; font-weight: 700; color: var(--cf-text-main); margin: 0 0 0.75rem; }
+.fm-history-item { display: flex; align-items: center; gap: 8px; padding: 0.5rem 0; border-bottom: 1px solid var(--cf-border); font-size: 0.8rem; color: var(--cf-text-sub); }
+.fm-history-item:last-child { border-bottom: none; }
+.fm-history-item strong { color: var(--cf-text-main); margin-left: auto; }
+.fm-history-comment { color: var(--cf-text-placeholder); font-size: 0.75rem; }
+
+/* Protocol styles */
+.ps-container { display: flex; flex-direction: column; gap: 1rem; padding: 1.5rem; }
+.ps-search { display: flex; align-items: center; gap: 8px; background: var(--cf-white); border: 1px solid var(--cf-border-input); border-radius: var(--cf-radius-md); padding: 0.5rem 0.75rem; }
+.ps-search input { border: none; outline: none; flex: 1; font-size: 0.875rem; font-family: inherit; }
+.ps-clear { border: none; background: none; cursor: pointer; color: var(--cf-text-placeholder); font-size: 0.9rem; }
+.ps-loading { text-align: center; padding: 2rem; color: var(--cf-text-placeholder); }
+.ps-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1rem; }
+.ps-card { background: var(--cf-white); border: 1px solid var(--cf-border); border-radius: var(--cf-radius-lg); padding: 1.25rem; transition: all 0.2s; }
+.ps-card:hover { border-color: var(--cf-primary); box-shadow: var(--cf-shadow-sm); }
+.ps-card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 0.5rem; color: var(--cf-primary); }
+.ps-code { font-size: 0.7rem; font-weight: 700; background: var(--cf-primary-light); color: var(--cf-primary); padding: 2px 8px; border-radius: var(--cf-radius-full); font-family: var(--cf-font-mono); }
+.ps-title { font-size: 0.95rem; font-weight: 700; color: var(--cf-text-main); margin: 0 0 4px; }
+.ps-domain { font-size: 0.75rem; color: var(--cf-text-sub); opacity: 0.7; margin: 0 0 6px; }
+.ps-desc { font-size: 0.8rem; color: var(--cf-text-sub); margin: 0 0 0.75rem; line-height: 1.4; }
+.ps-link { display: flex; align-items: center; gap: 6px; background: none; border: none; color: var(--cf-primary); font-size: 0.8rem; font-weight: 600; cursor: pointer; padding: 0; }
+.ps-link:hover { text-decoration: underline; }
+
+@media (max-width: 600px) { .fm-row { flex-direction: column; } }
+
+/* ── Patient search dropdown ── */
+.fm-search-wrap { position: relative; display: flex; align-items: center; }
+.fm-search-icon { position: absolute; left: 10px; color: var(--cf-text-placeholder); pointer-events: none; }
+.fm-search-input { padding-left: 34px !important; padding-right: 30px !important; }
+.fm-search-clear { position: absolute; right: 8px; background: none; border: none; cursor: pointer; color: var(--cf-text-placeholder); padding: 2px; display: flex; }
+.fm-search-clear:hover { color: var(--cf-text-main); }
+.fm-search-dropdown { position: absolute; top: 100%; left: 0; right: 0; max-height: 220px; overflow-y: auto; background: var(--cf-white); border: 1px solid var(--cf-border-input); border-radius: var(--cf-radius-sm); list-style: none; margin: 2px 0 0; padding: 0; z-index: 100; box-shadow: var(--cf-shadow-md); }
+.fm-search-dropdown li { padding: 0.55rem 0.75rem; cursor: pointer; border-bottom: 1px solid var(--cf-border); font-size: 0.85rem; transition: background 0.1s; }
+.fm-search-dropdown li:last-child { border-bottom: none; }
+.fm-search-dropdown li:hover { background: var(--cf-primary-light); }
+.fm-search-dropdown li.selected { background: var(--cf-primary-soft); font-weight: 600; }
+.fm-patient-name { display: block; color: var(--cf-text-main); }
+.fm-patient-detail { display: block; font-size: 0.72rem; color: var(--cf-text-placeholder); margin-top: 1px; }
+.fm-search-more { color: var(--cf-text-placeholder) !important; font-style: italic; cursor: default !important; background: transparent !important; text-align: center; padding: 0.5rem !important; }
+.fm-field { position: relative; }
+.fm-field-compact { flex: 0 0 auto; min-width: 0; }
+.fm-input-disabled { background: var(--cf-bg-page); color: var(--cf-text-sub); cursor: not-allowed; }
+
+/* ── Ticket photo & OCR ── */
+.fm-photo-upload.has-photo { border-style: solid; border-color: var(--cf-success); padding: 0; overflow: hidden; min-height: auto; }
+.fm-photo-preview-wrap { position: relative; width: 100%; }
+.fm-photo-preview-wrap img { width: 100%; max-height: 260px; object-fit: contain; display: block; border-radius: var(--cf-radius-md); }
+.fm-photo-remove { position: absolute; top: 6px; right: 6px; background: rgba(0,0,0,0.55); color: white; border: none; border-radius: 50%; width: 26px; height: 26px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.fm-photo-remove:hover { background: rgba(0,0,0,0.75); }
+.fm-photo-rescan { position: absolute; bottom: 8px; right: 8px; background: var(--cf-primary); color: white; border: none; border-radius: var(--cf-radius-sm); padding: 4px 10px; font-size: 0.75rem; display: flex; align-items: center; gap: 4px; cursor: pointer; }
+.fm-photo-rescan:hover { background: var(--cf-primary-hover); }
+.fm-ocr-loading { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 1.5rem; color: var(--cf-primary); }
+.fm-spinner { animation: fm-spin 0.8s linear infinite; }
+@keyframes fm-spin { to { transform: rotate(360deg); } }
+.fm-toast-success { background: var(--cf-success); }
