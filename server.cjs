@@ -1,12 +1,10 @@
 const express = require('express');
 const path = require('path');
 const app = express();
-const port = process.env.PORT || 3000;
+const port = process.env.PORT || 8080;
 
-console.log('--- DIAGNOSTIC SYSTEME CAREFLOW ---');
-console.log('PORT REEL DETECTE :', process.env.PORT);
-console.log('PORT PAR DEFAUT UTILISE :', port);
-console.log('ADRESSE IP :', process.env.IP || 'Non définie');
+console.log('--- TENTATIVE FINALE CAREFLOW ---');
+console.log('Utilisation du port standard Jelastic : 8080');
 
 app.use(express.static(path.join(__dirname, 'dist')));
 
@@ -15,5 +13,6 @@ app.get('*', (req, res) => {
 });
 
 app.listen(port, '0.0.0.0', () => {
-  console.log(`✅ CareFlow est prêt et écoute sur le port ${port}`);
+  console.log(`🚀 CareFlow est EN LIGNE sur le port ${port}`);
+  console.log(`Diffuse sur toutes les interfaces (0.0.0.0)`);
 });
