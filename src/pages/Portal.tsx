@@ -29,14 +29,15 @@ const Portal = () => {
   ];
 
   const [stats, setStats] = React.useState({ patients: 0, staff: 0, billing: 12450 });
-  const [loading, setLoading] = React.useState(true);
+  const [loading, setLoading] = React.useState(false); // Ne plus bloquer par défaut
 
   React.useEffect(() => {
     const fetchStats = async () => {
       try {
+        const API_BASE = import.meta.env.VITE_API_URL || '/api';
         const [p, s] = await Promise.all([
-          fetch('http://localhost:5000/api/patients', { headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` } }).then(r => r.json()),
-          fetch('http://localhost:5000/api/staff', { headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` } }).then(r => r.json())
+          fetch(`${API_BASE}/patients`, { headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` } }).then(r => r.json()),
+          fetch(`${API_BASE}/staff`, { headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` } }).then(r => r.json())
         ]);
         setStats({ 
           patients: Array.isArray(p) ? p.length : 0, 
@@ -52,6 +53,7 @@ const Portal = () => {
     fetchStats();
   }, []);
 
+  if (loading) return <div className="portal-loading">Chargement...</div>;
   return (
     <div className="portal-v2">
       {/* Top Navbar */}
