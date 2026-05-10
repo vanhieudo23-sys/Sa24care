@@ -29,7 +29,7 @@ interface ThemedMessage {
   priority: 'normal' | 'urgent';
 }
 
-const STORAGE_KEY = 'careflow_messages';
+const STORAGE_KEY = 'sa24care_messages';
 
 function loadMessages(): ThemedMessage[] {
   try {

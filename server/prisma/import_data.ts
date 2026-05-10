@@ -26,7 +26,7 @@ async function main() {
         const lastName = names.slice(1).join(' ') || 'Inconnu';
 
         // Check if user exists
-        const existingUser = await prisma.user.findUnique({ where: { email: emp.email || `emp_${emp.id}@careflow.ch` } });
+        const existingUser = await prisma.user.findUnique({ where: { email: emp.email || `emp_${emp.id}@sa24care.ch` } });
         
         if (!existingUser && emp.email) {
           await prisma.user.create({

@@ -5,7 +5,7 @@ import { PrismaClient } from '@prisma/client';
 
 const router = Router();
 const prisma = new PrismaClient();
-const JWT_SECRET = process.env.JWT_SECRET || 'careflow_secret_key_2026';
+const JWT_SECRET = process.env.JWT_SECRET || 'sa24care_secret_key_2026';
 
 // Générer un code à 6 chiffres aléatoire
 const generateSMSCode = () => Math.floor(100000 + Math.random() * 900000).toString();

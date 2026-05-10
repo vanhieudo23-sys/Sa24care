@@ -1,5 +1,5 @@
 // ──────────────────────────────────────────────────────
-// CareFlow Medical Translation Dictionary
+// SA24 CARE Medical Translation Dictionary
 // French → multi-lang (PT, EN, ES, DE, IT, UK, AR, SQ)
 // ──────────────────────────────────────────────────────
 

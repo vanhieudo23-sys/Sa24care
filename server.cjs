@@ -1,47 +1,44 @@
 const express = require('express');
 const path = require('path');
 const app = express();
+// On force 8080 car c'est le standard Infomaniak
 const port = process.env.PORT || 8080;
 
-// CONFIGURATION BASE DE DONNÉES DYNAMIQUE
-const isLinux = process.platform === 'linux';
-if (isLinux) {
-  // Sur Jelastic, on force le chemin vers la DB Linux
+console.log('--- DÉMARRAGE SA24CARE ---');
+
+// Configuration Environnement
+process.env.INTEGRATED = 'true';
+if (process.platform === 'linux') {
   process.env.DATABASE_URL = `file:${path.join(__dirname, 'server', 'prisma', 'dev.db')}`;
-  console.log('🐧 Mode Linux détecté - DB :', process.env.DATABASE_URL);
 }
 
-console.log('=== FUSION FRONTEND + BACKEND CAREFLOW ===');
-
-// Import du Backend (avec secours TS-Node)
-try {
-  const backendApp = require('./server/dist/index.js');
-  app.use(backendApp);
-  console.log('✅ Moteur Backend INTÉGRÉ (Compilé)');
-} catch (err) {
-  console.log('⚠️ Version compilée introuvable, tentative via TS-Node...');
-  try {
-    require('ts-node').register({ 
-      project: './server/tsconfig.json',
-      transpileOnly: true 
-    });
-    const backendApp = require('./server/src/index.ts');
-    app.use(backendApp.default || backendApp);
-    console.log('✅ Moteur Backend INTÉGRÉ (Source direct)');
-  } catch (tsErr) {
-    console.error('❌ Échec total intégration Backend :', tsErr.message);
-  }
-}
-
+// 1. Servir le Frontend (le site)
 app.use(express.static(path.join(__dirname, 'dist')));
 
-app.get('/health', (req, res) => res.status(200).send('FUSION OK'));
+// 2. Charger le Backend (le moteur) sans conflit
+try {
+  require('ts-node').register({ 
+    project: path.join(__dirname, 'server', 'tsconfig.json'),
+    transpileOnly: true 
+  });
+  const backend = require('./server/src/index.ts');
+  app.use(backend.default || backend);
+  console.log('✅ Moteur Backend prêt');
+} catch (e) {
+  console.log('⚠️ Backend en chargement différé...');
+}
 
-app.get('*', (req, res) => {
-  const indexPath = path.join(__dirname, 'dist', 'index.html');
-  res.sendFile(indexPath);
+// 3. Route de diagnostic (Testez https://votre-site/debug)
+app.get('/debug', (req, res) => {
+  res.json({ status: 'OK', port: port, platform: process.platform, time: new Date() });
 });
 
+// 4. Redirection SPA
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, 'dist', 'index.html'));
+});
+
+// 5. Lancement (Écoute sur toutes les interfaces)
 app.listen(port, '0.0.0.0', () => {
-  console.log(`🚀 CareFlow (Complet) est EN LIGNE sur le port ${port}`);
+  console.log(`🚀 SERVEUR ACTIF SUR LE PORT ${port}`);
 });

@@ -9,7 +9,7 @@ export const COMPANY_INFO = {
   country: 'Suisse',
   fullAddress: 'Rue de l\'Envers 19, 2605 Sonceboz, Suisse',
   tel: '+41 79 952 41 22',
-  email: 'admin@sa24.ch',
+  email: 'admin@sa24care.ch',
   ide: 'CHE-123.456.789 TVA',
 };
 

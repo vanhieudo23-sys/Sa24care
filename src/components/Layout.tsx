@@ -93,7 +93,7 @@ const Layout: React.FC<LayoutProps> = ({ children, title, showBack, extraHeaderC
         <div className="cf-logo-container" onClick={() => handleNavClick(logoDestination)}>
           <Logo size={40} />
           <div className="cf-logo-text">
-            <span className="cf-logo-main">SA24CARE</span>
+            <span className="cf-logo-main">SA24 CARE</span>
             <span className="cf-logo-sub">Staff Hub</span>
           </div>
         </div>

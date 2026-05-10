@@ -1,5 +1,5 @@
 /**
- * Communication Service for SA24 CareFlow
+ * Communication Service for sa24care
  * Handles Email (via Backend Brevo Service) and SMS (via Android Gateway)
  */
 import api from './api';
@@ -52,7 +52,7 @@ export const communicationService = {
   sendInvoice: (to: string, invoiceId: string, html: string, pdfBase64?: string) => {
     return communicationService.sendEmail({
       to,
-      subject: `Facture SA24 - ${invoiceId}`,
+      subject: `Facture SA24 CARE - ${invoiceId}`,
       htmlContent: html,
       type: 'billing',
       attachments: pdfBase64 ? [{ name: `Facture_${invoiceId}.pdf`, content: pdfBase64 }] : []

@@ -27,7 +27,7 @@
   --font-4xl: 2.25rem;
 }
 
-/* Theme 1: CareFlow (Default Green) */
+/* Theme 1: sa24care (Default Green) */
 [data-theme='default'], :root {
   --primary-color: #14532d;
   --primary-light: #166534;

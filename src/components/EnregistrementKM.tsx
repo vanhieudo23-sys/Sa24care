@@ -36,7 +36,7 @@ export default function EnregistrementKM() {
     } catch {
       setToast('Erreur réseau — conservé localement');
 
-      const key = `careflow_km_${user?.id || 'staff'}`;
+      const key = `sa24care_km_${user?.id || 'staff'}`;
       const existing = JSON.parse(localStorage.getItem(key) || '[]');
       existing.unshift({ date: today, distanceKm: parseFloat(distanceKm), comment, timestamp: Date.now() });
       localStorage.setItem(key, JSON.stringify(existing.slice(0, 50)));

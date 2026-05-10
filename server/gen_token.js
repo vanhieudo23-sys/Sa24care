@@ -7,7 +7,7 @@ async function main() {
   if (user) {
     const token = jwt.sign(
       { id: user.id, email: user.email, role: user.role },
-      'sa24-careflow-secret-key-2026-production-change-me',
+      'sa24care-secret-key-2026-production-change-me',
       { expiresIn: '7d' }
     );
     console.log('TOKEN:', token);

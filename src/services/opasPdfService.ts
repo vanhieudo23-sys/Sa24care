@@ -12,8 +12,8 @@ const SA24 = {
   addrLine1: "Rue de l'Envers 19",
   addrLine2: "2605 Sonceboz",
   tel: "+41 79 952 41 22",
-  email: "infos@sa24.ch",
-  web: "www.soins-accompagnement24.ch",
+  email: "infos@sa24care.ch",
+  web: "www.sa24care.ch",
   rcc: "CHE-xxx.xxx.xxx",
 };
 

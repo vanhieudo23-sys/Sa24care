@@ -11,10 +11,10 @@ async function main() {
     // 1. Create Admin User
     const adminPassword = await bcryptjs_1.default.hash('admin123', 10);
     const admin = await prisma.user.upsert({
-        where: { email: 'admin@careflow.ch' },
+        where: { email: 'admin@sa24care.ch' },
         update: {},
         create: {
-            email: 'admin@careflow.ch',
+            email: 'admin@sa24care.ch',
             password: adminPassword,
             name: 'Administrateur',
             role: 'ADMIN',

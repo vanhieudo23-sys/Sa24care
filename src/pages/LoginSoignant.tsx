@@ -81,7 +81,7 @@ const LoginSoignant = () => {
           <div className="ls-logo-row">
             <Logo size={36} />
             <div className="ls-brand">
-              <span className="ls-brand-main">SA24CARE</span>
+              <span className="ls-brand-main">SA24 CARE</span>
               <span className="ls-brand-sub">Espace Soignant</span>
             </div>
           </div>
@@ -134,7 +134,7 @@ const LoginSoignant = () => {
 
         <div className="ls-footer">
           <Heart size={14} />
-          <span>SA24 — Soins & Accompagnement 24</span>
+          <span>SA24 CARE — Soins & Accompagnement 24</span>
         </div>
 
         <Link to="/login" className="ls-admin-link">Espace Administration</Link>

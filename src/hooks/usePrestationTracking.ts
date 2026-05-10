@@ -160,16 +160,16 @@ export function usePrestationTracking() {
   type CarType = 'privee' | 'fonction';
   const [carType, setCarType] = useState<CarType>(() => {
     try {
-      const saved = localStorage.getItem(`careflow_cartype_${selectedCaregiverId}`);
+      const saved = localStorage.getItem(`sa24care_cartype_${selectedCaregiverId}`);
       return (saved === 'fonction' ? 'fonction' : 'privee');
     } catch { return 'privee'; }
   });
   useEffect(() => {
-    localStorage.setItem(`careflow_cartype_${selectedCaregiverId}`, carType);
+    localStorage.setItem(`sa24care_cartype_${selectedCaregiverId}`, carType);
   }, [carType, selectedCaregiverId]);
 
   useEffect(() => {
-    const saved = localStorage.getItem(`careflow_tracking_${selectedCaregiverId}_${selectedDate}`);
+    const saved = localStorage.getItem(`sa24care_tracking_${selectedCaregiverId}_${selectedDate}`);
     if (saved) {
       try {
         setLocalPrestations(new Map(Object.entries(JSON.parse(saved))));
@@ -182,7 +182,7 @@ export function usePrestationTracking() {
   useEffect(() => {
     if (localPrestations.size > 0) {
       localStorage.setItem(
-        `careflow_tracking_${selectedCaregiverId}_${selectedDate}`,
+        `sa24care_tracking_${selectedCaregiverId}_${selectedDate}`,
         JSON.stringify(Object.fromEntries(localPrestations))
       );
     }

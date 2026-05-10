@@ -10,7 +10,7 @@ interface ThemeCtx {
 
 const ThemeContext = createContext<ThemeCtx | null>(null);
 
-const STORAGE_KEY = 'careflow_theme';
+const STORAGE_KEY = 'sa24care_theme';
 
 export function ThemeProvider({ children }: { children: ReactNode }) {
   const [theme, setThemeState] = useState<ThemeMode>(() => {

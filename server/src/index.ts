@@ -39,10 +39,10 @@ app.use((err: any, req: express.Request, res: express.Response, next: express.Ne
   res.status(500).json({ error: 'Something went wrong!' });
 });
 
-// Only listen if run directly
-if (process.env.NODE_ENV !== 'production' || require.main === module) {
+// Démarrage du serveur uniquement si lancé directement et non intégré
+if (process.env.NODE_ENV !== 'production' && !process.env.INTEGRATED) {
   app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
+    console.log(`🚀 Serveur de développement actif sur le port ${PORT}`);
   });
 }
 

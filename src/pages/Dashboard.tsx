@@ -89,7 +89,7 @@ const Dashboard = () => {
               >
                 Bonjour, Direction <Sparkles size={24} className="sparkle-icon" />
               </motion.h1>
-              <p className="welcome-subtitle-v7">État de santé de SA24CARE • {currentTime.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+              <p className="welcome-subtitle-v7">État de santé de SA24 CARE • {currentTime.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
             </div>
           </div>
 
@@ -107,7 +107,7 @@ const Dashboard = () => {
               <NotificationSystem />
               <button className="cf-btn cf-btn-primary">
                 <Zap size={18} />
-                <span>SA24CARE AI</span>
+                <span>SA24 CARE AI</span>
               </button>
             </div>
           </div>
@@ -242,7 +242,7 @@ const Dashboard = () => {
             <div className="ai-insight-card-v7">
               <div className="ai-header">
                 <Sparkles size={20} />
-                <span>SA24CARE Insights IA</span>
+                <span>SA24 CARE Insights IA</span>
               </div>
               <div className="ai-content">
                 <p><strong>Hausse d'activité détectée:</strong> Le volume de facturation a augmenté de 15% par rapport au mois dernier. Prévoyez un renfort administratif pour le recouvrement.</p>

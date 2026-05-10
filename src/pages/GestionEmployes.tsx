@@ -218,7 +218,7 @@ const GestionEmployes = ({ noLayout = false }: { noLayout?: boolean }) => {
         role: (document.querySelector('select') as HTMLSelectElement)?.value || 'Infirmier Diplômé (ID)',
         team: 'Équipe Soins A',
         status: 'Actif',
-        email: 'new@careflow.ch',
+        email: 'new@sa24care.ch',
         phone: '',
         mobile: '',
         address: '',
@@ -542,7 +542,7 @@ const GestionEmployes = ({ noLayout = false }: { noLayout?: boolean }) => {
                       <label>Email professionnel</label>
                       <div className="input-with-icon">
                         <Mail size={14} />
-                        <input type="email" defaultValue={selectedEmployee?.email} placeholder="email@careflow.ch" />
+                        <input type="email" defaultValue={selectedEmployee?.email} placeholder="email@sa24care.ch" />
                       </div>
                     </div>
                     

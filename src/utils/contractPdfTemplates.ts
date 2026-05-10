@@ -10,8 +10,8 @@ const SA24 = {
   name: 'Soins & Accompagnement 24 Sarl',
   addr: "Rue de l'Envers 19, 2605 Sonceboz",
   tel: '+41 79 952 41 22',
-  email: 'infos@sa24.ch',
-  web: 'www.soins-accompagnement24.ch',
+  email: 'infos@sa24care.ch',
+  web: 'www.sa24care.ch',
   dark: [30, 58, 95] as [number, number, number],
   tear: [13, 148, 136] as [number, number, number],
 };
@@ -637,7 +637,7 @@ export function buildEvaluationMenage(
   doc.setFontSize(7);
   doc.setFont('helvetica', 'italic');
   doc.setTextColor(100, 116, 139);
-  doc.text('C = Client, E = Entourage, SA24 = Soins & Accompagnement24', 20, y);
+  doc.text('C = Client, E = Entourage, SA24 CARE = Soins & Accompagnement 24', 20, y);
   y += 7;
 
   // Tasks grid grouped by category

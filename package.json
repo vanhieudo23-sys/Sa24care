@@ -1,12 +1,15 @@
 {
-  "name": "careflow",
+  "name": "sa24care",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "start": "node server.cjs",
+    "start:prod": "pm2 start ecosystem.config.cjs --env production",
+    "stop:prod": "pm2 stop ecosystem.config.cjs",
+    "logs:prod": "pm2 logs sa24care-prod",
     "lint": "eslint .",
     "preview": "vite preview",
     "postinstall": "npx prisma generate --schema=./server/prisma/schema.prisma"

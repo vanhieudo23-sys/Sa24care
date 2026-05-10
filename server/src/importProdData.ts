@@ -1,4 +1,4 @@
-// Import production data into CareFlow SQLite database
+// Import production data into SA24 CARE SQLite database
 import { prisma } from './utils/prisma';
 import * as fs from 'fs';
 import * as path from 'path';
@@ -41,7 +41,7 @@ interface ProdInvoice {
 }
 
 async function main() {
-  console.log('=== CareFlow Production Data Import ===\n');
+  console.log('=== SA24 CARE Production Data Import ===\n');
 
   const dataPath = path.join(process.cwd(), '..', 'exported_data', 'prod_export.json');
   if (!fs.existsSync(dataPath)) {
@@ -199,7 +199,7 @@ async function main() {
 
       const date = v.date ? new Date(v.date) : new Date();
       
-      // Create separate VitalSign records for each type to match CareFlow schema
+      // Create separate VitalSign records for each type to match SA24 CARE schema
       const types = [
         { key: 'blood_pressure_systolic', type: 'Tension Systolique' },
         { key: 'blood_pressure_diastolic', type: 'Tension Diastolique' },

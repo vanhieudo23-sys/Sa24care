@@ -99,7 +99,7 @@ const Login = () => {
           <div className="login-logo">
             <Logo size="medium" variant="standard" />
           </div>
-          <p className="login-brand">SA24</p>
+          <p className="login-brand">SA24 CARE</p>
 
           {/* Title */}
           <h1 className="login-title">
@@ -174,7 +174,7 @@ const Login = () => {
               <span>Conforme LPD</span>
             </div>
             <p>
-              SA24 &middot; Conçu à Berne &middot; Hébergé en Suisse &middot;
+              SA24 CARE &middot; Conçu à Berne &middot; Hébergé en Suisse &middot;
               Données protégées selon la LPD et l'OPDo.
             </p>
           </div>

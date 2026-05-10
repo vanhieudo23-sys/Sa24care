@@ -23,7 +23,7 @@ const Logo: React.FC<LogoProps> = ({ variant = 'standard', size = 'medium', clas
     <div className={`brand-logo-container ${variant} ${className}`} style={{ ...currentSize, display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
       <img 
         src={logoImg} 
-        alt="Logo SA24" 
+        alt="Logo SA24 Care" 
         style={{ 
           width: '100%', 
           height: 'auto', 

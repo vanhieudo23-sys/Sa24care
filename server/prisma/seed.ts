@@ -9,10 +9,10 @@ async function main() {
   // 1. Create Users
   const adminPassword = await bcrypt.hash('admin123', 10);
   await prisma.user.upsert({
-    where: { email: 'admin@careflow.ch' },
+    where: { email: 'admin@sa24care.ch' },
     update: {},
     create: {
-      email: 'admin@careflow.ch',
+      email: 'admin@sa24care.ch',
       password: adminPassword,
       name: 'Administrateur',
       role: 'ADMIN',
@@ -21,10 +21,10 @@ async function main() {
 
   const staffPassword = await bcrypt.hash('soignant123', 10);
   await prisma.user.upsert({
-    where: { email: 'soignant@careflow.ch' },
+    where: { email: 'soignant@sa24care.ch' },
     update: {},
     create: {
-      email: 'soignant@careflow.ch',
+      email: 'soignant@sa24care.ch',
       password: staffPassword,
       name: 'Sophie Martin',
       role: 'NURSE',

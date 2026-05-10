@@ -1,5 +1,5 @@
 /**
- * Centralized configuration for CareFlow application
+ * Centralized configuration for sa24care application
  */
 
 // API Configuration
