@@ -18,6 +18,7 @@ const Portal = () => {
     { id: 'facturation', label: 'Facturation', sub: 'Factures & Tarifs', icon: FileText, color: '#f59e0b', route: '/facturation' },
     { id: 'comptabilite', label: 'Comptabilité', sub: 'Finances & Budget', icon: Book, color: '#064e3b', route: '/comptabilite' },
     { id: 'partenaires', label: 'Partenaires', sub: 'Institutions & Docs', icon: Building2, color: '#3b82f6', route: '/partenaires' },
+    { id: 'soignant', label: 'Espace Soignant', sub: 'Tournées & Vitals', icon: Stethoscope, color: '#ec4899', route: '/login-soignant' },
   ];
 
   const tools = [

@@ -20,7 +20,8 @@ import MonthlyPlanning from './pages/MonthlyPlanning';
 import Absences from './pages/Absences';
 import PartnerPortal from './pages/PartnerPortal';
 import DocumentTest from './pages/DocumentTest';
-import Login from './pages/Login';
+import LoginSoignant from './pages/LoginSoignant';
+import DashboardSoignant from './pages/DashboardSoignant';
 
 function App() {
   return (
@@ -28,6 +29,8 @@ function App() {
       <div className="app-container">
         <Routes>
           <Route path="/login" element={<Login />} />
+          <Route path="/login-soignant" element={<LoginSoignant />} />
+          <Route path="/soignant" element={<DashboardSoignant />} />
           <Route path="/" element={<Portal />} />
           <Route path="/patients" element={<Patients />} />
           <Route path="/patients/import" element={<PatientImport />} />
