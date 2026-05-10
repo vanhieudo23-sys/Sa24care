@@ -6,7 +6,7 @@ import {
   Activity, Calendar, CreditCard, FileText, Heart,
   Stethoscope, Package, Building2, BarChart3, ArrowRight,
   Clock, CheckCircle2, AlertTriangle, ChevronRight,
-  Sparkles, Bell, Zap, Search, MoreHorizontal
+  Sparkles, Bell, Zap, Search, MoreHorizontal, Home
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import api from '../services/api';
