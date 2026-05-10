@@ -33,16 +33,15 @@ const ADMIN_TABS: TabItem[] = [
   { label: 'RH', path: '/rh', icon: Users2 },
   { label: 'Finance', path: '/finance', icon: CreditCard },
   { label: 'OPAS', path: '/opas', icon: Stethoscope },
-  { label: 'Foyer de Jour', path: '/foyer', icon: Building2 },
-  { label: 'Soignants', path: '/soignants', icon: Stethoscope },
-  { label: 'Divers', path: '/divers', icon: Package },
+  { label: 'Foyer de Jour', path: '/foyer-de-jour', icon: Building2 },
+  { label: 'Soignants', path: '/hub-soignants', icon: Stethoscope },
+  { label: 'Divers', path: '/hub-divers', icon: Package },
 ];
 
 const STAFF_TABS: TabItem[] = [
   { label: 'Ma Tournée', path: '/dashboard-soignant', icon: MapPin },
-  { label: 'Planning', path: '/planification', icon: CalendarIcon },
-  { label: 'Feuille de Temps', path: '/feuille-temps', icon: Clock },
-  { label: 'Enregistrer', path: '/enregistrer', icon: PlusCircle },
+  { label: 'Planning', path: '/mon-planning', icon: CalendarIcon },
+  { label: 'Enregistrer', path: '/enregistrer-actions', icon: PlusCircle },
   { label: 'Patients', path: '/patients', icon: Heart },
   { label: 'Messages', path: '/messages', icon: Mail },
 ];

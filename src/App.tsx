@@ -73,32 +73,41 @@ function App() {
                   <Route path="/dashboard" element={<ProtectedRoute allowedRoles={['ADMIN']}><Dashboard /></ProtectedRoute>} />
 
                   {/* Patients Module */}
-                  <Route path="/patients" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN']}><Patients /></ProtectedRoute>} />
-                  <Route path="/patients/:id" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN']}><PatientDetails /></ProtectedRoute>} />
+                  <Route path="/patients" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'NURSE']}><Patients /></ProtectedRoute>} />
+                  <Route path="/patients/:id" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'NURSE']}><PatientDetails /></ProtectedRoute>} />
                   <Route path="/contrats-patients" element={<ProtectedRoute allowedRoles={['ADMIN']}><ContratsPatients /></ProtectedRoute>} />
-                  <Route path="/portail-patient" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN']}><PortailPatient /></ProtectedRoute>} />
+                  <Route path="/portail-patient" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'NURSE']}><PortailPatient /></ProtectedRoute>} />
 
                   {/* Planification */}
-                  <Route path="/planification" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN']}><HubPlanification /></ProtectedRoute>} />
-                  <Route path="/planning-quotidien" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN']}><PlanningQuotidien /></ProtectedRoute>} />
+                  <Route path="/planification" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'NURSE', 'EMPLOYEE']}><HubPlanification /></ProtectedRoute>} />
+                  <Route path="/planning-quotidien" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'NURSE', 'EMPLOYEE']}><PlanningQuotidien /></ProtectedRoute>} />
+                  <Route path="/planning-prestations" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'NURSE', 'EMPLOYEE']}><PlanningPrestations /></ProtectedRoute>} />
 
                   {/* RH */}
-                  <Route path="/rh" element={<ProtectedRoute allowedRoles={['ADMIN']}><HubRH /></ProtectedRoute>} />
+                  <Route path="/rh" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF']}><HubRH /></ProtectedRoute>} />
                   <Route path="/salaires" element={<ProtectedRoute allowedRoles={['ADMIN']}><Salaires /></ProtectedRoute>} />
-                  <Route path="/absences" element={<ProtectedRoute allowedRoles={['ADMIN']}><Absences /></ProtectedRoute>} />
+                  <Route path="/absences" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF']}><Absences /></ProtectedRoute>} />
                   <Route path="/gestion-employes" element={<ProtectedRoute allowedRoles={['ADMIN']}><GestionEmployes /></ProtectedRoute>} />
-                  <Route path="/timesheets" element={<ProtectedRoute allowedRoles={['ADMIN']}><EmployeeTimesheet /></ProtectedRoute>} />
+                  <Route path="/timesheets" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF']}><EmployeeTimesheet /></ProtectedRoute>} />
 
                   {/* Finance */}
                   <Route path="/finance" element={<ProtectedRoute allowedRoles={['ADMIN']}><HubFinancier /></ProtectedRoute>} />
+                  <Route path="/hub-financier" element={<ProtectedRoute allowedRoles={['ADMIN']}><HubFinancier /></ProtectedRoute>} />
                   <Route path="/facturation" element={<ProtectedRoute allowedRoles={['ADMIN']}><Facturation /></ProtectedRoute>} />
 
-                  {/* Soignant Dashboard (La nouvelle version) */}
+                  {/* Clinical & Specialized */}
+                  <Route path="/opas" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF', 'NURSE']}><OPAS /></ProtectedRoute>} />
+                  <Route path="/foyer-de-jour" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF', 'NURSE']}><FoyerDeJour /></ProtectedRoute>} />
+                  <Route path="/hub-soignants" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF', 'NURSE']}><HubSoignants /></ProtectedRoute>} />
+                  <Route path="/hub-divers" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF']}><HubDivers /></ProtectedRoute>} />
+                  <Route path="/messages" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF', 'NURSE', 'EMPLOYEE']}><Messages /></ProtectedRoute>} />
+                  <Route path="/stocks" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF']}><Stocks /></ProtectedRoute>} />
+                  <Route path="/plan-menage" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF']}><PlanMenage /></ProtectedRoute>} />
+
+                  {/* Soignant Dashboard */}
                   <Route path="/dashboard-soignant" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'EMPLOYEE', 'NURSE']}><DashboardSoignant /></ProtectedRoute>} />
                   <Route path="/mon-planning" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'EMPLOYEE', 'NURSE']}><StaffDashboard /></ProtectedRoute>} />
-
-                  {/* Fallback */}
-                  <Route path="*" element={<Navigate to="/login" replace />} />
+                  <Route path="/enregistrer-actions" element={<ProtectedRoute allowedRoles={['STAFF', 'ADMIN', 'EMPLOYEE', 'NURSE']}><EnregistrerActions /></ProtectedRoute>} />
                 </Routes>
               </ErrorBoundary>
             </Router>

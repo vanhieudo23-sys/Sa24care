@@ -6,9 +6,9 @@ const prisma = new PrismaClient();
 async function main() {
   console.log('Seeding database...');
 
-  // 1. Create Admin User
+  // 1. Create Users
   const adminPassword = await bcrypt.hash('admin123', 10);
-  const admin = await prisma.user.upsert({
+  await prisma.user.upsert({
     where: { email: 'admin@careflow.ch' },
     update: {},
     create: {
@@ -18,7 +18,19 @@ async function main() {
       role: 'ADMIN',
     },
   });
-  console.log('Created admin user:', admin.email);
+
+  const staffPassword = await bcrypt.hash('soignant123', 10);
+  await prisma.user.upsert({
+    where: { email: 'soignant@careflow.ch' },
+    update: {},
+    create: {
+      email: 'soignant@careflow.ch',
+      password: staffPassword,
+      name: 'Sophie Martin',
+      role: 'NURSE',
+    },
+  });
+  console.log('Users seeded: Admin and Soignant');
 
   // 2. Create Patients
   const patient1 = await prisma.patient.create({
