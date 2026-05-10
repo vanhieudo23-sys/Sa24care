@@ -1,7 +1,7 @@
 import api from './api';
 
-export const getStaff = async () => {
-  const response = await api.get('/planning/staff');
+export const getPlanningStaff = async (params?: any) => {
+  const response = await api.get('/planning/staff', { params });
   return response.data;
 };
 

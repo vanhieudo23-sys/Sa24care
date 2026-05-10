@@ -1,232 +1,136 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
+import Layout from '../components/Layout';
 import { 
-  Key, ShieldCheck, FilePlus2, Download, ChevronRight, 
-  Upload, UserCircle2, Mail, Fingerprint, Scissors, HelpCircle, Bot
+  Building2, Users, FileText, MessageSquare, 
+  ShieldCheck, Share2, Plus, Search, 
+  ExternalLink, CheckCircle2, Clock, Mail,
+  Smartphone, Briefcase, Globe, Sparkles, ChevronRight
 } from 'lucide-react';
 import './PartnerPortal.css';
 
 const PartnerPortal = () => {
-  const [activeTab, setActiveTab] = useState('code');
-  const [isLogged, setIsLogged] = useState(false);
+  const [activeTab, setActiveTab] = useState('partenaires');
 
-  const handleAccess = () => {
-    setIsLogged(true);
-  };
+  const partners = [
+    { id: 1, name: 'Dr. Martin Müller', type: 'Médecin Traitant', patients: 12, status: 'Connecté', lastActive: '1h' },
+    { id: 2, name: 'Hôpital de Bienne', type: 'Institution', patients: 5, status: 'En attente', lastActive: '2j' },
+    { id: 3, name: 'CMS Moutier', type: 'Spitex / Partenaire', patients: 8, status: 'Connecté', lastActive: '15m' }
+  ];
 
-  if (isLogged) {
-    return <PartnerDashboard onLogout={() => setIsLogged(false)} />;
-  }
-
-  return (
-    <div className="partner-portal-page">
-      {/* Institutional Header */}
-      <header className="pp-header">
-        <div className="pp-brand">
-          <div className="pp-logo">
-             <div className="logo-graphic">
-               <span className="l-soins">soins &</span>
-               <span className="l-acc">accompagnement</span>
-               <span className="l-24">24</span>
-             </div>
-          </div>
-          <div className="pp-title">
-            <h1>Portail Partenaires</h1>
-            <p>Soins & Accompagnement 24 Sàrl</p>
-          </div>
-        </div>
-        <div className="pp-status-badge">
-           <ShieldCheck size={16} />
-           <span>Espace collaboratif sécurisé — LPD RS 235.1</span>
-        </div>
-      </header>
-
-      {/* Main Access Tabs */}
-      <div className="pp-access-container">
-        <div className="pp-tab-nav">
-          <button className={activeTab === 'code' ? 'active' : ''} onClick={() => setActiveTab('code')}>
-            <Key size={18} /> Code d'accès
-          </button>
-          <button className={activeTab === 'avs' ? 'active' : ''} onClick={() => setActiveTab('avs')}>
-            <ShieldCheck size={18} /> Accès par AVS
-          </button>
-          <button className={activeTab === 'demande' ? 'active' : ''} onClick={() => setActiveTab('demande')}>
-            <FilePlus2 size={18} /> Nouvelle demande
-          </button>
-        </div>
-
-        <div className="pp-tab-content animate-fade-in">
-          {activeTab === 'code' && (
-            <div className="pp-form-card">
-              <div className="f-header">
-                 <Key size={24} color="#10b981" />
-                 <h3>Code d'accès</h3>
-                 <p>Entrez le code transmis par notre équipe pour accéder au dossier patient.</p>
-              </div>
-              <div className="f-body">
-                 <label>Votre code d'accès</label>
-                 <input type="text" placeholder="Ex: AB3K7XMN" className="pp-input-large" />
-                 <button className="pp-submit-btn" onClick={handleAccess}>
-                    <ChevronRight size={18}/> Accéder au dossier
-                 </button>
-                 <p className="f-help">Vous n'avez pas de code ? Contactez-nous au <strong>+41 79 952 41 22</strong></p>
-              </div>
-            </div>
-          )}
-
-          {activeTab === 'avs' && (
-            <div className="pp-form-card">
-              <div className="f-header">
-                 <ShieldCheck size={24} color="#2563eb" />
-                 <h3>Accès par numéro AVS</h3>
-                 <p>Entrez le numéro AVS du patient et votre adresse email professionnelle enregistrée.</p>
-              </div>
-              <div className="f-body">
-                 <div className="f-group">
-                    <label>Numéro AVS du patient</label>
-                    <input type="text" placeholder="756.XXXX.XXXX.XX" />
-                 </div>
-                 <div className="f-group">
-                    <label>Votre email professionnel</label>
-                    <input type="email" placeholder="prenom.nom@cabinet.ch" />
-                 </div>
-                 <button className="pp-submit-btn" onClick={handleAccess}>
-                    <ChevronRight size={18}/> Accéder au dossier
-                 </button>
-                 <p className="f-help">Votre email doit être enregistré en tant que partenaire autorisé par notre équipe.</p>
-              </div>
-            </div>
-          )}
-
-          {activeTab === 'demande' && (
-            <div className="pp-request-view">
-               <h3>Annoncer une nouvelle demande</h3>
-               <p className="sub">Deux méthodes pour transmettre le dossier du patient</p>
-               
-               <div className="request-option-card blue">
-                  <div className="opt-icon"><Upload size={24}/></div>
-                  <div className="opt-info">
-                     <strong>1. Déposer le dossier</strong>
-                     <p>Importez les documents (photos, PDF, ordonnance, assurance, décision curatelle). L'IA extrait automatiquement les données du patient.</p>
-                  </div>
-               </div>
-
-               <div className="request-option-card green">
-                  <div className="opt-icon"><Scissors size={24}/></div>
-                  <div className="opt-info">
-                     <strong>2. Saisie manuelle</strong>
-                     <p>Remplissez le formulaire avec les informations du patient (coordonnées, assurance, besoins cliniques) et joignez les documents nécessaires.</p>
-                  </div>
-               </div>
-            </div>
-          )}
-        </div>
-      </div>
-
-      {/* Promotion Banner */}
-      <div className="pp-promo-banner">
-         <h3>Promouvoir notre partenariat</h3>
-         <p>Téléchargez notre flyer publicitaire avec QR-Code pour partager avec vos collaborateurs</p>
-         <button className="pp-download-btn">
-            <Download size={18} /> Télécharger Flyer PDF
-         </button>
-      </div>
-
-      <div className="pp-assistant-btn">
-         <Bot size={20} /> Assistant SA24
-      </div>
-    </div>
-  );
-};
-
-// Internal Dashboard for Curators / Doctors
-const PartnerDashboard = ({ onLogout }: any) => {
-  const [activeView, setActiveView] = useState('contracts');
+  const documents = [
+    { name: 'Protocole de sortie - Jean-Luc P.', from: 'Hôpital de Bienne', date: '20.04.2026', type: 'PDF' },
+    { name: 'Ordonnance OPAS - Marie T.', from: 'Dr. Müller', date: '19.04.2026', type: 'Scan' }
+  ];
 
   return (
-    <div className="pp-dashboard">
-      <nav className="pp-dash-nav">
-         <div className="pp-logo-small">CF</div>
-         <button className={activeView === 'contracts' ? 'active' : ''} onClick={() => setActiveView('contracts')}>Contrats & Évals</button>
-         <button className={activeView === 'requests' ? 'active' : ''} onClick={() => setActiveView('requests')}>Demandes (API/PC)</button>
-         <button className={activeView === 'letters' ? 'active' : ''} onClick={() => setActiveView('letters')}>Rédaction Courrier</button>
-         <button onClick={onLogout} className="logout-btn">Déconnexion</button>
-      </nav>
+    <Layout title="Portail Partenaires">
+      <div className="partner-v4-container">
+        
+        {/* Header Portail */}
+        <div className="partner-header">
+           <div className="partner-title-box">
+              <h1>Portail Partenaires & Réseau <span className="partner-badge-secure"><ShieldCheck size={14}/> Sécurisé HIN</span></h1>
+              <p>Collaboration avec les médecins, institutions et réseaux de soins</p>
+           </div>
+           <div className="partner-actions">
+              <button className="partner-btn secondary" onClick={() => alert("Interface de partage sécurisé de dossier en cours de développement...")}><Share2 size={18} /> Partager un dossier</button>
+              <button className="partner-btn primary" onClick={() => alert("Formulaire d'ajout de nouveau partenaire au réseau...")}><Plus size={20} /> Nouveau Partenaire</button>
+           </div>
+        </div>
 
-      <div className="pp-dash-content animate-fade-in">
-        {activeView === 'contracts' && (
-          <div className="dash-contracts">
-             <h2>Gestion des Contrats & Évaluations</h2>
-             <div className="dash-grid">
-                <div className="dash-item-card">
-                   <div className="di-icon"><FilePlus2 size={24}/></div>
-                   <h3>Contrat de Ménage</h3>
-                   <p>Générer un contrat d'entretien domestique et aide à la vie.</p>
-                   <button className="dash-action">Créer Contrat</button>
-                </div>
-                <div className="dash-item-card">
-                   <div className="di-icon"><ShieldCheck size={24}/></div>
-                   <h3>Plan de Ménage</h3>
-                   <p>Définir les tâches et fréquences hebdomadaires.</p>
-                   <button className="dash-action">Définir Plan</button>
-                </div>
-                <div className="dash-item-card">
-                   <div className="di-icon"><Key size={24}/></div>
-                   <h3>Contrat de Soins</h3>
-                   <p>Rédiger le contrat cadre pour les prestations LAMal.</p>
-                   <button className="dash-action">Établir Contrat</button>
-                </div>
-             </div>
-          </div>
-        )}
-
-        {activeView === 'requests' && (
-           <div className="dash-requests">
-              <h2>Demandes de Prestations Sociales</h2>
-              <div className="request-forms-list">
-                 <div className="r-form-row">
-                    <div className="rf-info">
-                       <strong>Allocation pour Impotent (API)</strong>
-                       <span>Formulaire officiel et argumentation clinique</span>
-                    </div>
-                    <button className="primary-btn">Nouvelle Demande</button>
-                 </div>
-                 <div className="r-form-row">
-                    <div className="rf-info">
-                       <strong>Prestations Complémentaires (PC)</strong>
-                       <span>Dossier d'aide financière et frais de santé</span>
-                    </div>
-                    <button className="primary-btn">Nouvelle Demande</button>
-                 </div>
+        {/* Network Stats */}
+        <div className="partner-network-grid">
+           <div className="net-card">
+              <div className="net-icon purple"><Building2 size={24}/></div>
+              <div className="net-info">
+                 <span className="net-val">42</span>
+                 <span className="net-label">Institutions Liées</span>
               </div>
            </div>
-        )}
-
-        {activeView === 'letters' && (
-           <div className="dash-letter-writer">
-              <h2>Rédaction Assistée par IA</h2>
-              <div className="writer-container">
-                 <div className="writer-sidebar">
-                    <label>Type de courrier</label>
-                    <select><option>Argumentaire pour API</option><option>Recours PC</option></select>
-                    <label>Arguments clés</label>
-                    <div className="arg-pills">
-                       <span className="pill">Besoin d'aide constante</span>
-                       <span className="pill">Risque de chute élevé</span>
-                       <span className="pill">Isolement social</span>
-                    </div>
-                 </div>
-                 <div className="writer-main">
-                    <div className="letter-preview">
-                       <p>Madame, Monsieur,</p>
-                       <p>En ma qualité de curateur de Mme Janine Houmard, je sollicite par la présente une réévaluation de son droit à l'API...</p>
-                    </div>
-                    <button className="primary-btn mt-1"><Download size={18}/> Télécharger PDF signé</button>
-                 </div>
+           <div className="net-card">
+              <div className="net-icon blue"><Users size={24}/></div>
+              <div className="net-info">
+                 <span className="net-val">128</span>
+                 <span className="net-label">Professionnels</span>
               </div>
            </div>
-        )}
+           <div className="net-card">
+              <div className="net-icon green"><FileText size={24}/></div>
+              <div className="net-info">
+                 <span className="net-val">15</span>
+                 <span className="net-label">Docs reçus (24h)</span>
+              </div>
+           </div>
+        </div>
+
+        <div className="partner-main-layout">
+           
+           {/* Section Réseau */}
+           <div className="partner-section network">
+              <div className="section-header">
+                 <div className="header-left">
+                    <button className={activeTab === 'partenaires' ? 'active' : ''} onClick={() => setActiveTab('partenaires')}>Mon Réseau</button>
+                    <button className={activeTab === 'invitations' ? 'active' : ''} onClick={() => setActiveTab('invitations')}>Invitations</button>
+                 </div>
+                 <div className="header-search">
+                    <Search size={16} />
+                    <input type="text" placeholder="Rechercher..." />
+                 </div>
+              </div>
+
+              <div className="partner-list">
+                 {partners.map(p => (
+                    <div key={p.id} className="partner-row">
+                       <div className="p-avatar">{(p.name[0] === 'D' ? 'Dr' : p.name[0])}</div>
+                       <div className="p-main-info">
+                          <span className="p-name">{p.name}</span>
+                          <span className="p-type">{p.type}</span>
+                       </div>
+                       <div className="p-stats-box">
+                          <span className="p-patients-count"><b>{p.patients}</b> patients partagés</span>
+                          <span className="p-last-active">Vu il y a {p.lastActive}</span>
+                       </div>
+                       <div className={`p-status-tag ${p.status.toLowerCase().replace(/\s/g, '-')}`}>
+                          {p.status}
+                       </div>
+                       <button className="p-msg-btn" title="Envoyer un message sécurisé" onClick={() => alert(`Ouverture de la messagerie sécurisée HIN avec ${p.name}...`)}><MessageSquare size={18}/></button>
+                       <ChevronRight size={20} className="p-arrow" />
+                    </div>
+                 ))}
+              </div>
+           </div>
+
+           {/* Side Activity */}
+           <div className="partner-side-panel">
+              <div className="side-box docs">
+                 <h3><FileText size={18} /> Documents Récents</h3>
+                 <div className="doc-list">
+                    {documents.map((doc, i) => (
+                       <div key={i} className="doc-item">
+                          <div className="doc-icon"><FileText size={16} /></div>
+                          <div className="doc-info">
+                             <span className="doc-name">{doc.name}</span>
+                             <span className="doc-meta">{doc.from} • {doc.date}</span>
+                          </div>
+                          <ExternalLink size={14} className="doc-link" />
+                       </div>
+                    ))}
+                 </div>
+                 <button className="btn-view-all">Tout voir</button>
+              </div>
+
+              <div className="side-box invite-ai">
+                 <div className="ai-badge"><Sparkles size={14} /> IA</div>
+                 <h3>Recommandations Réseau</h3>
+                 <p>Basé sur vos patients à Bienne, nous vous suggérons de contacter la Clinique des Tilleuls.</p>
+                 <button className="btn-ai-connect">Se connecter</button>
+              </div>
+           </div>
+
+        </div>
+
       </div>
-    </div>
+    </Layout>
   );
 };
 

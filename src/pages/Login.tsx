@@ -1,14 +1,14 @@
 import React, { useState } from 'react';
-import { useNavigate } from 'react-router-dom';
-import { 
-  Lock, User, Eye, EyeOff, ShieldCheck, 
-  Users, BarChart3, Globe2, Shield, ArrowRight 
-} from 'lucide-react';
+import { useNavigate, Link } from 'react-router-dom';
+import { Eye, EyeOff, Shield, ArrowRight, Mail, Lock, Heart, MapPin, Building2 } from 'lucide-react';
+import { motion } from 'framer-motion';
 import Logo from '../components/Logo';
+import { useAuthContext } from '../context/AuthContext';
 import './Login.css';
 
 const Login = () => {
   const navigate = useNavigate();
+  const { setAuth } = useAuthContext();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [smsCode, setSmsCode] = useState('');
@@ -23,27 +23,27 @@ const Login = () => {
     e.preventDefault();
     setIsLoading(true);
     setError('');
-    
     try {
-      const response = await fetch('http://localhost:5000/api/auth/login', {
+      const API_URL = import.meta.env.VITE_API_URL || '/api';
+      const response = await fetch(`${API_URL}/auth/login`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email, password })
       });
-      
       const data = await response.json();
-      
-      if (!response.ok) throw new Error(data.error || 'Login failed');
-      
+      if (!response.ok) throw new Error(data.error || 'Identifiants invalides');
       if (data.requires2FA) {
         setRequires2FA(true);
         setTempToken(data.tempToken);
         setMaskedPhone(data.phone);
       } else {
-        // Direct login if 2FA is disabled on backend (not currently the case)
-        localStorage.setItem('token', data.token);
-        localStorage.setItem('user', JSON.stringify(data.user));
-        navigate('/');
+        setAuth(data.token, data.user);
+        const role = data.user?.role;
+        if (role === 'STAFF') {
+          navigate('/soignant');
+        } else {
+          navigate('/dashboard');
+        }
       }
     } catch (err: any) {
       setError(err.message);
@@ -56,24 +56,22 @@ const Login = () => {
     e.preventDefault();
     setIsLoading(true);
     setError('');
-
     try {
-      const response = await fetch('http://localhost:5000/api/auth/verify-sms', {
+       const API_URL = import.meta.env.VITE_API_URL || '/api';
+      const response = await fetch(`${API_URL}/auth/verify-sms`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ 
-          tempToken, 
-          code: smsCode, 
-          phone: "+41790000000" // Hardcoded matching the backend simulation for now
-        })
+        body: JSON.stringify({ tempToken, code: smsCode })
       });
-
       const data = await response.json();
-      if (!response.ok) throw new Error(data.error || 'Verification failed');
-
-      localStorage.setItem('token', data.token);
-      localStorage.setItem('user', JSON.stringify(data.user));
-      navigate('/');
+      if (!response.ok) throw new Error(data.error || 'Code invalide');
+      setAuth(data.token, data.user);
+      const role = data.user?.role;
+      if (role === 'STAFF') {
+        navigate('/soignant');
+      } else {
+        navigate('/dashboard');
+      }
     } catch (err: any) {
       setError(err.message);
     } finally {
@@ -82,144 +80,108 @@ const Login = () => {
   };
 
   return (
-    <div className="sa24-login-page">
-      {/* Left Branding Panel */}
-      <div className="login-branding-panel">
-        <div className="branding-content">
-          <div className="brand-header-row">
-             <div className="logo-white-box">
-                <Logo size="small" variant="standard" />
-             </div>
-             <div className="brand-header-text">
-                <span className="bh-small">SOINS ET ACCOMPAGNEMENT</span>
-                <span className="bh-large">24</span>
-             </div>
-          </div>
+    <div className="login-page">
+      <motion.div
+        className="login-card"
+        initial={{ opacity: 0, y: 16 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ duration: 0.5, ease: 'easeOut' }}
+      >
+        {/* Alps silhouette */}
+        <div className="login-alps" aria-hidden="true">
+          <svg viewBox="0 0 400 60" preserveAspectRatio="none" className="login-alps-svg">
+            <path d="M0 60 L40 20 L75 35 L110 8 L160 28 L200 5 L250 22 L310 10 L350 30 L400 15 L400 60 Z" />
+          </svg>
+        </div>
 
-          <h1 className="welcome-title">
-            Bienvenue <br />
-            <span className="gradient-text">chez SA24</span>
+        <div className="login-card-body">
+          {/* Logo + Brand */}
+          <div className="login-logo">
+            <Logo size="medium" variant="standard" />
+          </div>
+          <p className="login-brand">SA24</p>
+
+          {/* Title */}
+          <h1 className="login-title">
+            {requires2FA ? 'Vérification SMS' : 'Connexion'}
           </h1>
-          <p className="welcome-subtitle">
-            Votre plateforme de gestion professionnelle, <br />
-            conçue pour l'excellence des soins à domicile.
+          <p className="login-subtitle">
+            {requires2FA
+              ? `Code envoyé au ${maskedPhone}`
+              : 'Plateforme sécurisée de gestion des soins à domicile'}
           </p>
 
-          <div className="features-list">
-             <div className="feature-item">
-                <div className="f-icon"><Users size={18}/></div>
-                <div className="f-text">
-                   <strong>150 employés</strong>
-                   <span>10 équipes · 600 clients</span>
+          {/* Error */}
+          {error && (
+            <div className="login-error">
+              <Shield size={14} />
+              <span>{error}</span>
+            </div>
+          )}
+
+          {/* Form */}
+          <form onSubmit={requires2FA ? handleVerifySMS : handleLogin} className="login-form">
+            {!requires2FA ? (
+              <>
+                <div className="login-input-wrap">
+                  <Mail size={16} className="login-input-icon" />
+                  <input type="email" placeholder="Adresse email" value={email} onChange={e => setEmail(e.target.value)} required />
                 </div>
-             </div>
-             <div className="feature-item">
-                <div className="f-icon"><ShieldCheck size={18}/></div>
-                <div className="f-text">
-                   <strong>Certifié LPD Suisse</strong>
-                   <span>Données chiffrées · ISO 27001</span>
+                <div className="login-input-wrap">
+                  <Lock size={16} className="login-input-icon" />
+                  <input type={showPassword ? 'text' : 'password'} placeholder="Mot de passe" value={password} onChange={e => setPassword(e.target.value)} required />
+                  <button type="button" className="login-eye" onClick={() => setShowPassword(!showPassword)} tabIndex={-1}>
+                    {showPassword ? <EyeOff size={16} /> : <Eye size={16} />}
+                  </button>
                 </div>
-             </div>
-             <div className="feature-item">
-                <div className="f-icon"><BarChart3 size={18}/></div>
-                <div className="f-text">
-                   <strong>Planification · Facturation · RH</strong>
-                   <span>Comptabilité · Dossiers patients</span>
+              </>
+            ) : (
+              <>
+                <div className="login-input-wrap">
+                  <Shield size={16} className="login-input-icon" />
+                  <input type="text" inputMode="numeric" placeholder="Code à 6 chiffres" value={smsCode} onChange={e => setSmsCode(e.target.value.replace(/\D/g, ''))} maxLength={6} className="login-sms-input" />
                 </div>
-             </div>
+                <span className="login-hint">Code démo : <strong>123456</strong></span>
+              </>
+            )}
+
+            <button type="submit" className="login-btn" disabled={isLoading}>
+              {isLoading ? 'Connexion...' : requires2FA ? 'Vérifier' : 'Se connecter'}
+              {!isLoading && <ArrowRight size={16} />}
+            </button>
+          </form>
+
+          {/* SA24 Info — intégré, discret */}
+          <div className="login-features">
+            <div className="login-feature">
+              <Heart size={15} />
+              <span>Suivi clinique</span>
+            </div>
+            <div className="login-feature">
+              <MapPin size={15} />
+              <span>Planification</span>
+            </div>
+            <div className="login-feature">
+              <Building2 size={15} />
+              <span>Administration</span>
+            </div>
           </div>
 
-          <div className="trust-badges">
-             <span className="badge-pill blue">Sécurisé</span>
-             <span className="badge-pill green">Fabriqué en Suisse</span>
-             <span className="badge-pill yellow">Certifié LPD</span>
-             <span className="badge-pill purple">ISO 27001</span>
+          {/* LPD Footer */}
+          <div className="login-footer">
+            <div className="lpd-badge">
+              <Shield size={11} />
+              <span>Conforme LPD</span>
+            </div>
+            <p>
+              SA24 &middot; Conçu à Berne &middot; Hébergé en Suisse &middot;
+              Données protégées selon la LPD et l'OPDo.
+            </p>
           </div>
+
+          <Link to="/login-soignant" className="login-alt-link">Espace Soignant</Link>
         </div>
-      </div>
-
-      {/* Right Form Panel */}
-      <div className="login-form-panel">
-        <div className="login-card animate-fade-in">
-           <div className="user-avatar-circle">
-              <User size={32} color="white" />
-           </div>
-           <h2>{requires2FA ? 'Vérification SMS' : 'Connexion à SA24'}</h2>
-           <p className="card-sub">
-             {requires2FA 
-               ? `Un code a été envoyé au ${maskedPhone}` 
-               : 'Accédez à votre espace professionnel'}
-           </p>
-
-           {error && <div className="login-error-msg">{error}</div>}
-
-           <form onSubmit={requires2FA ? handleVerifySMS : handleLogin} className="sa24-form">
-              {!requires2FA ? (
-                <>
-                  <div className="sa24-input-group">
-                     <div className="input-with-icon">
-                        <User className="i-icon" size={20} />
-                        <input 
-                          type="email" 
-                          placeholder="votre@email.ch" 
-                          required 
-                          value={email}
-                          onChange={(e) => setEmail(e.target.value)}
-                        />
-                     </div>
-                  </div>
-
-                  <div className="sa24-input-group">
-                     <div className="input-with-icon">
-                        <Lock className="i-icon" size={20} />
-                        <input 
-                           type={showPassword ? "text" : "password"} 
-                           placeholder="Votre mot de passe" 
-                           required 
-                           value={password}
-                           onChange={(e) => setPassword(e.target.value)}
-                        />
-                        <button 
-                           type="button" 
-                           className="password-toggle-btn"
-                           onClick={() => setShowPassword(!showPassword)}
-                        >
-                           {showPassword ? <EyeOff size={18} /> : <Eye size={18} />}
-                        </button>
-                     </div>
-                  </div>
-                </>
-              ) : (
-                <div className="sa24-input-group">
-                  <div className="input-with-icon">
-                    <Shield className="i-icon" size={20} />
-                    <input 
-                      type="text" 
-                      placeholder="Code à 6 chiffres" 
-                      required 
-                      value={smsCode}
-                      onChange={(e) => setSmsCode(e.target.value)}
-                      maxLength={6}
-                    />
-                  </div>
-                </div>
-              )}
-
-              <div className="form-links">
-                 {!requires2FA && <a href="#" className="forgot-pass">Mot de passe oublié ?</a>}
-              </div>
-
-              <button type="submit" className="sa24-submit-btn" disabled={isLoading}>
-                 {isLoading ? 'TRAITEMENT...' : (requires2FA ? 'VÉRIFIER LE CODE' : 'SE CONNECTER')}
-              </button>
-
-              <div className="form-disclaimer">
-                 En vous connectant, vous acceptez notre <a href="#">déclaration de protection des données</a> (LPD Suisse).
-                 <p>SA24 — Accès réservé au personnel autorisé</p>
-              </div>
-           </form>
-        </div>
-      </div>
+      </motion.div>
     </div>
   );
 };

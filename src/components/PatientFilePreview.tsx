@@ -19,7 +19,7 @@ const PatientFilePreview: React.FC<PatientFileProps> = ({ onClose, patient }) =>
 
         <div className="file-content print-area">
           <header className="file-header">
-            <div className="care-logo">CareFlow - Dossier Patient</div>
+            <div className="care-logo">SA24CARE - Dossier Patient</div>
             <div className="export-date">Date d'exportation: {format(new Date(), 'dd.MM.yyyy HH:mm')}</div>
           </header>
 

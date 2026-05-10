@@ -3,190 +3,149 @@ import Layout from '../components/Layout';
 import { 
   BarChart3, PieChart, TrendingUp, Users, DollarSign, 
   Calendar, Filter, Download, ArrowUpRight, ArrowDownRight,
-  Activity, Users2, FileBarChart, ChevronDown
+  Activity, FileBarChart, ChevronDown, Sparkles
 } from 'lucide-react';
 import './Statistics.css';
 
 const Statistics = () => {
   const [activeTab, setActiveTab] = useState('ofs');
-  const [period, setPeriod] = useState('Année');
+  const [period, setPeriod] = useState('2026');
 
   return (
     <Layout title="Rapports & Statistiques">
-      <div className="stats-container">
+      <div className="cf-stats-view">
         
-        {/* Global Filter Bar */}
-        <div className="stats-filter-bar">
-          <div className="period-filters">
-            {['Mois', 'Trimestre', 'Semestre', 'Année'].map(p => (
-              <button 
-                key={p} 
-                className={period === p ? 'active' : ''} 
-                onClick={() => setPeriod(p)}
-              >
-                {p}
-              </button>
-            ))}
-          </div>
-          <div className="filter-actions">
-            <button className="secondary-btn"><Filter size={16} /> Filtres avancés</button>
-            <button className="primary-btn"><Download size={16} /> Exporter Rapport</button>
-          </div>
-        </div>
+        <header className="stats-header-v4">
+           <div className="header-left">
+              <h1>Tableau de Bord Décisionnel <span className="p-count">{period}</span></h1>
+              <p>Indicateurs de performance, rapports OFS et flux patients</p>
+           </div>
+           <div className="header-actions">
+              <button className="stats-action-btn outline"><Calendar size={18} /> Période</button>
+              <button className="stats-action-btn primary"><Download size={18} /> Rapport Annuel PDF</button>
+           </div>
+        </header>
 
-        {/* Navigation Tabs */}
-        <div className="stats-nav-tabs">
-          <button className={activeTab === 'ofs' ? 'active' : ''} onClick={() => setActiveTab('ofs')}>
-            <FileBarChart size={18} /> Rapports OFS
-          </button>
-          <button className={activeTab === 'finance' ? 'active' : ''} onClick={() => setActiveTab('finance')}>
-            <DollarSign size={18} /> Performance Financière
-          </button>
-          <button className={activeTab === 'admissions' ? 'active' : ''} onClick={() => setActiveTab('admissions')}>
-            <Users size={18} /> Flux Patients
-          </button>
-        </div>
+        <nav className="stats-tabs-v4">
+           <button className={activeTab === 'ofs' ? 'active' : ''} onClick={() => setActiveTab('ofs')}><FileBarChart size={18}/> Statistiques OFS</button>
+           <button className={activeTab === 'finance' ? 'active' : ''} onClick={() => setActiveTab('finance')}><DollarSign size={18}/> Rentabilité</button>
+           <button className={activeTab === 'flux' ? 'active' : ''} onClick={() => setActiveTab('flux')}><Activity size={18}/> Flux Patients</button>
+        </nav>
 
-        <div className="stats-content">
-          {activeTab === 'ofs' && (
-            <div className="ofs-report-view animate-fade-in">
-              <div className="ofs-summary-cards">
-                <StatCard label="Patients" value="106" sub="49H / 57F" color="blue" />
-                <StatCard label="Min. Cat. A (Éval)" value="42'606" sub="710.1 h annuelles" color="green" />
-                <StatCard label="Min. Cat. B (Soins)" value="151'596" sub="2'526.6 h annuelles" color="orange" />
-                <StatCard label="Min. Cat. C (Base)" value="453'390" sub="7'556.5 h annuelles" color="purple" />
-              </div>
+        <div className="stats-content-v4">
+           {activeTab === 'ofs' && (
+              <div className="ofs-view-v4 animate-fade-in">
+                 <div className="ofs-summary-v4">
+                    <div className="ofs-stat-card blue">
+                       <span>Total Patients</span>
+                       <strong>106</strong>
+                       <small>49H / 57F</small>
+                    </div>
+                    <div className="ofs-stat-card green">
+                       <span>Minutes Cat. A</span>
+                       <strong>42'606</strong>
+                       <small>Evaluation & Conseils</small>
+                    </div>
+                    <div className="ofs-stat-card orange">
+                       <span>Minutes Cat. B</span>
+                       <strong>151'596</strong>
+                       <small>Soins Techniques</small>
+                    </div>
+                    <div className="ofs-stat-card purple">
+                       <span>Minutes Cat. C</span>
+                       <strong>453'390</strong>
+                       <small>Soins de Base</small>
+                    </div>
+                 </div>
 
-              <div className="ofs-detailed-grid">
-                <div className="ofs-table-card">
-                  <h3>Synthèse par groupe d'âge — 2025</h3>
-                  <table className="ofs-data-table">
-                    <thead>
-                      <tr>
-                        <th>Groupe (OFS)</th>
-                        <th>H</th>
-                        <th>F</th>
-                        <th>Total</th>
-                        <th>Min. A</th>
-                        <th>Min. B</th>
-                        <th>Min. C</th>
-                        <th>Total Min.</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      <tr><td>20-64 ans</td><td>6</td><td>3</td><td>9</td><td>3'617</td><td>12'871</td><td>38'495</td><td><strong>54'983</strong></td></tr>
-                      <tr><td>65-79 ans</td><td>20</td><td>20</td><td>40</td><td>16'078</td><td>57'206</td><td>171'091</td><td><strong>244'375</strong></td></tr>
-                      <tr><td>80+ ans</td><td>23</td><td>34</td><td>57</td><td>22'911</td><td>81'519</td><td>243'804</td><td><strong>348'234</strong></td></tr>
-                      <tr className="total-row"><td>TOTAL</td><td>49</td><td>57</td><td>106</td><td>42'606</td><td>151'596</td><td>453'390</td><td><strong>647'592</strong></td></tr>
-                    </tbody>
-                  </table>
-                </div>
-
-                <div className="ofs-chart-card">
-                   <h3>Répartition A / B / C</h3>
-                   <div className="pie-chart-placeholder">
-                      <div className="pie-slice a" style={{ '--p': 7 } as any}></div>
-                      <div className="pie-slice b" style={{ '--p': 23 } as any}></div>
-                      <div className="pie-slice c" style={{ '--p': 70 } as any}></div>
-                      <div className="pie-labels">
-                        <span><i className="dot a"></i> A = 7%</span>
-                        <span><i className="dot b"></i> B = 23%</span>
-                        <span><i className="dot c"></i> C = 70%</span>
-                      </div>
-                   </div>
-                </div>
-              </div>
-            </div>
-          )}
-
-          {activeTab === 'finance' && (
-            <div className="finance-stats-view animate-fade-in">
-              <div className="revenue-summary">
-                <div className="rev-box">
-                  <span>CA LAMal</span>
-                  <strong>456'890 CHF</strong>
-                  <span className="trend positive"><ArrowUpRight size={14}/> +12%</span>
-                </div>
-                <div className="rev-box">
-                  <span>CA Privé</span>
-                  <strong>89'200 CHF</strong>
-                  <span className="trend positive"><ArrowUpRight size={14}/> +5%</span>
-                </div>
-                <div className="rev-box danger">
-                  <span>Charges & Frais</span>
-                  <strong>312'450 CHF</strong>
-                  <span className="trend negative"><ArrowDownRight size={14}/> -2%</span>
-                </div>
-              </div>
-
-              <div className="finance-chart-section">
-                 <h3>Evolution Mensuelle du CA</h3>
-                 <div className="bar-chart-v2">
-                    {[65, 45, 75, 85, 95, 70, 80, 90, 100, 110, 95, 120].map((val, i) => (
-                      <div key={i} className="bar-wrapper">
-                        <div className="bar" style={{ height: `${val}%` }}></div>
-                        <span>M{i+1}</span>
-                      </div>
-                    ))}
+                 <div className="ofs-main-grid-v4">
+                    <div className="ofs-table-box-v4">
+                       <h3>Synthèse par groupe d'âge — {period}</h3>
+                       <table className="cf-table small">
+                          <thead>
+                             <tr>
+                                <th>Groupe d'âge</th>
+                                <th>Total Patients</th>
+                                <th>Min. A</th>
+                                <th>Min. B</th>
+                                <th>Min. C</th>
+                                <th>Total Min.</th>
+                             </tr>
+                          </thead>
+                          <tbody>
+                             <tr><td>20-64 ans</td><td>9</td><td>3'617</td><td>12'871</td><td>38'495</td><td><strong>54'983</strong></td></tr>
+                             <tr><td>65-79 ans</td><td>40</td><td>16'078</td><td>57'206</td><td>171'091</td><td><strong>244'375</strong></td></tr>
+                             <tr><td>80+ ans</td><td>57</td><td>22'911</td><td>81'519</td><td>243'804</td><td><strong>348'234</strong></td></tr>
+                             <tr className="total-row"><td>TOTAL</td><td>106</td><td>42'606</td><td>151'596</td><td>453'390</td><td><strong>647'592</strong></td></tr>
+                          </tbody>
+                       </table>
+                    </div>
+                    <div className="ofs-chart-box-v4">
+                       <h3>Répartition du temps de soins</h3>
+                       <div className="ofs-chart-placeholder">
+                          {/* Simulated Donut Chart */}
+                          <div className="donut-v4">
+                             <div className="donut-center">
+                                <strong>647k</strong>
+                                <small>Minutes totales</small>
+                             </div>
+                          </div>
+                          <div className="chart-legend-v4">
+                             <div className="cl-item"><span className="dot a"></span> Domaine A (7%)</div>
+                             <div className="cl-item"><span className="dot b"></span> Domaine B (23%)</div>
+                             <div className="cl-item"><span className="dot c"></span> Domaine C (70%)</div>
+                          </div>
+                       </div>
+                    </div>
                  </div>
               </div>
-            </div>
-          )}
+           )}
 
-          {activeTab === 'admissions' && (
-            <div className="admissions-stats-view animate-fade-in">
-               <div className="admission-grid">
-                  <div className="ad-card">
-                    <div className="ad-header">
-                      <Users2 size={24} color="#3b82f6" />
-                      <h3>Nouvelles Admissions</h3>
+           {activeTab === 'finance' && (
+              <div className="finance-view-v4 animate-fade-in">
+                 <div className="finance-top-v4">
+                    <div className="f-card-v4">
+                       <div className="fc-header"><span>Chiffre d'Affaires</span><ArrowUpRight size={18} className="text-green"/></div>
+                       <strong>546'090.00 <small>CHF</small></strong>
                     </div>
-                    <div className="ad-value">24</div>
-                    <p>+4 par rapport au mois dernier</p>
-                  </div>
-                  <div className="ad-card">
-                    <div className="ad-header">
-                      <Archive size={24} color="#ef4444" />
-                      <h3>Fin de Contrat</h3>
+                    <div className="f-card-v4">
+                       <div className="fc-header"><span>Coût de la main d'œuvre</span><ArrowUpRight size={18} className="text-red"/></div>
+                       <strong>312'450.00 <small>CHF</small></strong>
                     </div>
-                    <div className="ad-value">8</div>
-                    <p>Motif principal: Retour à domicile autonome</p>
-                  </div>
-               </div>
+                    <div className="f-card-v4">
+                       <div className="fc-header"><span>Marge Opérationnelle</span><ArrowDownRight size={18} className="text-green"/></div>
+                       <strong>233'640.00 <small>CHF</small></strong>
+                    </div>
+                 </div>
 
-               <div className="admission-history-table mt-2">
-                 <h3>Derniers mouvements</h3>
-                 <table className="stats-simple-table">
-                   <thead>
-                     <tr><th>Date</th><th>Patient</th><th>Type</th><th>Motif</th></tr>
-                   </thead>
-                   <tbody>
-                     <tr><td>18.04.2026</td><td>Marc Voisin</td><td>Admission</td><td>Sortie Hôpital</td></tr>
-                     <tr><td>15.04.2026</td><td>Yvonne Hirschi</td><td>Sortie</td><td>Fin de mandat OPAS</td></tr>
-                     <tr><td>12.04.2026</td><td>Emma Bernard</td><td>Admission</td><td>Nouveau dossier privé</td></tr>
-                   </tbody>
-                 </table>
-               </div>
-            </div>
-          )}
+                 <div className="finance-chart-v4">
+                    <h3>Progression Mensuelle des Revenus</h3>
+                    <div className="bar-chart-v4">
+                       {[40, 55, 45, 70, 85, 60, 75, 90, 80, 95, 100, 110].map((v, i) => (
+                          <div key={i} className="bar-group-v4">
+                             <div className="bar-v4" style={{ height: `${v}%` }}></div>
+                             <span>M{i+1}</span>
+                          </div>
+                       ))}
+                    </div>
+                 </div>
+              </div>
+           )}
         </div>
+
+        <div className="stats-ai-footer">
+           <div className="ai-insight-card">
+              <Sparkles size={24} className="text-amber" />
+              <div className="ai-text">
+                 <strong>Analyse Prédictive IA</strong>
+                 <p>La tendance actuelle suggère une augmentation de 15% des admissions pour le trimestre prochain. Une planification prévisionnelle de 2 nouveaux collaborateurs (équivalent 1.5 EPT) est recommandée pour maintenir la qualité des soins.</p>
+              </div>
+           </div>
+        </div>
+
       </div>
     </Layout>
   );
 };
-
-const StatCard = ({ label, value, sub, color }: any) => (
-  <div className={`stat-mini-box ${color}`}>
-    <span className="label">{label}</span>
-    <strong className="value">{value}</strong>
-    <span className="sub">{sub}</span>
-  </div>
-);
-
-const Archive = ({ size, color }: any) => (
-  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-    <polyline points="21 8 21 21 3 21 3 8"/><rect x="1" y="3" width="22" height="5"/><line x1="10" y1="12" x2="14" y2="12"/>
-  </svg>
-);
 
 export default Statistics;

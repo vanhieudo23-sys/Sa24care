@@ -31,9 +31,9 @@ const SalarySlipPreview: React.FC<SalarySlipProps> = ({ onClose, staffName, role
         <div className="slip-content print-area">
           <header className="slip-header">
             <div className="company-info">
-              <div className="company-logo-placeholder">CareFlow</div>
+              <div className="company-logo-placeholder">SA24CARE</div>
               <div className="company-address">
-                <strong>CareFlow Sàrl</strong><br />
+                <strong>SA24CARE Sàrl</strong><br /><br />
                 Route de Moutier 15<br />
                 2732 Reconvilier<br />
                 CHE-123.456.789 TVA
@@ -122,7 +122,7 @@ const SalarySlipPreview: React.FC<SalarySlipProps> = ({ onClose, staffName, role
           <footer className="slip-footer">
             <p>Versé sur votre compte bancaire le 25 du mois.</p>
             <div className="footer-line"></div>
-            <p className="legal">Document généré par CareFlow ERP - Conforme aux normes suisses</p>
+            <p className="legal">Document généré par SA24CARE ERP - Conforme aux normes suisses</p>
           </footer>
         </div>
       </div>

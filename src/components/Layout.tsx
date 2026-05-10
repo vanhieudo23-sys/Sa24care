@@ -1,10 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import Logo from './Logo';
-import { 
-  LayoutDashboard, Users, Heart, Users2, Calendar, 
-  Stethoscope, FileText, Book, MessageSquare, LogOut, ChevronLeft, CheckCircle, Package, BarChart3, Building2, Globe,
-  Palette, Sun, Moon, Droplets, Leaf, Zap
+import ThemeSelector from './ThemeSelector';
+import { useAuthContext } from '../context/AuthContext';
+import {
+  LayoutDashboard, Heart, Users2, Calendar,
+  Stethoscope, Package, Building2, CreditCard,
+  MapPin, Mail, Clock, LogOut,
+  Menu, X, Home, PlusCircle, Calendar as CalendarIcon,
+  ChevronUp, Palette, Settings, User as UserIcon
 } from 'lucide-react';
 import './Layout.css';
 
@@ -12,137 +16,172 @@ interface LayoutProps {
   children: React.ReactNode;
   title: string;
   showBack?: boolean;
+  extraHeaderContent?: React.ReactNode;
 }
 
-const THEMES = [
-  { id: 'default', name: 'CareFlow', icon: Leaf, color: '#14532d' },
-  { id: 'midnight', name: 'Midnight', icon: Moon, color: '#1e3a8a' },
-  { id: 'sunrise', name: 'Sunrise', icon: Sun, color: '#9a3412' },
-  { id: 'forest', name: 'Forest', icon: Droplets, color: '#064e3b' },
-  { id: 'royal', name: 'Royal', icon: Zap, color: '#581c87' },
+interface TabItem {
+  label: string;
+  path: string;
+  icon: any;
+  children?: TabItem[];
+}
+
+const ADMIN_TABS: TabItem[] = [
+  { label: 'Tableau de Bord', path: '/dashboard', icon: LayoutDashboard },
+  { label: 'Patients', path: '/patients', icon: Heart },
+  { label: 'Planification', path: '/planification', icon: Calendar },
+  { label: 'RH', path: '/rh', icon: Users2 },
+  { label: 'Finance', path: '/finance', icon: CreditCard },
+  { label: 'OPAS', path: '/opas', icon: Stethoscope },
+  { label: 'Foyer de Jour', path: '/foyer', icon: Building2 },
+  { label: 'Soignants', path: '/soignants', icon: Stethoscope },
+  { label: 'Divers', path: '/divers', icon: Package },
 ];
 
-const Layout: React.FC<LayoutProps> = ({ children, title, showBack = true }) => {
+const STAFF_TABS: TabItem[] = [
+  { label: 'Ma Tournée', path: '/dashboard-soignant', icon: MapPin },
+  { label: 'Planning', path: '/planification', icon: CalendarIcon },
+  { label: 'Feuille de Temps', path: '/feuille-temps', icon: Clock },
+  { label: 'Enregistrer', path: '/enregistrer', icon: PlusCircle },
+  { label: 'Patients', path: '/patients', icon: Heart },
+  { label: 'Messages', path: '/messages', icon: Mail },
+];
+
+const Layout: React.FC<LayoutProps> = ({ children, title, showBack, extraHeaderContent }) => {
   const navigate = useNavigate();
   const location = useLocation();
-  const [theme, setTheme] = useState(localStorage.getItem('theme') || 'default');
-  const [showThemeMenu, setShowThemeMenu] = useState(false);
+  const { logout, user } = useAuthContext();
+  const [sidebarOpen, setSidebarOpen] = useState(false);
+  const [showUserMenu, setShowUserMenu] = useState(false);
 
-  const isHome = location.pathname === '/';
+  const isStaff = user?.role === 'STAFF' || user?.role === 'NURSE' || user?.role === 'EMPLOYEE';
+  const tabs = isStaff ? STAFF_TABS : ADMIN_TABS;
+  const logoDestination = isStaff ? '/dashboard-soignant' : '/dashboard';
+  const loginDestination = isStaff ? '/login-soignant' : '/login';
 
+  /* Close sidebar on route change (mobile) */
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('theme', theme);
-  }, [theme]);
+    setSidebarOpen(false);
+  }, [location.pathname]);
+
+  const activeTab = tabs.find(t =>
+    location.pathname === t.path || location.pathname.startsWith(t.path + '/')
+  );
+
+  const handleNavClick = (path: string) => {
+    navigate(path);
+    setSidebarOpen(false);
+  };
 
   return (
-    <div className="layout-container" data-theme={theme}>
-      <aside className="layout-sidebar glass">
-        <div className="sidebar-brand" onClick={() => navigate('/')}>
-          <Logo size="small" variant="standard" />
-        </div>
-        
-        <nav className="sidebar-nav">
-          <NavItem icon={LayoutDashboard} label="Dashboard" active={isHome} onClick={() => navigate('/')} />
-          
-          <div className="nav-separator">INSTITUTIONNEL</div>
-          <NavItem icon={Building2} label="Partenaires Institutions" active={location.pathname === '/partenaires'} onClick={() => navigate('/partenaires')} />
-          <NavItem icon={Globe} label="Portail Curateurs/Doc" active={location.pathname === '/portail-partenaire'} onClick={() => navigate('/portail-partenaire')} />
-          <NavItem icon={BarChart3} label="Statistiques & OFS" active={location.pathname.startsWith('/statistiques')} onClick={() => navigate('/statistiques')} />
-          
-          <div className="nav-separator">GESTION PATIENTS</div>
-          <NavItem icon={Heart} label="Liste Patients" active={location.pathname.startsWith('/patients')} onClick={() => navigate('/patients')} />
-          <NavItem icon={Calendar} label="Planning Quotidien" active={location.pathname === '/planification'} onClick={() => navigate('/planification')} />
-          <NavItem icon={Calendar} label="Planning Mensuel" active={location.pathname === '/planning-mensuel'} onClick={() => navigate('/planning-mensuel')} />
-          <NavItem icon={Users} label="Foyer de Jour" active={location.pathname.startsWith('/foyer-de-jour')} onClick={() => navigate('/foyer-de-jour')} />
-          
-          <div className="nav-separator">RESSOURCES HUMAINES</div>
-          <NavItem icon={Users2} label="Collaborateurs" active={location.pathname === '/rh'} onClick={() => navigate('/rh')} />
-          <NavItem icon={FileText} label="Absences & Certificats" active={location.pathname === '/absences'} onClick={() => navigate('/absences')} />
-          <NavItem icon={CheckCircle} label="Espace Soignant" active={location.pathname.startsWith('/mon-planning')} onClick={() => navigate('/mon-planning')} />
-          
-          <div className="nav-separator">MÉTIER & SOINS</div>
-          <NavItem icon={Stethoscope} label="Planification OPAS" active={location.pathname.startsWith('/opas')} onClick={() => navigate('/opas')} />
-          <NavItem icon={Package} label="Stocks & Consommables" active={location.pathname.startsWith('/stocks')} onClick={() => navigate('/stocks')} />
-          
-          <div className="nav-separator">FINANCES & COMPTA</div>
-          <NavItem icon={FileText} label="Facturation" active={location.pathname.startsWith('/facturation')} onClick={() => navigate('/facturation')} />
-          <NavItem icon={Book} label="Comptabilité" active={location.pathname.startsWith('/comptabilite')} onClick={() => navigate('/comptabilite')} />
-        </nav>
+    <div className="cf-layout">
+      {/* Mobile hamburger button */}
+      <button className="cf-hamburger" onClick={() => setSidebarOpen(true)} aria-label="Menu">
+        <Menu size={24} />
+      </button>
 
-        <div className="sidebar-footer">
-          <NavItem icon={LogOut} label="Déconnexion" onClick={() => {
-            localStorage.removeItem('token');
-            navigate('/login');
-          }} />
-        </div>
-      </aside>
+      {/* Sidebar overlay (mobile) */}
+      {sidebarOpen && (
+        <div className="cf-sidebar-overlay" onClick={() => setSidebarOpen(false)} />
+      )}
 
-      <div className="layout-content">
-        <header className="content-header glass">
-          <div className="header-left">
-            {showBack && !isHome && (
-              <button className="back-btn" onClick={() => navigate(-1)}>
-                <ChevronLeft size={20} />
-              </button>
-            )}
-            <h2>{title}</h2>
+      <nav className={`cf-sidebar ${sidebarOpen ? 'open' : ''}`}>
+        <div className="cf-sidebar-mobile-header">
+          <button className="cf-sidebar-close" onClick={() => setSidebarOpen(false)} aria-label="Fermer">
+            <X size={22} />
+          </button>
+        </div>
+        <div className="cf-logo-container" onClick={() => handleNavClick(logoDestination)}>
+          <Logo size={40} />
+          <div className="cf-logo-text">
+            <span className="cf-logo-main">SA24CARE</span>
+            <span className="cf-logo-sub">Staff Hub</span>
           </div>
-          
-          <div className="header-right">
-            <div className="theme-switcher-container">
-              <button className="header-icon-btn" onClick={() => setShowThemeMenu(!showThemeMenu)}>
-                <Palette size={20} />
-              </button>
-              {showThemeMenu && (
-                <div className="theme-menu animate-fade-in glass">
-                  {THEMES.map(t => (
-                    <button key={t.id} className={`theme-option ${theme === t.id ? 'active' : ''}`} onClick={() => { setTheme(t.id); setShowThemeMenu(false); }}>
-                      <t.icon size={16} />
-                      <span>{t.name}</span>
-                      <div className="theme-color-dot" style={{ background: t.color }}></div>
-                    </button>
-                  ))}
-                </div>
-              )}
-            </div>
-            
-            <button className="header-icon-btn">
-              <MessageSquare size={20} />
+        </div>
+
+        <div className="cf-nav-items">
+          {tabs.map(tab => (
+            <button
+              key={tab.label}
+              className={`cf-nav-item ${activeTab?.label === tab.label ? 'active' : ''}`}
+              onClick={() => handleNavClick(tab.path)}
+            >
+              <tab.icon size={20} />
+              <span>{tab.label}</span>
             </button>
-            
-            <div className="user-profile">
-              <div className="user-avatar">AD</div>
-              <div className="user-info">
-                <span className="user-name">Admin</span>
-                <span className="user-role">Superviseur</span>
+          ))}
+        </div>
+
+        <div className="cf-sidebar-footer">
+          <div className={`cf-user-profile ${showUserMenu ? 'active' : ''}`}>
+            {showUserMenu && (
+              <div className="cf-user-menu-popover">
+                <div className="cf-menu-section-label">Apparence</div>
+                <ThemeSelector />
+                <div className="cf-menu-divider" />
+                <button className="cf-menu-item" onClick={() => { logout(); handleNavClick(loginDestination); }}>
+                  <LogOut size={16} />
+                  <span>Déconnexion</span>
+                </button>
               </div>
-            </div>
+            )}
+            <button className="cf-user-card" onClick={() => setShowUserMenu(!showUserMenu)}>
+              <div className="cf-user-avatar">
+                {user?.name?.charAt(0) || <UserIcon size={18} />}
+              </div>
+              <div className="cf-user-info">
+                <span className="cf-user-name">{user?.name || 'Utilisateur'}</span>
+                <span className="cf-user-role">{user?.role || 'Personnel'}</span>
+              </div>
+              <ChevronUp size={16} className={`cf-user-chevron ${showUserMenu ? 'rotate' : ''}`} />
+            </button>
           </div>
-        </header>
-        
-        <main className="main-viewport animate-fade-in">
+        </div>
+      </nav>
+
+      <main className="cf-main">
+        <div className="cf-content">
           {children}
-        </main>
-      </div>
+        </div>
+      </main>
+
+      {/* Mobile bottom navigation */}
+      {isStaff ? (
+        <nav className="cf-bottom-nav">
+          <button className={`cf-bottom-nav-item ${location.pathname.startsWith('/dashboard-soignant') ? 'active' : ''}`} onClick={() => handleNavClick('/dashboard-soignant')}>
+            <MapPin size={22} /><span>Tournée</span>
+          </button>
+          <button className={`cf-bottom-nav-item ${location.pathname.startsWith('/planification') ? 'active' : ''}`} onClick={() => handleNavClick('/planification')}>
+            <Calendar size={22} /><span>Planning</span>
+          </button>
+          <button className={`cf-bottom-nav-item ${location.pathname.startsWith('/feuille-temps') ? 'active' : ''}`} onClick={() => handleNavClick('/feuille-temps')}>
+            <Clock size={22} /><span>Temps</span>
+          </button>
+          <button className={`cf-bottom-nav-item ${location.pathname.startsWith('/enregistrer') ? 'active' : ''}`} onClick={() => handleNavClick('/enregistrer')}>
+            <PlusCircle size={22} /><span>Plus</span>
+          </button>
+        </nav>
+      ) : (
+        <nav className="cf-bottom-nav">
+          <button className={`cf-bottom-nav-item ${location.pathname === '/dashboard' ? 'active' : ''}`} onClick={() => handleNavClick('/dashboard')}>
+            <Home size={22} /><span>Accueil</span>
+          </button>
+          <button className={`cf-bottom-nav-item ${location.pathname.startsWith('/planification') ? 'active' : ''}`} onClick={() => handleNavClick('/planification')}>
+            <Calendar size={22} /><span>Planning</span>
+          </button>
+          <button className={`cf-bottom-nav-item ${location.pathname.startsWith('/patients') ? 'active' : ''}`} onClick={() => handleNavClick('/patients')}>
+            <Heart size={22} /><span>Patients</span>
+          </button>
+          <button className={`cf-bottom-nav-item ${location.pathname.startsWith('/rh') ? 'active' : ''}`} onClick={() => handleNavClick('/rh')}>
+            <Users2 size={22} /><span>RH</span>
+          </button>
+          <button className={`cf-bottom-nav-item ${location.pathname.startsWith('/finance') ? 'active' : ''}`} onClick={() => handleNavClick('/finance')}>
+            <CreditCard size={22} /><span>Finance</span>
+          </button>
+        </nav>
+      )}
     </div>
   );
 };
-
-interface NavItemProps {
-  icon: any;
-  label: string;
-  active?: boolean;
-  onClick: () => void;
-}
-
-const NavItem: React.FC<NavItemProps> = ({ icon: Icon, label, active, onClick }) => (
-  <button className={`nav-item ${active ? 'active' : ''}`} onClick={onClick}>
-    <div className="nav-icon-box">
-      <Icon size={18} />
-    </div>
-    <span>{label}</span>
-  </button>
-);
 
 export default Layout;

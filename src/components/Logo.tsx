@@ -1,9 +1,9 @@
 import React from 'react';
-import logoImg from '../assets/logo.jpg';
+import logoImg from '../assets/logo-sa24.jpg';
 
 interface LogoProps {
   variant?: 'standard' | 'white' | 'minimal';
-  size?: 'small' | 'medium' | 'large';
+  size?: 'small' | 'medium' | 'large' | number;
   className?: string;
 }
 
@@ -14,13 +14,13 @@ const Logo: React.FC<LogoProps> = ({ variant = 'standard', size = 'medium', clas
     large: { width: '240px' },
   };
 
-  const currentSize = sizes[size];
+  const currentSize = typeof size === 'number' ? { width: `${size}px` } : (sizes[size as keyof typeof sizes] || sizes.medium);
 
   // Apply a filter for the white variant to ensure visibility on dark backgrounds
   const filterStyle = variant === 'white' ? { filter: 'brightness(0) invert(1)' } : {};
 
   return (
-    <div className={`brand-logo-container ${variant} ${className}`} style={{ ...currentSize, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+    <div className={`brand-logo-container ${variant} ${className}`} style={{ ...currentSize, display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden' }}>
       <img 
         src={logoImg} 
         alt="Logo SA24" 

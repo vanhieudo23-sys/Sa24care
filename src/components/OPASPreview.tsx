@@ -15,9 +15,9 @@ const OPASPreview: React.FC<OPASPreviewProps> = ({ patient, mandat, prestations,
       {/* Institutional Header */}
       <header className="pdf-header">
         <div className="institution-info">
-          <div className="logo-placeholder">CF</div>
+          <div className="logo-placeholder">S24</div>
           <div className="address">
-            <strong>CareFlow Home Care</strong><br />
+            <strong>SA24CARE Home Care</strong><br />
             Rue du Commerce 15<br />
             1003 Lausanne<br />
             Tél: 021 123 45 67

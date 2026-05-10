@@ -6,6 +6,7 @@ import {
   Building2, Landmark, LogOut, Search, Plus
 } from 'lucide-react';
 import Logo from '../components/Logo';
+import NotificationSystem from '../components/notifications/NotificationSystem';
 import './Portal.css';
 
 const Portal = () => {
@@ -13,12 +14,11 @@ const Portal = () => {
 
   const mainModules = [
     { id: 'patients', label: 'Patients', sub: 'Dossiers & Suivi', icon: Heart, color: '#ef4444', route: '/patients' },
-    { id: 'planification', label: 'Planning', sub: 'Soins & Prestations', icon: Calendar, color: '#10b981', route: '/planification' },
-    { id: 'rh', label: 'RH', sub: 'Personnel & Salaire', icon: Users2, color: '#8b5cf6', route: '/rh' },
-    { id: 'facturation', label: 'Facturation', sub: 'Factures & Tarifs', icon: FileText, color: '#f59e0b', route: '/facturation' },
-    { id: 'comptabilite', label: 'Comptabilité', sub: 'Finances & Budget', icon: Book, color: '#064e3b', route: '/comptabilite' },
+    { id: 'planification', label: 'Hub Planification', sub: 'Soins & Prestations IA', icon: Calendar, color: '#10b981', route: '/hub-planification' },
+    { id: 'rh', label: 'Hub RH', sub: 'Personnel & Salaires', icon: Users2, color: '#8b5cf6', route: '/rh' },
+    { id: 'comptabilite', label: 'Hub Comptabilité', sub: 'Facturation & Finances', icon: Landmark, color: '#0d9488', route: '/hub-financier' },
     { id: 'partenaires', label: 'Partenaires', sub: 'Institutions & Docs', icon: Building2, color: '#3b82f6', route: '/partenaires' },
-    { id: 'soignant', label: 'Espace Soignant', sub: 'Tournées & Vitals', icon: Stethoscope, color: '#ec4899', route: '/login-soignant' },
+    { id: 'opas', label: 'OPAS', sub: 'Ordonnances LAMal', icon: Stethoscope, color: '#f59e0b', route: '/opas' },
   ];
 
   const tools = [
@@ -29,15 +29,15 @@ const Portal = () => {
   ];
 
   const [stats, setStats] = React.useState({ patients: 0, staff: 0, billing: 12450 });
-  const [loading, setLoading] = React.useState(false); // Ne plus bloquer par défaut
+  const [loading, setLoading] = React.useState(true);
 
   React.useEffect(() => {
     const fetchStats = async () => {
       try {
-        const API_BASE = import.meta.env.VITE_API_URL || '/api';
+        const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
         const [p, s] = await Promise.all([
-          fetch(`${API_BASE}/patients`, { headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` } }).then(r => r.json()),
-          fetch(`${API_BASE}/staff`, { headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` } }).then(r => r.json())
+          fetch(`${API_URL}/patients`, { headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` } }).then(r => r.json()),
+          fetch(`${API_URL}/staff`, { headers: { 'Authorization': `Bearer ${localStorage.getItem('token')}` } }).then(r => r.json())
         ]);
         setStats({ 
           patients: Array.isArray(p) ? p.length : 0, 
@@ -53,7 +53,6 @@ const Portal = () => {
     fetchStats();
   }, []);
 
-  if (loading) return <div className="portal-loading">Chargement...</div>;
   return (
     <div className="portal-v2">
       {/* Top Navbar */}
@@ -66,7 +65,7 @@ const Portal = () => {
            <input type="text" placeholder="Rechercher un patient, un collaborateur..." />
         </div>
         <div className="nav-right">
-           <button className="nav-icon-btn"><Bell size={20} /></button>
+            <NotificationSystem />
            <div className="admin-profile">
               <div className="admin-avatar">AD</div>
               <span>Administrateur</span>

@@ -1,14 +1,14 @@
 .absences-stats {
   display: flex;
-  gap: 2rem;
-  margin-bottom: 2.5rem;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
   align-items: center;
 }
 
 .a-stat-card {
   background-color: white;
-  padding: 1.5rem;
-  border-radius: var(--radius-xl);
+  padding: 1rem 1.25rem;
+  border-radius: 16px;
   border: 1px solid #e2e8f0;
   display: flex;
   align-items: center;
@@ -35,7 +35,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-bottom: 2rem;
+  margin-bottom: 1.5rem;
 }
 
 .a-search {
@@ -79,12 +79,12 @@
 
 .cert-card {
   background-color: white;
-  padding: 1.5rem;
-  border-radius: var(--radius-xl);
+  padding: 1.25rem;
+  border-radius: 16px;
   border: 1px solid #e2e8f0;
   display: flex;
   flex-direction: column;
-  gap: 1.5rem;
+  gap: 1rem;
   transition: transform 0.2s;
 }
 
