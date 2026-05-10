@@ -1,31 +1,45 @@
 const express = require('express');
 const path = require('path');
 const app = express();
-const port = process.env.PORT || process.env.SERVER_PORT || 8080;
+const port = process.env.PORT || 8080;
 
-console.log('--- DÉMARRAGE SÉCURISÉ CAREFLOW ---');
-console.log('Port cible :', port);
-
-// Empêcher le crash en cas d'erreur non gérée
-process.on('uncaughtException', (err) => {
-  console.error('💥 CRASH ÉVITÉ (Exception) :', err);
-});
-
-process.on('unhandledRejection', (reason, promise) => {
-  console.error('💥 CRASH ÉVITÉ (Rejection) :', reason);
-});
+console.log('=== DIAGNOSTIC COMPLET CAREFLOW ===');
+console.log('Date/Heure :', new Date().toISOString());
+console.log('Variables ENV :', JSON.stringify({
+  PORT: process.env.PORT,
+  NODE_ENV: process.env.NODE_ENV,
+  HOSTNAME: process.env.HOSTNAME
+}, null, 2));
 
 app.use(express.static(path.join(__dirname, 'dist')));
 
-app.get('/health', (req, res) => res.status(200).send('OK'));
+app.get('/health', (req, res) => res.status(200).send('HEALTH OK'));
 
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'dist', 'index.html'));
+  const indexPath = path.join(__dirname, 'dist', 'index.html');
+  res.sendFile(indexPath, (err) => {
+    if (err) {
+      console.error('❌ Erreur envoi index.html :', err.message);
+      res.status(500).send('Erreur interne (index.html manquant)');
+    }
+  });
 });
 
-app.listen(port, '0.0.0.0', () => {
-  console.log(`🚀 CareFlow est EN LIGNE et RESTE ALLUMÉ sur le port ${port}`);
+const server = app.listen(port, '0.0.0.0', () => {
+  console.log('✅ SERVEUR DÉMARRÉ');
+  console.log('👉 URL Locale : http://localhost:' + port);
+  console.log('👉 Host : 0.0.0.0');
 });
 
-// Garder le processus actif
-setInterval(() => {}, 1000 * 60 * 60);
+server.on('error', (err) => {
+  console.error('❌ ERREUR CRITIQUE SERVEUR :', err);
+  if (err.code === 'EADDRINUSE') {
+    console.log('Le port ' + port + ' est déjà utilisé. Tentative sur le 3000...');
+    app.listen(3000, '0.0.0.0');
+  }
+});
+
+// Garder vivant
+setInterval(() => {
+  if (!server.listening) console.log('⚠️ Attention : Le serveur ne semble plus écouter...');
+}, 10000);
