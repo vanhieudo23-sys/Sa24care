@@ -1,7 +1,7 @@
 const express = require('express');
 const path = require('path');
 const app = express();
-const port = process.env.PORT || process.env.SERVER_PORT || 8080;
+const port = process.env.PORT || process.env.SERVER_PORT || 3000;
 
 console.log('--- DIAGNOSTIC RÉSEAU CAREFLOW ---');
 console.log('Port détecté via ENV :', process.env.PORT);
