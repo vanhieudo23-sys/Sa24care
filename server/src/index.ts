@@ -31,9 +31,7 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok', time: new Date().toISOString() });
 });
 
-app.get('/', (req, res) => {
-  res.send('CareFlow API is running');
-});
+// Health check remains available at /health
 
 // Error handling
 app.use((err: any, req: express.Request, res: express.Response, next: express.NextFunction) => {
