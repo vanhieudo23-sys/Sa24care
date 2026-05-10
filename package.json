@@ -25,7 +25,11 @@
     "tesseract.js": "^5.1.0",
     "recharts": "^2.12.0",
     "clsx": "^2.1.0",
-    "tailwind-merge": "^2.2.0"
+    "tailwind-merge": "^2.2.0",
+    "@prisma/client": "^5.12.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
