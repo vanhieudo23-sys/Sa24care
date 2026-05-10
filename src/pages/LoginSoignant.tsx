@@ -38,7 +38,7 @@ const LoginSoignant = () => {
         setMaskedPhone(data.phone);
       } else {
         setAuth(data.token, data.user);
-        navigate('/soignant');
+        navigate('/dashboard-soignant');
       }
     } catch (err: any) {
       setError(err.message);
@@ -61,7 +61,7 @@ const LoginSoignant = () => {
       const data = await response.json();
       if (!response.ok) throw new Error(data.error || 'Code invalide');
       setAuth(data.token, data.user);
-      navigate('/soignant');
+      navigate('/dashboard-soignant');
     } catch (err: any) {
       setError(err.message);
     } finally {

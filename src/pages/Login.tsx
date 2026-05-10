@@ -39,8 +39,8 @@ const Login = () => {
       } else {
         setAuth(data.token, data.user);
         const role = data.user?.role;
-        if (role === 'STAFF') {
-          navigate('/soignant');
+        if (['STAFF', 'NURSE', 'EMPLOYEE'].includes(role)) {
+          navigate('/dashboard-soignant');
         } else {
           navigate('/dashboard');
         }
@@ -67,8 +67,8 @@ const Login = () => {
       if (!response.ok) throw new Error(data.error || 'Code invalide');
       setAuth(data.token, data.user);
       const role = data.user?.role;
-      if (role === 'STAFF') {
-        navigate('/soignant');
+      if (['STAFF', 'NURSE', 'EMPLOYEE'].includes(role)) {
+        navigate('/dashboard-soignant');
       } else {
         navigate('/dashboard');
       }
