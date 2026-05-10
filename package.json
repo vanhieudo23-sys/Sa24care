@@ -30,7 +30,9 @@
     "@prisma/client": "^5.12.1",
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",
-    "jsonwebtoken": "^9.0.2"
+    "jsonwebtoken": "^9.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",

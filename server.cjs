@@ -13,13 +13,24 @@ if (isLinux) {
 
 console.log('=== FUSION FRONTEND + BACKEND CAREFLOW ===');
 
-// Import du Backend (on le fait après avoir set l'ENV)
+// Import du Backend (avec secours TS-Node)
 try {
   const backendApp = require('./server/dist/index.js');
   app.use(backendApp);
-  console.log('✅ Moteur Backend INTÉGRÉ');
+  console.log('✅ Moteur Backend INTÉGRÉ (Compilé)');
 } catch (err) {
-  console.error('❌ Échec intégration Backend :', err.message);
+  console.log('⚠️ Version compilée introuvable, tentative via TS-Node...');
+  try {
+    require('ts-node').register({ 
+      project: './server/tsconfig.json',
+      transpileOnly: true 
+    });
+    const backendApp = require('./server/src/index.ts');
+    app.use(backendApp.default || backendApp);
+    console.log('✅ Moteur Backend INTÉGRÉ (Source direct)');
+  } catch (tsErr) {
+    console.error('❌ Échec total intégration Backend :', tsErr.message);
+  }
 }
 
 app.use(express.static(path.join(__dirname, 'dist')));
