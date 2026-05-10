@@ -1,25 +1,31 @@
 const express = require('express');
 const path = require('path');
 const app = express();
-const port = process.env.PORT || process.env.SERVER_PORT || 3000;
+const port = process.env.PORT || process.env.SERVER_PORT || 8080;
 
-console.log('--- DIAGNOSTIC RÉSEAU CAREFLOW ---');
-console.log('Port détecté via ENV :', process.env.PORT);
-console.log('Port final utilisé :', port);
+console.log('--- DÉMARRAGE SÉCURISÉ CAREFLOW ---');
+console.log('Port cible :', port);
+
+// Empêcher le crash en cas d'erreur non gérée
+process.on('uncaughtException', (err) => {
+  console.error('💥 CRASH ÉVITÉ (Exception) :', err);
+});
+
+process.on('unhandledRejection', (reason, promise) => {
+  console.error('💥 CRASH ÉVITÉ (Rejection) :', reason);
+});
 
 app.use(express.static(path.join(__dirname, 'dist')));
 
-// Endpoint de test pour Jelastic
 app.get('/health', (req, res) => res.status(200).send('OK'));
 
 app.get('*', (req, res) => {
   res.sendFile(path.join(__dirname, 'dist', 'index.html'));
 });
 
-const server = app.listen(port, '0.0.0.0', () => {
-  console.log(`🚀 CareFlow est EN LIGNE sur le port ${port}`);
+app.listen(port, '0.0.0.0', () => {
+  console.log(`🚀 CareFlow est EN LIGNE et RESTE ALLUMÉ sur le port ${port}`);
 });
 
-server.on('error', (err) => {
-  console.error('❌ ERREUR SERVEUR :', err);
-});
+// Garder le processus actif
+setInterval(() => {}, 1000 * 60 * 60);
