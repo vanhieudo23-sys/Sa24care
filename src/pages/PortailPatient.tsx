@@ -90,7 +90,7 @@ const PortailPatient: React.FC<PortailPatientProps> = ({ noLayout = false }) => 
   );
 
   const content = (
-    <div className="pp-container cf-page-habit">
+    <div className="pp-container cf-hub-root">
         <header className="section-header-v7">
           <div className="title-group">
             <h1 className="plan-main-title">Portail Patient</h1>

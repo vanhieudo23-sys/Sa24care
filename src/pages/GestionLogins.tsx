@@ -138,7 +138,7 @@ const GestionLogins = ({ noLayout = false }: { noLayout?: boolean }) => {
   const roleBadgeClass = (role: string) => `gl-v7-badge gl-v7-badge-${role.toLowerCase()}`;
 
   const content = (
-    <div className="cf-page-habit">
+    <div className="cf-hub-root">
       <header className="section-header-v7">
         <div>
           <h1 className="plan-main-title">Gestion des Logins</h1>

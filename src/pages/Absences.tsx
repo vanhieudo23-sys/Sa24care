@@ -147,7 +147,7 @@ const Absences = ({ noLayout = false }: { noLayout?: boolean }) => {
 
   return (
     <Layout title="" showBack>
-      <div className="absences-page cf-page-habit">
+      <div className="absences-page cf-hub-root">
         <header className="section-header-v7">
            <div>
               <h1 className="plan-main-title">Absences & Certificats</h1>

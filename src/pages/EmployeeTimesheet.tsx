@@ -317,7 +317,7 @@ const EmployeeTimesheet: React.FC<EmployeeTimesheetProps> = ({ noLayout = false 
   }, []);
 
   const content = (
-    <div className="cf-timesheet-view cf-page-habit animate-fade-in">
+    <div className="cf-timesheet-view cf-hub-root animate-fade-in">
       <header className="ts-header-v4">
         <div className="ts-header-left">
           <h1>Feuille de Temps <span className="emp-pill">{employeeName}</span></h1>

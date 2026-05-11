@@ -23,9 +23,8 @@ const Dashboard = () => {
     const timer = setInterval(() => setCurrentTime(new Date()), 1000);
     const fetchData = async () => {
       try {
-        const [billingRes, patientsRes] = await Promise.allSettled([
+        const [billingRes] = await Promise.allSettled([
           api.get('/billing/stats'),
-          api.get('/patients?limit=1'),
         ]);
         const billingStats = billingRes.status === 'fulfilled' ? billingRes.value.data : {};
         setStats(billingStats);
@@ -41,8 +40,6 @@ const Dashboard = () => {
 
   const caMensuel = stats?.chiffreAffairesMensuel || 142500;
   const enAttente = stats?.encaissementEnAttente || 28400;
-  const tauxRecouvrement = stats?.tauxRecouvrement || 80.1;
-  const totalFactures = stats?.totalFactures || 248;
 
   const quickLinks = [
     { label: 'Patients', path: '/patients', icon: Users, color: '#3b82f6', desc: 'Gestion des dossiers' },
@@ -77,28 +74,29 @@ const Dashboard = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="cf-admin-dashboard-v7 cf-page-habit">
+      <div className="cf-admin-dashboard-v7">
         
-        {/* Integrated Welcome Header */}
         <header className="dash-v7-header-premium">
           <div className="welcome-banner-v7">
-            <div className="welcome-avatar-v7">A</div>
+            <div className="welcome-avatar-v7">D</div>
             <div className="welcome-content-v7">
               <motion.h1 
-                initial={{ opacity: 0, y: 10 }}
-                animate={{ opacity: 1, y: 0 }}
+                initial={{ opacity: 0, x: -20 }}
+                animate={{ opacity: 1, x: 0 }}
                 className="welcome-title-v7"
               >
                 Bonjour, Direction <Sparkles size={24} className="sparkle-icon" />
               </motion.h1>
-              <p className="welcome-subtitle-v7">État de santé de SA24 CARE • {currentTime.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}</p>
+              <p className="welcome-subtitle-v7">
+                Vue d'ensemble de SA24 CARE • {currentTime.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}
+              </p>
             </div>
           </div>
 
           <div className="header-controls-v7">
             <div className="dash-search-premium">
               <Search size={18} />
-              <input type="text" placeholder="Rechercher patient, facture..." />
+              <input type="text" placeholder="Rechercher patient, facture, dossier..." />
             </div>
             
             <div className="header-status-v7">
@@ -107,27 +105,21 @@ const Dashboard = () => {
                 <span>{currentTime.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</span>
               </div>
               <NotificationSystem />
-              <button className="cf-btn cf-btn-primary">
-                <Zap size={18} />
-                <span>SA24 CARE AI</span>
-              </button>
             </div>
           </div>
         </header>
 
         <div className="dash-v7-grid">
-          {/* Main Content Column */}
           <div className="dash-v7-main-col">
             
-            {/* KPI Section */}
             <section className="dash-v7-section">
               <div className="section-header">
-                <h3>Performances Clés</h3>
-                <button className="text-btn">Voir rapport complet <ChevronRight size={14} /></button>
+                <h3>Indicateurs Clés</h3>
+                <button className="text-btn">Voir rapport financier <ChevronRight size={16} /></button>
               </div>
               <div className="kpi-grid-v7">
-                <motion.div whileHover={{ y: -5, scale: 1.02 }} className="kpi-card-v7 blue">
-                  <div className="kpi-icon"><DollarSign size={22} /></div>
+                <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 blue">
+                  <div className="kpi-icon"><DollarSign size={24} /></div>
                   <div className="kpi-data">
                     <span className="label">Chiffre d'Affaires</span>
                     <span className="value">{caMensuel.toLocaleString()} <small>CHF</small></span>
@@ -136,28 +128,28 @@ const Dashboard = () => {
                   <div className="kpi-bg-icon"><DollarSign size={80} /></div>
                 </motion.div>
 
-                <motion.div whileHover={{ y: -5, scale: 1.02 }} className="kpi-card-v7 green">
-                  <div className="kpi-icon"><Users size={22} /></div>
+                <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 green">
+                  <div className="kpi-icon"><Users size={24} /></div>
                   <div className="kpi-data">
                     <span className="label">Patients Actifs</span>
                     <span className="value">603</span>
-                    <span className="trend positive"><TrendingUp size={14} /> +14 nouveaux</span>
+                    <span className="trend positive"><TrendingUp size={14} /> +14 ce mois</span>
                   </div>
                   <div className="kpi-bg-icon"><Users size={80} /></div>
                 </motion.div>
 
-                <motion.div whileHover={{ y: -5, scale: 1.02 }} className="kpi-card-v7 amber">
-                  <div className="kpi-icon"><Clock size={22} /></div>
+                <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 amber">
+                  <div className="kpi-icon"><Clock size={24} /></div>
                   <div className="kpi-data">
-                    <span className="label">En Attente</span>
+                    <span className="label">Encaissement Attendu</span>
                     <span className="value">{enAttente.toLocaleString()} <small>CHF</small></span>
                     <span className="trend neutral">248 factures</span>
                   </div>
                   <div className="kpi-bg-icon"><Clock size={80} /></div>
                 </motion.div>
 
-                <motion.div whileHover={{ y: -5, scale: 1.02 }} className="kpi-card-v7 purple">
-                  <div className="kpi-icon"><Zap size={22} /></div>
+                <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 purple">
+                  <div className="kpi-icon"><Activity size={24} /></div>
                   <div className="kpi-data">
                     <span className="label">Taux Occupation</span>
                     <span className="value">87%</span>
@@ -168,20 +160,19 @@ const Dashboard = () => {
               </div>
             </section>
 
-            {/* Charts Section */}
             <section className="dash-v7-section">
               <div className="section-header">
-                <h3>Analytique Financière</h3>
+                <h3>Croissance & Revenus</h3>
                 <div className="chart-tabs">
                   <button className="tab-btn active">Revenus</button>
                   <button className="tab-btn">Charges</button>
-                  <button className="tab-btn">Marge</button>
+                  <button className="tab-btn">Analytique</button>
                 </div>
               </div>
               <div className="chart-card-v7">
                 <div className="chart-legend-v7">
-                  <div className="legend-item"><span className="dot blue"></span> Revenus</div>
-                  <div className="legend-item"><span className="dot amber"></span> Charges</div>
+                  <div className="legend-item"><span className="dot blue"></span> Revenus bruts</div>
+                  <div className="legend-item"><span className="dot amber"></span> Charges fixes</div>
                 </div>
                 <div className="v7-bar-chart">
                   {monthlyRevenue.map((m, i) => (
@@ -190,15 +181,11 @@ const Dashboard = () => {
                         <motion.div 
                           initial={{ height: 0 }}
                           animate={{ height: `${(m.value / maxBar) * 100}%` }}
-                          whileHover={{ scaleX: 1.1, filter: 'brightness(1.2)' }}
-                          transition={{ delay: i * 0.05 }}
                           className="bar-v7 revenue"
                         />
                         <motion.div 
                           initial={{ height: 0 }}
                           animate={{ height: `${(m.charges / maxBar) * 100}%` }}
-                          whileHover={{ scaleX: 1.1, filter: 'brightness(1.2)' }}
-                          transition={{ delay: i * 0.05 + 0.2 }}
                           className="bar-v7 charges"
                         />
                       </div>
@@ -209,64 +196,54 @@ const Dashboard = () => {
               </div>
             </section>
 
-            {/* Quick Access Grid */}
             <section className="dash-v7-section">
               <div className="section-header">
-                <h3>Raccourcis Opérationnels</h3>
+                <h3>Raccourcis de Gestion</h3>
               </div>
               <div className="quick-access-v7">
                 {quickLinks.map((link, i) => (
-                  <motion.button
+                  <button
                     key={i}
-                    whileHover={{ scale: 1.02 }}
-                    whileTap={{ scale: 0.98 }}
                     className="quick-card-v7"
                     onClick={() => navigate(link.path)}
                   >
                     <div className="quick-icon-v7" style={{ background: `${link.color}15`, color: link.color }}>
-                      <link.icon size={24} />
+                      <link.icon size={22} />
                     </div>
                     <div className="quick-info-v7">
                       <strong>{link.label}</strong>
                       <span>{link.desc}</span>
                     </div>
-                    <ChevronRight size={16} className="arrow" />
-                  </motion.button>
+                    <ChevronRight size={18} className="arrow" />
+                  </button>
                 ))}
               </div>
             </section>
           </div>
 
-          {/* Sidebar Column */}
           <div className="dash-v7-side-col">
-            
-            {/* AI Insights Card */}
             <div className="ai-insight-card-v7">
               <div className="ai-header">
                 <Sparkles size={20} />
-                <span>SA24 CARE Insights IA</span>
+                <span>Insights SA24 AI</span>
               </div>
               <div className="ai-content">
-                <p><strong>Hausse d'activité détectée:</strong> Le volume de facturation a augmenté de 15% par rapport au mois dernier. Prévoyez un renfort administratif pour le recouvrement.</p>
-                <div className="ai-actions">
-                  <button className="ai-action-btn">Optimiser le workflow</button>
-                </div>
+                <p><strong>Hausse d'activité détectée:</strong> Le volume de facturation a augmenté de 15%. Pensez à vérifier les dossiers OPAS en attente pour optimiser les encaissements.</p>
+                <button className="ai-action-btn">Analyser les dossiers</button>
               </div>
             </div>
 
-            {/* Recent Activity */}
             <div className="recent-activity-v7">
               <div className="section-header">
                 <h3>Activités Récentes</h3>
-                <button className="icon-btn"><MoreHorizontal size={18} /></button>
+                <button className="icon-btn" style={{ background: 'transparent', border: 'none' }}><MoreHorizontal size={18} /></button>
               </div>
               <div className="activity-list-v7">
                 {[
                   { icon: UserPlus, color: '#3b82f6', text: 'Nouveau patient: Hans-Ulrich Schmid', time: 'Il y a 10 min' },
-                  { icon: CheckCircle2, color: '#10b981', text: 'Facture #4502 validée (Groupe Mutuel)', time: 'Il y a 25 min' },
-                  { icon: AlertTriangle, color: '#f59e0b', text: 'Retard planning: Tournée Bienne-Sud', time: 'Il y a 1h' },
-                  { icon: DollarSign, color: '#7c3aed', text: 'Paiement reçu: 4,250 CHF (CSS)', time: 'Il y a 2h' },
-                  { icon: FileText, color: '#ec4899', text: 'Contrat signé: Mme Petitpierre', time: 'Il y a 4h' },
+                  { icon: CheckCircle2, color: '#10b981', text: 'Facture #4502 validée', time: 'Il y a 25 min' },
+                  { icon: AlertTriangle, color: '#f59e0b', text: 'Retard planning: Tournée Sud', time: 'Il y a 1h' },
+                  { icon: DollarSign, color: '#7c3aed', text: 'Paiement reçu: 4,250 CHF', time: 'Il y a 2h' },
                 ].map((act, i) => (
                   <div key={i} className="activity-item-v7">
                     <div className="act-icon-v7" style={{ background: `${act.color}15`, color: act.color }}>
@@ -279,23 +256,21 @@ const Dashboard = () => {
                   </div>
                 ))}
               </div>
-              <button className="view-all-btn">Voir tout l'historique</button>
+              <button className="view-all-btn">Historique complet</button>
             </div>
 
-            {/* Team Status Mini Widget */}
             <div className="team-status-v7">
                <div className="section-header">
-                 <h3>Équipe en service</h3>
+                 <h3>Équipe Active</h3>
                  <span className="online-count">12 en ligne</span>
                </div>
                <div className="team-avatars-v7">
                  {[1, 2, 3, 4, 5].map(i => (
-                   <div key={i} className="avatar-v7" title="Soignant en service" />
+                   <div key={i} className="avatar-v7" />
                  ))}
                  <div className="avatar-more-v7">+7</div>
                </div>
             </div>
-
           </div>
         </div>
       </div>

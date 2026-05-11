@@ -1,28 +1,26 @@
 /* ================================================================
-   LAYOUT V7 — Pure White Premium
+   LAYOUT V7 — Pure White Premium · Fluid · High Performance
    ================================================================ */
 
 :root {
-  --cf-sidebar-width: 220px;
-  --cf-top-nav-height: 64px;
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 88px;
+  --header-height: 80px;
 }
 
 .cf-layout {
   display: flex;
-  flex-direction: column;
   min-height: 100vh;
-  background: var(--cf-bg-page);
-  font-family: var(--cf-font-sans);
-  overflow-x: hidden;
+  background: var(--bg-color);
+  color: var(--text-main);
+  transition: all 0.4s ease;
 }
 
-/* ================================================================
-   SIDEBAR
-   ================================================================ */
+/* ── Sidebar ─────────────────────────── */
 .cf-sidebar {
-  width: var(--cf-sidebar-width);
-  background: var(--cf-bg);
-  border-right: 1px solid var(--cf-border);
+  width: var(--sidebar-width);
+  background: var(--white);
+  border-right: 1.5px solid var(--glass-border);
   display: flex;
   flex-direction: column;
   position: fixed;
@@ -30,119 +28,145 @@
   bottom: 0;
   left: 0;
   z-index: 1000;
-  padding: 1.25rem 0.75rem;
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 2rem 1rem;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 10px 0 30px rgba(0,0,0,0.02);
 }
 
 .cf-logo-container {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 0 0.5rem 2rem;
+  gap: 1rem;
+  padding: 0 0.5rem 3rem;
   cursor: pointer;
-  transition: transform 0.2s;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
 .cf-logo-container:hover {
-  transform: translateX(4px);
+  transform: scale(1.02) translateX(4px);
 }
 
 .cf-logo-text {
   display: flex;
   flex-direction: column;
-}
-
-.cf-logo-main {
-  font-size: 1.15rem;
-  font-weight: 850;
-  color: var(--cf-text-main);
-  letter-spacing: -0.03em;
   line-height: 1.1;
 }
 
+.cf-logo-main {
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--primary-color);
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+}
+
 .cf-logo-sub {
-  font-size: 0.7rem;
-  font-weight: 600;
-  color: var(--cf-text-sub);
-  opacity: 0.7;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  opacity: 0.8;
+  letter-spacing: 0.05em;
 }
 
 .cf-nav-items {
   flex: 1;
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
-  overflow-y: auto;
+  gap: 0.6rem;
+  padding: 0.5rem 0;
 }
 
 .cf-nav-item {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 0.75rem 0.85rem;
-  border-radius: 12px;
-  color: var(--cf-text-sub);
-  font-weight: 600;
-  font-size: 0.875rem;
-  transition: all 0.2s;
+  gap: 14px;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-xl);
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   background: transparent;
   border: none;
   width: 100%;
   text-align: left;
   cursor: pointer;
+  position: relative;
 }
 
 .cf-nav-item:hover {
-  background: var(--cf-bg-hover);
-  color: var(--cf-text-main);
+  background: var(--bg-color);
+  color: var(--primary-color);
+  transform: translateX(5px);
 }
 
 .cf-nav-item.active {
-  background: var(--cf-primary-light);
-  color: var(--cf-primary);
+  background: var(--accent-soft);
+  color: var(--primary-color);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.08);
+}
+
+.cf-nav-item.active::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 25%;
+  height: 50%;
+  width: 4px;
+  background: var(--primary-color);
+  border-radius: 0 4px 4px 0;
+}
+
+.cf-nav-item svg {
+  flex-shrink: 0;
+  transition: transform 0.3s;
+}
+
+.cf-nav-item.active svg {
+  transform: scale(1.1);
 }
 
 .cf-sidebar-footer {
-  padding-top: 1rem;
-  border-top: 1px solid var(--cf-border);
-  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 1.5px solid var(--glass-border);
+  margin-top: 1rem;
 }
 
-.cf-user-profile {
-  position: relative;
-  width: 100%;
-}
-
+/* ── User Profile Card ───────────────── */
 .cf-user-card {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 0.65rem;
+  padding: 0.85rem;
   width: 100%;
-  background: transparent;
-  border: 1px solid transparent;
-  border-radius: 12px;
+  background: var(--bg-color);
+  border: 1.5px solid var(--glass-border);
+  border-radius: var(--radius-2xl);
   cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   text-align: left;
 }
 
 .cf-user-card:hover {
-  background: var(--cf-bg-hover);
+  background: var(--white);
+  border-color: var(--primary-color);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
 }
 
 .cf-user-avatar {
-  width: 32px;
-  height: 32px;
-  border-radius: 8px;
-  background: var(--cf-primary);
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
   color: white;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-weight: 700;
-  font-size: 0.85rem;
+  font-weight: 800;
+  font-size: 1.1rem;
   flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
 }
 
 .cf-user-info {
@@ -153,260 +177,160 @@
 }
 
 .cf-user-name {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: var(--cf-text-main);
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
 
 .cf-user-role {
-  font-size: 0.7rem;
-  font-weight: 600;
-  color: var(--cf-text-muted);
-  text-transform: capitalize;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
 }
 
-.cf-user-chevron {
-  color: var(--cf-text-muted);
-  transition: transform 0.3s;
-}
-
-.cf-user-chevron.rotate {
-  transform: rotate(180deg);
-}
-
+/* ── User Popover ────────────────────── */
 .cf-user-menu-popover {
   position: absolute;
-  bottom: calc(100% + 8px);
+  bottom: calc(100% + 12px);
   left: 0;
   right: 0;
-  background: var(--cf-bg);
-  border: 1px solid var(--cf-border);
-  border-radius: 14px;
-  padding: 0.75rem;
-  box-shadow: var(--cf-shadow-lg);
+  background: var(--white);
+  border: 1.5px solid var(--glass-border);
+  border-radius: var(--radius-2xl);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-xl);
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  animation: cfSlideUp 0.2s ease-out;
-  z-index: 10;
+  gap: 0.75rem;
+  animation: cfSlideUp 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  z-index: 1010;
 }
 
 @keyframes cfSlideUp {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from { opacity: 0; transform: translateY(20px) scale(0.95); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
 }
 
 .cf-menu-section-label {
-  font-size: 0.65rem;
+  font-size: 0.7rem;
   font-weight: 800;
-  color: var(--cf-text-muted);
+  color: var(--text-muted);
   text-transform: uppercase;
-  letter-spacing: 0.05em;
-  padding: 0 0.25rem 0.25rem;
-}
-
-.cf-menu-divider {
-  height: 1px;
-  background: var(--cf-border);
-  margin: 0.25rem 0;
+  letter-spacing: 0.1em;
+  padding: 0 0.5rem 0.25rem;
 }
 
 .cf-menu-item {
   display: flex;
   align-items: center;
-  gap: 10px;
-  padding: 0.6rem 0.75rem;
-  border-radius: 8px;
-  color: var(--cf-danger);
-  font-size: 0.8rem;
-  font-weight: 600;
+  gap: 12px;
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-lg);
+  color: #ef4444;
+  font-size: 0.9rem;
+  font-weight: 700;
   cursor: pointer;
   width: 100%;
   background: transparent;
-  transition: background 0.2s;
+  transition: all 0.2s;
+  border: none;
 }
 
 .cf-menu-item:hover {
-  background: var(--cf-danger-bg);
+  background: #fef2f2;
+  transform: translateX(3px);
 }
 
-/* ================================================================
-   MAIN CONTENT
-   ================================================================ */
+/* ── Main Layout Engine ──────────────── */
 .cf-main {
   flex: 1;
-  margin-left: var(--cf-sidebar-width);
+  margin-left: var(--sidebar-width);
   display: flex;
   flex-direction: column;
   min-width: 0;
+  transition: margin-left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .cf-content {
-  padding: 1rem 1.5rem;
+  padding: 2.5rem;
   flex: 1;
-}
-
-/* ================================================================
-   UTILITIES
-   ================================================================ */
-.cf-page-habit {
+  max-width: 100%; /* Fully fluid for V7 workstation pattern */
+  width: 100%;
+  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
-  animation: cfFadeIn 0.4s ease-out;
 }
 
-@keyframes cfFadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-.cf-pills-nav {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  background: var(--cf-bg-hover);
-  padding: 0.35rem;
-  border-radius: 14px;
-  border: 1px solid var(--cf-border);
-  width: fit-content;
-  max-width: 100%;
-  overflow-x: auto;
-  white-space: nowrap;
-  scrollbar-width: none;
-}
-
-.cf-pills-nav::-webkit-scrollbar {
-  display: none;
-}
-
-.cf-pill-btn {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 0.5rem 0.85rem;
-  border-radius: 10px;
-  border: none;
-  background: transparent;
-  color: var(--cf-text-sub);
-  font-size: 0.8125rem;
-  font-weight: 700;
-  cursor: pointer;
-  transition: all 0.2s;
-}
-
-.cf-pill-btn.active {
-  background: var(--cf-bg);
-  color: var(--cf-primary);
-  box-shadow: var(--cf-shadow-sm);
-}
-
-/* ================================================================
-   MOBILE HAMBURGER & SIDEBAR OVERLAY
-   ================================================================ */
+/* ── Mobile UI Components ────────────── */
 .cf-hamburger {
   display: none;
   position: fixed;
-  top: 12px;
-  left: 12px;
+  top: 1.25rem;
+  left: 1.25rem;
   z-index: 1100;
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background: var(--cf-bg);
-  border: 1px solid var(--cf-border);
-  color: var(--cf-text-main);
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-xl);
+  background: var(--white);
+  border: 1.5px solid var(--glass-border);
+  color: var(--text-main);
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: var(--cf-shadow-md);
+  box-shadow: var(--shadow-lg);
 }
 
 .cf-sidebar-overlay {
   display: none;
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(15, 23, 42, 0.5);
+  backdrop-filter: blur(4px);
   z-index: 1050;
-}
-
-.cf-sidebar-mobile-header {
-  display: none;
-  justify-content: flex-end;
-  padding: 0.5rem 0.75rem 0;
+  animation: fadeIn 0.3s ease;
 }
 
 .cf-sidebar-close {
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--cf-bg-hover);
-  color: var(--cf-text-sub);
+  background: var(--bg-color);
+  color: var(--text-muted);
   border: none;
   cursor: pointer;
+  margin-bottom: 1rem;
 }
 
-/* ================================================================
-   RESPONSIVE
-   ================================================================ */
-@media (max-width: 1024px) {
-  .cf-sidebar {
-    width: 80px;
-    padding: 1.5rem 0.5rem;
-  }
-  .cf-sidebar .cf-logo-text,
-  .cf-sidebar .cf-nav-item span {
-    display: none;
-  }
-  .cf-main {
-    margin-left: 80px;
-  }
+/* ── Responsive ──────────────────────── */
+@media (max-width: 1200px) {
+  :root { --sidebar-width: var(--sidebar-collapsed-width); }
+  .cf-sidebar { padding: 2rem 0.75rem; align-items: center; }
+  .cf-logo-text, .cf-nav-item span, .cf-user-info, .cf-user-chevron { display: none; }
+  .cf-logo-container { padding: 0 0 3rem; }
+  .cf-nav-item { padding: 1.25rem; justify-content: center; width: 56px; margin: 0 auto; }
+  .cf-user-card { padding: 0.65rem; border-radius: var(--radius-xl); width: 56px; justify-content: center; margin: 0 auto; }
+  .cf-user-avatar { margin: 0; }
 }
 
 @media (max-width: 768px) {
-  .cf-hamburger {
-    display: flex;
-  }
-
-  .cf-sidebar {
-    position: fixed;
-    top: 0;
-    left: -300px;
-    bottom: 0;
-    width: 280px;
-    z-index: 1060;
-    padding: 0.5rem 0.75rem;
-    transition: left 0.25s ease;
-    box-shadow: var(--cf-shadow-xl);
-    overflow-y: auto;
-  }
-
-  .cf-sidebar.open {
-    left: 0;
-  }
-
-  .cf-sidebar .cf-logo-text,
-  .cf-sidebar .cf-nav-item span {
-    display: block;
-  }
-
-  .cf-sidebar-mobile-header {
-    display: flex;
-  }
-
-  .cf-main {
-    margin-left: 0;
-  }
-
-  .cf-content {
-    padding: 0.75rem 0.75rem 5rem;
-  }
+  :root { --sidebar-width: 0px; }
+  .cf-hamburger { display: flex; }
+  .cf-sidebar { left: -300px; width: 280px; align-items: stretch; }
+  .cf-sidebar.open { left: 0; }
+  .cf-logo-text, .cf-nav-item span, .cf-user-info, .cf-user-chevron { display: flex; }
+  .cf-nav-item { width: 100%; justify-content: flex-start; padding: 1rem 1.25rem; }
+  .cf-user-card { width: 100%; justify-content: flex-start; padding: 0.85rem; }
+  .cf-main { margin-left: 0; }
+  .cf-content { padding: 1.5rem 1rem 6rem; }
+  .cf-sidebar-overlay { display: block; }
 }
 
 /* ── Mobile Bottom Navigation ────────── */
@@ -416,42 +340,42 @@
   bottom: 0;
   left: 0;
   right: 0;
-  height: 64px;
-  background: var(--cf-bg);
-  border-top: 1px solid var(--cf-border);
+  height: 72px;
+  background: var(--white);
+  border-top: 1.5px solid var(--glass-border);
   z-index: 1000;
   justify-content: space-around;
   align-items: center;
-  padding: 0 0.5rem;
+  padding: 0 1rem;
   padding-bottom: env(safe-area-inset-bottom, 0px);
-  box-shadow: 0 -2px 12px rgba(0,0,0,0.04);
+  box-shadow: 0 -10px 30px rgba(0,0,0,0.05);
 }
 
 @media (max-width: 768px) {
-  .cf-bottom-nav {
-    display: flex;
-  }
+  .cf-bottom-nav { display: flex; }
 }
 
 .cf-bottom-nav-item {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 3px;
-  padding: 6px 10px;
-  border-radius: 10px;
+  gap: 4px;
+  padding: 8px;
   border: none;
   background: transparent;
-  color: var(--cf-text-muted);
-  font-size: 0.6rem;
-  font-weight: 600;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 800;
   cursor: pointer;
-  transition: all 0.2s;
-  min-width: 48px;
-  min-height: 48px;
-  justify-content: center;
+  transition: all 0.3s;
+  min-width: 60px;
 }
 
 .cf-bottom-nav-item.active {
-  color: var(--cf-primary);
+  color: var(--primary-color);
+  transform: translateY(-4px);
+}
+
+.cf-bottom-nav-item.active svg {
+  filter: drop-shadow(0 4px 8px rgba(16, 185, 129, 0.3));
 }

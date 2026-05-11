@@ -80,7 +80,7 @@ const AmeliorationContinue: React.FC<AmeliorationContinueProps> = ({ noLayout = 
   };
 
   const content = (
-    <div className="ac-app cf-page-habit">
+    <div className="ac-app cf-hub-root">
         {!noLayout && (
         <header className="section-header-v7">
           <div className="title-group">

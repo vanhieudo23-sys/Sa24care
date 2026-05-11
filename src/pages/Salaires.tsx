@@ -498,7 +498,7 @@ const Salaires = ({ noLayout = false }: { noLayout?: boolean }) => {
   );
 
   const content = (
-    <div className="cf-sal-container cf-page-habit">
+    <div className="cf-sal-container cf-hub-root">
       {!noLayout && (
         <header className="section-header-v7">
            <div>

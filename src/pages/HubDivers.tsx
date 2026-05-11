@@ -21,7 +21,7 @@ const HubDivers = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="hub-divers-view cf-page-habit">
+      <div className="hub-divers-view cf-hub-root">
         <header className="section-header-v7">
           <div className="cf-pills-nav">
             {tabs.map(tab => (

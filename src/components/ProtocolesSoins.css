@@ -1,0 +1,169 @@
+/* ProtocolesSoins.css - Premium V7 Style */
+
+.ps-container {
+  padding: 1.5rem;
+  animation: fadeIn 0.4s ease-out;
+}
+
+/* --- Search Bar --- */
+.ps-search {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--white);
+  padding: 0.75rem 1.25rem;
+  border-radius: var(--radius-xl);
+  border: 1.5px solid var(--glass-border);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 2rem;
+  transition: all 0.2s;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.ps-search:focus-within {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+  transform: translateY(-1px);
+}
+
+.ps-search input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: var(--font-sm);
+  font-weight: 600;
+  color: var(--text-main);
+  background: transparent;
+}
+
+.ps-clear {
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.ps-clear:hover {
+  color: var(--text-main);
+}
+
+/* --- Grid & Cards --- */
+.ps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.ps-card {
+  background: var(--white);
+  border-radius: var(--radius-2xl);
+  padding: 1.5rem;
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.ps-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: var(--primary-color);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.ps-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--primary-color);
+}
+
+.ps-card:hover::before {
+  opacity: 1;
+}
+
+.ps-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.ps-card-header svg {
+  color: var(--primary-color);
+}
+
+.ps-code {
+  font-size: var(--font-xs);
+  font-weight: 800;
+  color: var(--text-muted);
+  background: var(--accent-soft);
+  padding: 0.25rem 0.6rem;
+  border-radius: var(--radius-full);
+}
+
+.ps-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin: 0 0 0.5rem 0;
+  line-height: 1.3;
+}
+
+.ps-domain {
+  font-size: var(--font-xs);
+  font-weight: 700;
+  color: var(--primary-color);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 1rem;
+}
+
+.ps-desc {
+  font-size: var(--font-sm);
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  flex: 1;
+}
+
+.ps-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-color);
+  color: var(--text-main);
+  font-size: var(--font-sm);
+  font-weight: 700;
+  transition: all 0.2s;
+  border: 1px solid var(--glass-border);
+}
+
+.ps-link:hover {
+  background: var(--primary-color);
+  color: white;
+  border-color: var(--primary-color);
+}
+
+/* --- Loading State --- */
+.ps-loading {
+  text-align: center;
+  padding: 4rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.6; }
+  50% { opacity: 1; }
+}

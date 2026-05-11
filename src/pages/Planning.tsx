@@ -25,7 +25,7 @@ const Planning = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="cf-planning-view cf-page-habit">
+      <div className="cf-planning-view cf-hub-root">
         
         <header className="planning-header-premium">
            <div className="plan-title-box">

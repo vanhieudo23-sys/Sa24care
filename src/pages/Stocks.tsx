@@ -34,7 +34,7 @@ const Stocks = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="stocks-page cf-page-habit">
+      <div className="stocks-page cf-hub-root">
         <header className="section-header-v7">
           <div className="title-group">
             <h1 className="plan-main-title">Gestion des Stocks</h1>

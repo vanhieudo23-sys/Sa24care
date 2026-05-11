@@ -1370,7 +1370,7 @@ const PatientDetails = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="cf-patient-details-v7 cf-page-habit">
+      <div className="cf-patient-details-v7 cf-hub-root">
         <div className="pp-banner-premium cf-glass-card">
           <div className="pp-profile-header-v7">
             <div className="pp-avatar-v7-large">{patient.lastName[0]}{patient.firstName[0]}</div>

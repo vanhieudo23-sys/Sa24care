@@ -154,7 +154,7 @@ const HubPlanification = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="hp-container-v7 cf-page-habit">
+      <div className="hp-container-v7 cf-hub-root">
         <header className="hp-header-v7">
           <div className="hp-top-bar-v7">
             <div className="hp-title-section">

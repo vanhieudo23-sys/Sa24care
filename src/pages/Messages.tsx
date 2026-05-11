@@ -112,7 +112,7 @@ const Messages: React.FC<MessagesProps> = ({ noLayout = false }) => {
   const ThemeIcon = theme.icon;
 
   const content = (
-    <div className="msg-container cf-page-habit">
+    <div className="msg-container cf-hub-root">
       {/* ── Theme tabs ── */}
       <div className="msg-theme-tabs">
         {THEMES.map(t => {

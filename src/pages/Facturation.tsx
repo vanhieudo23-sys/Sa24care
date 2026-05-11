@@ -466,7 +466,7 @@ const Facturation = ({ noLayout = false }: { noLayout?: boolean }) => {
   );
 
   const content = (
-    <div className="cf-facturation-hub cf-page-habit">
+    <div className="cf-facturation-hub cf-hub-root">
       {!noLayout && (
         <header className="section-header-v7">
           <div className="title-group">

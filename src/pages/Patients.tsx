@@ -691,7 +691,7 @@ const Patients = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="cf-patients-hub cf-page-habit">
+      <div className="cf-hub-root">
           <header className="section-header-v7">
             <div className="title-group">
               <h1 className="plan-main-title">Gestion des Patients</h1>
@@ -734,7 +734,7 @@ const Patients = () => {
             </div>
           </header>
 
-        <div className="hub-content">
+        <div className="hub-content-v7">
           <AnimatePresence mode="wait">
             {activeTab === 'db' && renderListe()}
             {activeTab === 'import' && renderImport()}

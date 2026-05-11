@@ -71,7 +71,7 @@ const HubContent: React.FC = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="hub-soignants-view cf-page-habit">
+      <div className="cf-hub-root">
         <header className="section-header-v7">
           <div className="title-group">
             <h1 className="plan-main-title">Hub Soignants</h1>
@@ -97,7 +97,7 @@ const HubContent: React.FC = () => {
           ))}
         </div>
 
-        <div className="hub-content">
+        <div className="hub-content-v7">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeTab}

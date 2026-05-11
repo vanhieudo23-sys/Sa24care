@@ -234,7 +234,7 @@ const tabIcons: Record<string, React.ElementType> = {
 
   return (
     <Layout title="" showBack>
-      <div className="hub-rh cf-page-habit">
+      <div className="cf-hub-root">
         <header className="section-header-v7">
           <div className="title-group">
             <h1 className="plan-main-title">Hub RH</h1>
@@ -256,11 +256,13 @@ const tabIcons: Record<string, React.ElementType> = {
              <div className="hub-tb-indicator"><div className="hub-tb-dot hub-tb-dot-amber" /><span>{stats[1].value} absences</span></div>
           </div>
         </header>
-        <AnimatePresence mode="wait">
-          <motion.div key={activeTab} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
-            {renderActiveTab()}
-          </motion.div>
-        </AnimatePresence>
+        <div className="hub-content-v7">
+          <AnimatePresence mode="wait">
+            <motion.div key={activeTab} initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -10 }} transition={{ duration: 0.2 }}>
+              {renderActiveTab()}
+            </motion.div>
+          </AnimatePresence>
+        </div>
       </div>
     </Layout>
   );

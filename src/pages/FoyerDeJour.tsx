@@ -60,7 +60,7 @@ const FoyerDeJour = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="foyer-v4-container cf-page-habit">
+      <div className="foyer-v4-container cf-hub-root">
         
         <header className="section-header-v7">
           <div className="title-group">

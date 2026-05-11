@@ -1,129 +1,84 @@
-/* Hub Soignants — Compact mobile-first */
+/* ================================================================
+   SA24CARE HUB SOIGNANTS — Premium V7 · Glassmorphism · Fluid
+   ================================================================ */
 
-.hub-soignants-view {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  padding: 0.75rem;
-}
-
-.title-group {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.hub-content {
-  min-height: 300px;
-}
-
-.hub-header-right {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
-/* ── Section header (compact) ── */
-.section-header-v7 {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0;
-}
-.plan-main-title {
-  font-size: 1.1rem; font-weight: 800; color: #1e293b; margin: 0;
-}
-.plan-subtitle {
-  font-size: 0.75rem; color: #94a3b8; margin: 0;
-}
-
-/* ── Tab pills — icons-only on narrow, icons+label on wide ── */
-.cf-pills-nav {
-  display: flex;
-  gap: 0.35rem;
-  overflow-x: auto;
-  white-space: nowrap;
+.hub-pills-scroll {
   scrollbar-width: none;
-  padding: 0.25rem 0;
+  -ms-overflow-style: none;
 }
-.cf-pills-nav::-webkit-scrollbar { display: none; }
-
-.cf-pill-btn {
-  display: flex; align-items: center; gap: 5px;
-  padding: 0.4rem 0.6rem;
-  border: 1px solid #e2e8f0; border-radius: 10px;
-  background: white; color: #64748b;
-  font-size: 0.72rem; font-weight: 600;
-  cursor: pointer; white-space: nowrap;
-  transition: all 0.15s;
-  flex-shrink: 0;
-}
-.cf-pill-btn:hover { border-color: #3b82f6; color: #3b82f6; }
-.cf-pill-btn.active { background: #3b82f6; color: white; border-color: #3b82f6; }
-.cf-pill-btn svg { flex-shrink: 0; }
-.cf-pill-btn span { display: inline; }
+.hub-pills-scroll::-webkit-scrollbar { display: none; }
 
 /* Mobile: show only icons, reduce padding */
-@media (max-width: 480px) {
-  .hub-soignants-view { padding: 0.5rem; gap: 0.6rem; }
-
-  .cf-pills-nav { gap: 0.25rem; padding: 0.125rem 0; }
-  .cf-pill-btn {
-    padding: 0.45rem 0.5rem;
-    border-radius: 8px;
-    font-size: 0.65rem;
-    gap: 0;
+@media (max-width: 1024px) {
+  .hub-soignants-view {
+    padding: 1.5rem;
+    gap: 1.5rem;
   }
-  .cf-pill-btn span { display: none; }
-  .cf-pill-btn svg { width: 17px; height: 17px; }
-  .cf-pill-btn.active { padding: 0.45rem 0.65rem; }
-  .cf-pill-btn.active span { display: inline; }
+  
+  .plan-main-title {
+    font-size: 1.75rem;
+  }
+}
 
-  .plan-main-title { font-size: 0.95rem; }
-  .plan-subtitle { display: none; }
+@media (max-width: 768px) {
+  .hub-soignants-view {
+    padding: 1rem;
+    gap: 1.25rem;
+  }
 
-  .section-header-v7 { padding: 0.25rem 0; }
+  .section-header-v7 {
+    flex-direction: row;
+    align-items: center;
+    padding-bottom: 1rem;
+  }
 
-  /* Reduce all internal component padding on mobile */
-  .fm-container, .cm-container { padding: 0.5rem !important; }
-  .fm-form-card, .ts-summary-card { padding: 0.75rem !important; }
-  .fm-title, .cm-title { font-size: 0.9rem !important; }
-  .fm-field label, .cm-field label { font-size: 0.68rem !important; }
-  .fm-field input, .fm-field select, .fm-field textarea,
-  .cm-field input, .cm-field select, .cm-field textarea,
-  .cm-item-row input, .cm-item-row select { padding: 0.4rem 0.5rem !important; font-size: 0.8rem !important; }
-  .cm-item-row { gap: 0.25rem !important; }
-  .cm-qty { width: 48px !important; min-width: 48px !important; }
-  .fm-submit, .cm-submit-btn { padding: 0.5rem 1rem !important; font-size: 0.78rem !important; }
-  .fm-row { gap: 0.5rem !important; }
+  .plan-subtitle {
+    display: none;
+  }
 
-  /* Timesheet compact */
-  .cf-timesheet-view { padding: 0.5rem !important; }
-  .ts-header-v4 { margin-bottom: 0.75rem !important; }
-  .ts-header-v4 h1 { font-size: 1rem !important; }
-  .ts-stats-v4 { gap: 0.5rem !important; }
-  .ts-stat-card { padding: 0.6rem !important; }
-  .ts-table-v4 { overflow-x: auto; }
-  .cf-table th, .cf-table td { padding: 0.35rem 0.4rem !important; font-size: 0.68rem !important; }
+  .cf-pills-nav {
+    gap: 0.5rem;
+    padding: 0.5rem;
+  }
 
-  /* Messages compact */
-  .msg-container { padding: 0.5rem !important; }
-  .msg-theme-tabs { gap: 0.3rem !important; }
-  .msg-theme-tab { padding: 0.45rem 0.35rem !important; border-radius: 10px !important; }
-  .msg-theme-label { font-size: 0.62rem !important; }
-  .msg-compose { padding: 0.5rem 0.65rem !important; }
+  .cf-pill-btn {
+    padding: 0.75rem;
+    gap: 0;
+    border-radius: var(--radius-lg);
+  }
+
+  .cf-pill-btn span {
+    display: none;
+  }
+
+  .cf-pill-btn.active {
+    padding: 0.75rem 1.25rem;
+    gap: 0.6rem;
+  }
+
+  .cf-pill-btn.active span {
+    display: inline;
+    font-size: 0.8rem;
+  }
+  
+  .hub-content {
+    padding: 1rem;
+  }
 }
 
 .placeholder-card {
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: 0.75rem; padding: 3rem 2rem;
-  background: var(--cf-bg); border: 1px solid var(--cf-border);
-  border-radius: var(--cf-radius-xl); text-align: center;
-  box-shadow: var(--cf-shadow-xs);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 5rem 2rem;
+  text-align: center;
 }
-.placeholder-card svg { color: var(--cf-text-muted); }
-.placeholder-card h3 { font-size: var(--cf-text-lg); font-weight: 700; color: var(--cf-text-main); margin: 0; }
-.placeholder-card p { font-size: var(--cf-text-sm); color: var(--cf-text-sub); margin: 0; }
 
-.soignant-dashboard-lite { display: flex; flex-direction: column; gap: 1rem; }
+.placeholder-card svg {
+  color: var(--primary-color);
+  opacity: 0.2;
+}
+
+.soignant-dashboard-lite { display: flex; flex-direction: column; gap: 1rem; }

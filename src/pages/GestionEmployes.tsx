@@ -255,7 +255,7 @@ const GestionEmployes = ({ noLayout = false }: { noLayout?: boolean }) => {
   ];
 
   const content = (
-    <div className="ge-v7-container cf-page-habit">
+    <div className="ge-v7-container cf-hub-root">
       {!noLayout && (
         <header className="section-header-v7">
            <div>

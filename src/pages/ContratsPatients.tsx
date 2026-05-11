@@ -670,7 +670,7 @@ const ContratsPatients: React.FC<ContratsPatientsProps> = ({ noLayout = false })
 
   /* ── MAIN ──────────────────────────── */
   const content = (
-    <div className="cf-contrats-page cf-page-habit">
+    <div className="cf-contrats-page cf-hub-root">
       <header className="section-header-v7">
         <div className="cf-pills-nav">
           <button className={`cf-pill-btn ${activeView==='catalog'?'active':''}`} onClick={()=>setActiveView('catalog')}><FileText size={16}/> Contrats & Formulaires</button>

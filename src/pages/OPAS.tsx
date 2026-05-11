@@ -20,7 +20,7 @@ const OPAS = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="cf-opas-view cf-page-habit">
+      <div className="cf-opas-view cf-hub-root">
         <header className="section-header-v7">
           <div className="cf-pills-nav">
             <button 

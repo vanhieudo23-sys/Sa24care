@@ -48,7 +48,7 @@ const GestionStocksAvancee: React.FC<GestionStocksAvanceeProps> = ({ noLayout = 
   }, [items, searchQuery, activeCategory]);
 
   const content = (
-    <div className="gsa-container cf-page-habit">
+    <div className="gsa-container cf-hub-root">
         {!noLayout && (
         <header className="section-header-v7">
           <div className="title-group">

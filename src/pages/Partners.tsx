@@ -24,7 +24,7 @@ const Partners: React.FC<PartnersProps> = ({ noLayout = false }) => {
   ];
 
   const content = (
-    <div className="cf-partners-dashboard cf-page-habit">
+    <div className="cf-partners-dashboard cf-hub-root">
         {!noLayout && (
         <header className="section-header-v7">
           <div className="title-group">
