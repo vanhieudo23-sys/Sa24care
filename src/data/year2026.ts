@@ -152915,7 +152915,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-30_6954518a8bc7e8a7993ad996_C",
@@ -152932,7 +152932,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-30_6954518a8bc7e8a7993ad992_T",
@@ -152966,7 +152966,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-30_695458698612bc42000039c6_C",
@@ -152983,7 +152983,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-30_6954575ff97f9440ac869d1f_C",
@@ -153000,7 +153000,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-30_69526dfa18bb9599e4055a78_C",
@@ -153017,7 +153017,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-31_6954518a8bc7e8a7993ad996_C",
@@ -153034,7 +153034,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-31_6954518a8bc7e8a7993ad992_T",
@@ -153068,7 +153068,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-31_695458698612bc42000039c6_C",
@@ -153085,7 +153085,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-31_6954575ff97f9440ac869d1f_C",
@@ -153102,7 +153102,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-31_69526dfa18bb9599e4055a78_C",
@@ -153119,7 +153119,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-31_695911594d3ec9946564ce10_C",
@@ -153136,7 +153136,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   },
   {
     "id": "manual_2026-05-31_695439049611f853eb38c1e6_C",
@@ -153153,6 +153153,6 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Statut C (généré)"
+    "notes": "Statut: C"
   }
 ];
