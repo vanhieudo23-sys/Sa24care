@@ -6,12 +6,12 @@ const app = express();
 app.get('/ping', (req, res) => res.status(200).send('PONG'));
 app.get('/health', (req, res) => res.json({ status: 'ALIVE', time: new Date() }));
 
-const port = 7979; // Forcé car c'est le seul port autorisé dans votre config Infomaniak
+const port = 8080; // Retour au standard Jelastic maintenant que la compilation est OK
 
 console.log('=== SYSTÈME CAREFLOW DÉMARRAGE ===');
 console.log('Date:', new Date().toISOString());
 console.log('PID:', process.pid);
-console.log('Port Impératif:', port);
+console.log('Port Standard:', port);
 console.log('Node:', process.version);
 console.log('Env:', JSON.stringify({
   PORT: process.env.PORT,
@@ -82,7 +82,12 @@ const server = app.listen(port, '0.0.0.0', () => {
 
 server.on('error', (err) => {
   if (err.code === 'EADDRINUSE') {
-    console.error(`❌ Port ${port} occupé. Tuez le processus avec 'pkill -f node'.`);
+    if (port === 8080) {
+      console.error(`❌ Port 8080 occupé. Tentative sur 7979...`);
+      app.listen(7979, '0.0.0.0');
+    } else {
+      console.error(`❌ Port ${port} occupé. Tuez le processus avec 'pkill -f node'.`);
+    }
   } else {
     console.error('❌ Erreur Serveur:', err);
   }
