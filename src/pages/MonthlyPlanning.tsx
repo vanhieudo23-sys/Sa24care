@@ -12,6 +12,7 @@ import { fr } from 'date-fns/locale';
 
 import Layout from '../components/Layout';
 import { YEAR_2026_PRESTATIONS } from '../data/year2026';
+import { MANUAL_PLANNING_2026 } from '../data/manualPlanning2026';
 import { getStaff } from '../services';
 import './MonthlyPlanning.css';
 
@@ -161,8 +162,16 @@ const MonthlyPlanning = ({
 
   /* --- Logic --- */
   const getStatus = useCallback((empId: string, dateStr: string) => {
+    // 1. Check local overrides (user changes in the current session)
     const key = `${empId}::${dateStr}`;
     if (overrides[key]) return overrides[key];
+
+    // 2. Check manual planning data (synced from production)
+    if (MANUAL_PLANNING_2026[dateStr] && MANUAL_PLANNING_2026[dateStr][empId]) {
+      return MANUAL_PLANNING_2026[dateStr][empId];
+    }
+
+    // 3. Fallback to auto-generated prestations
     return workDayMap.get(empId)?.get(dateStr) || '';
   }, [overrides, workDayMap]);
 
@@ -200,7 +209,7 @@ const MonthlyPlanning = ({
   const calculateTotalT = (empId: string) => {
     return days.reduce((acc, d) => {
       const status = getStatus(empId, format(d, 'yyyy-MM-dd'));
-      return status === 'T' ? acc + 1 : acc;
+      return (status === 'T' || status.includes('T/')) ? acc + 1 : acc;
     }, 0);
   };
 
