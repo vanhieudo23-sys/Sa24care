@@ -36,7 +36,27 @@ model Patient {
   email           String?
   insuranceName   String?
   insuranceNumber String?
-  status          String   @default("ACTIVE") // ACTIVE, INACTIVE, HOSPITALIZED
+  avsNumber       String?
+  status              String   @default("ACTIVE") // ACTIVE, INACTIVE, HOSPITALIZED
+  notes               String?
+  geographicZone      String?
+  buildingAccess      String?
+  latitude            Float?
+  longitude           Float?
+  startDateCare       DateTime?
+  endDateCare         DateTime?
+  primaryEmployeeId   String?
+  primaryEmployeeName String?
+  catTarif            Float?
+  insulinProtocol     String?
+  isSample            Boolean  @default(false)
+  createdById         String?
+  insuranceInfo       String? // JSON string
+  financialContact    String? // JSON string
+  pharmacyName        String?
+  pharmacyPhone       String?
+  pharmacyEmail       String?
+  pharmacyAddress     String?
 
   medications     Medication[]
   observations    Observation[]
@@ -49,6 +69,17 @@ model Patient {
   careContracts   CareContract[]
   planOPASPatient PlanOPASPatient[]     @relation("PatientPlanOPAS")
   planNettoyage   PlanNettoyage[]       @relation("PatientPlanNettoyage")
+  doctors             Doctor[]
+  allergies           Allergy[]
+  changeHistory       ChangeHistoryLog[]
+  medicationChanges   MedicationChangeLog[]
+  insuranceHistory    InsuranceHistoryLog[]
+  alerts              PatientAlert[]
+  specificCares       SpecificCare[]
+  protocols           CareProtocol[]
+  medicalFiles        MedicalFile[]
+  assignedEmployees   AssignedEmployee[]
+  medicalOpinions     MedicalOpinion[]
 
   createdAt           DateTime              @default(now())
   updatedAt           DateTime              @updatedAt
@@ -110,9 +141,26 @@ model Shift {
 model Medication {
   id        String  @id @default(uuid())
   name      String
-  dosage    String // e.g. "1-0-1-0"
-  notes     String?
-  patientId String
+  dosage              String // e.g. "1-0-1-0"
+  frequency           String?
+  frequencyType       String?
+  frequencyDetails    String?
+  status              String?
+  instructions        String?
+  morning             String?
+  noon                String?
+  evening             String?
+  night               String?
+  startDate           DateTime?
+  endDate             DateTime?
+  prescribingDr       String?
+  prescriptionDate    DateTime?
+  renewable           Boolean?
+  administrationType  String?
+  customTimes         String? // JSON string
+  interactionsChecked Boolean?
+  notes               String?
+  patientId           String
   patient   Patient @relation(fields: [patientId], references: [id])
 
   createdAt DateTime @default(now())
@@ -1239,4 +1287,142 @@ model PatientNursingDiagnostic {
   notes        String?
 
   @@id([patientId, diagnosticId])
+}
+
+model Doctor {
+  id         String  @id @default(uuid())
+  name       String
+  specialty  String?
+  address    String?
+  city       String?
+  postalCode String?
+  phone      String?
+  email      String?
+  gln        String?
+  rcc        String?
+  patientId  String
+  patient    Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model Allergy {
+  id        String  @id @default(uuid())
+  name      String
+  type      String?
+  severity  String?
+  reaction  String?
+  notes     String?
+  patientId String
+  patient   Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model ChangeHistoryLog {
+  id          String   @id @default(uuid())
+  date        DateTime @default(now())
+  action      String
+  description String?
+  field       String?
+  changedBy   String?
+  patientId   String
+  patient     Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model MedicationChangeLog {
+  id               String   @id @default(uuid())
+  date             DateTime @default(now())
+  actionType       String?
+  medicationName   String?
+  medicationDosage String?
+  oldValue         String?
+  newValue         String?
+  details          String?
+  employeeId       String?
+  employeeName     String?
+  patientId        String
+  patient          Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model InsuranceHistoryLog {
+  id          String   @id @default(uuid())
+  date        DateTime @default(now())
+  action      String?
+  description String?
+  oldValue    String?
+  newValue    String?
+  changedBy   String?
+  patientId   String
+  patient     Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model PatientAlert {
+  id        String   @id @default(uuid())
+  title     String
+  message   String?
+  type      String?
+  severity  String   @default("info")
+  isActive  Boolean  @default(true)
+  patientId String
+  patient   Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model SpecificCare {
+  id          String  @id @default(uuid())
+  name        String
+  description String?
+  frequency   String?
+  notes       String?
+  patientId   String
+  patient     Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model CareProtocol {
+  id          String    @id @default(uuid())
+  name        String
+  description String?
+  type        String?
+  startDate   DateTime?
+  endDate     DateTime?
+  notes       String?
+  patientId   String
+  patient     Patient   @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model MedicalFile {
+  id           String   @id @default(uuid())
+  name         String
+  category     String?
+  description  String?
+  fileUrl      String?
+  fileType     String?
+  documentDate DateTime?
+  uploadDate   DateTime @default(now())
+  uploadedBy   String?
+  tags         String? // JSON string
+  patientId    String
+  patient      Patient  @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model AssignedEmployee {
+  id           String  @id @default(uuid())
+  employeeId   String
+  employeeName String?
+  role         String?
+  patientId    String
+  patient      Patient @relation(fields: [patientId], references: [id], onDelete: Cascade)
+}
+
+model MedicalOpinion {
+  id              String    @id @default(uuid())
+  date            DateTime?
+  specialty       String?
+  doctorName      String?
+  opinion         String?
+  diagnosis       String?
+  recommendations String?
+  medicalHistory  String?
+  allergiesNoted  String?
+  prescriptions   String?
+  documentUrl     String?
+  addedBy         String?
+  patientId       String
+  patient         Patient   @relation(fields: [patientId], references: [id], onDelete: Cascade)
 }
