@@ -4,8 +4,8 @@ import {
   BarChart3, TrendingUp, TrendingDown, FileText, Download, 
   Filter, Search, Calendar, Plus, Wallet, Landmark, Book, 
   Users, LayoutDashboard, Scan, CheckCircle, FileSearch, 
-  Activity, Receipt, ArrowUpRight, ArrowDownRight, ShieldCheck,
-  AlertCircle, DollarSign, Calculator, History, FileCheck
+  AlertCircle, DollarSign, Calculator, History, FileCheck, Sparkles,
+  Activity, ShieldCheck, Receipt
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import './Comptabilite.css';

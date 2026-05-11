@@ -54,10 +54,6 @@ function App() {
           <StaffPlanningProvider>
             <Router>
               <ErrorBoundary>
-                {/* Diagnostic visible même en cas de crash partiel */}
-                <div style={{ position: 'fixed', top: 10, right: 10, padding: '8px 12px', background: '#ef4444', color: 'white', fontSize: '12px', zIndex: 99999, borderRadius: '4px', fontWeight: 'bold', boxShadow: '0 2px 10px rgba(0,0,0,0.3)' }}>
-                  SYSTÈME SA24CARE V2.1 ACTIVE
-                </div>
                 
                 <Routes>
                   <Route path="/" element={<Navigate to="/login" replace />} />

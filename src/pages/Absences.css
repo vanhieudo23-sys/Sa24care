@@ -36,6 +36,8 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
 }
 
 .a-search {
@@ -46,7 +48,8 @@
   padding: 0.75rem 1.25rem;
   border-radius: var(--radius-lg);
   border: 1px solid #e2e8f0;
-  width: 400px;
+  width: 100%;
+  max-width: 400px;
 }
 
 .a-search input { border: none; background: transparent; outline: none; width: 100%; }

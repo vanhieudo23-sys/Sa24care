@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import Layout from '../components/Layout';
-import { Sparkles, Box, Users, MessageSquare } from 'lucide-react';
+import { Sparkles, Box, Users, MessageSquare, Home } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import AmeliorationContinue from './AmeliorationContinue';
 import GestionStocksAvancee from './GestionStocksAvancee';

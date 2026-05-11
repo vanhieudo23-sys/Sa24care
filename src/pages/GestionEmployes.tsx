@@ -7,7 +7,7 @@ import {
   CheckCircle, Mail, Phone, MapPin, Smartphone,
   Calendar, Globe, Heart, AlertCircle, Save, Upload,
   Fingerprint, Banknote, Landmark, User, Sparkles, FileSearch,
-  ClipboardList, Stethoscope
+  ClipboardList, Stethoscope, RefreshCw
 } from 'lucide-react';
 import { getStaff } from '../services';
 import './GestionEmployes.css';

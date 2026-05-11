@@ -1420,7 +1420,7 @@
 
 .popas-toolbar { display:flex; justify-content:space-between; align-items:center; margin:1rem 0; }
 
-.popas-table-wrap { background:var(--cf-bg); border:1px solid var(--cf-border); border-radius:var(--cf-radius-lg); overflow:hidden; }
+.popas-table-wrap { background:var(--cf-bg); border:1px solid var(--cf-border); border-radius:var(--cf-radius-lg); overflow-x:auto; }
 .popas-table { width:100%; border-collapse:collapse; }
 .popas-table th { padding:12px 14px; text-align:left; font-size:0.7rem; font-weight:700; text-transform:uppercase; color:var(--cf-text-muted); background:var(--cf-bg-page); border-bottom:1px solid var(--cf-border); }
 .popas-table td { padding:12px 14px; font-size:0.82rem; border-bottom:1px solid var(--cf-border); color:var(--cf-text-main); vertical-align:middle; }

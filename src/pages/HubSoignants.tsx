@@ -4,7 +4,7 @@ import { useSearchParams } from 'react-router-dom';
 import {
   Calendar, Clock, MapPin, MessageSquare, Package,
   Car, Receipt, DollarSign, BookOpen, LayoutDashboard,
-  Bell, Sun, Moon
+  Bell, Sun, Moon, Home
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import DashboardSoignant from './DashboardSoignant';
@@ -43,6 +43,7 @@ const HubContent: React.FC = () => {
     { id: 'km', label: 'KM', icon: Car },
     { id: 'parking', label: 'Parking', icon: Receipt },
     { id: 'avances', label: 'Avances', icon: DollarSign },
+    { id: 'protocoles', label: 'Protocoles', icon: BookOpen },
   ];
 
   const tabParam = searchParams.get('tab');

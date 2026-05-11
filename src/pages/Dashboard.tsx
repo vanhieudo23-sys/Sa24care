@@ -53,6 +53,8 @@ const Dashboard = () => {
     { label: 'Comptabilité', path: '/hub-financier', icon: FileText, color: '#0ea5e9', desc: 'Bilan & Analytique' },
     { label: 'Stocks', path: '/stocks', icon: Package, color: '#f97316', desc: 'Fournitures' },
     { label: 'Partenaires', path: '/partenaires', icon: Building2, color: '#14b8a6', desc: 'Réseau externe' },
+    { label: 'Soignants', path: '/hub-soignants', icon: Stethoscope, color: '#6366f1', desc: 'Commandes & Suivi' },
+    { label: 'Divers', path: '/hub-divers', icon: Package, color: '#94a3b8', desc: 'Stocks & Amélioration' },
     { label: 'Plan Ménage', path: '/plan-menage', icon: Home, color: '#f43f5e', desc: 'Protocoles de nettoyage' },
   ];
 

@@ -1,8 +1,8 @@
 const express = require('express');
 const path = require('path');
 const app = express();
-// On force 8080 car c'est le standard Infomaniak
-const port = process.env.PORT || 8080;
+// Test sur le port 3000 (souvent utilisé par défaut sur Jelastic si 8080 échoue)
+const port = process.env.PORT || 3000;
 
 console.log('--- DÉMARRAGE SA24CARE ---');
 
@@ -41,4 +41,5 @@ app.get('*', (req, res) => {
 // 5. Lancement (Écoute sur toutes les interfaces)
 app.listen(port, '0.0.0.0', () => {
   console.log(`🚀 SERVEUR ACTIF SUR LE PORT ${port}`);
+  console.log(`📡 URL Locale: http://localhost:${port}`);
 });
