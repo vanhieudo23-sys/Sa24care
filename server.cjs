@@ -24,17 +24,24 @@ if (process.platform === 'linux') {
 // 1. Servir le Frontend
 app.use(express.static(path.join(__dirname, 'dist')));
 
-// 2. Charger le Backend
+// 2. Charger le Backend (Version Compilée pour stabilité Jelastic)
 try {
-  require('ts-node').register({ 
-    project: path.join(__dirname, 'server', 'tsconfig.json'),
-    transpileOnly: true 
-  });
-  const backend = require('./server/src/index.ts');
+  console.log('⏳ Chargement du Backend (compiled)...');
+  const backend = require('./server/dist/index.js');
   app.use(backend.default || backend);
   console.log('✅ Moteur Backend prêt');
 } catch (e) {
   console.error('❌ Échec critique chargement Backend:', e.message);
+  // On tente quand même de charger le TS si le JS manque (dev/fallback)
+  try {
+    console.log('⚠️ Fallback sur ts-node...');
+    require('ts-node').register({ transpileOnly: true });
+    const backendTS = require('./server/src/index.ts');
+    app.use(backendTS.default || backendTS);
+    console.log('✅ Moteur Backend (TS) prêt');
+  } catch (e2) {
+    console.error('❌ Échec total chargement Backend:', e2.message);
+  }
 }
 
 // 3. Routes de base
