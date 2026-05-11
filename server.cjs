@@ -30,36 +30,26 @@ if (process.platform === 'linux') {
 // 1. Servir le Frontend
 app.use(express.static(path.join(__dirname, 'dist')));
 
-// Chargement du Backend
-async function loadBackend() {
-  try {
-    console.log('⏳ Chargement du Backend (compiled)...');
-    const backendModule = await import('./server/dist/index.js');
-    
-    // Diagnostic
-    console.log('Keys trouvées:', Object.keys(backendModule));
-    
-    const backend = backendModule.default || (typeof backendModule === 'function' ? backendModule : null);
-    
-    if (backend) {
-      app.use(backend);
-      console.log('✅ Moteur Backend prêt (Express App détectée)');
-    } else {
-      console.error('❌ Le module backend ne semble pas exporter une application Express par défaut.');
-    }
-  } catch (err) {
-    console.error('❌ Erreur chargement backend:', err.message);
-    try {
-      console.log('⚠️ Tentative fallback source...');
-      // Note: On évite import() sur .ts directement sans loader
-      console.log('Faites npm run build:server si cette erreur persiste.');
-    } catch (err2) {
-      console.error('❌ Échec total du chargement backend:', err2.message);
-    }
+// Chargement du Backend (Version Ultra-Compatible)
+try {
+  console.log('⏳ Chargement du Backend...');
+  const backendPath = path.resolve(__dirname, 'server/dist/index.js');
+  const backendModule = require(backendPath);
+  
+  // On cherche l'app Express (soit direct, soit dans .default)
+  const backend = backendModule.default || (typeof backendModule === 'function' ? backendModule : null);
+  
+  if (backend && typeof backend === 'function') {
+    app.use(backend);
+    console.log('✅ Moteur Backend prêt (Express App chargée)');
+  } else {
+    console.error('❌ Erreur: Le backend chargé n\'est pas une fonction Express valide.');
+    console.log('Contenu du module:', typeof backendModule);
   }
+} catch (err) {
+  console.error('❌ Erreur critique chargement backend:', err.message);
+  console.log('Assurez-vous d\'avoir fait: cd server && npx tsc');
 }
-
-loadBackend();
 
 // 3. Routes de base
 app.get('/debug', (req, res) => {
