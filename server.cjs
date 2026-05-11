@@ -35,16 +35,24 @@ async function loadBackend() {
   try {
     console.log('⏳ Chargement du Backend (compiled)...');
     const backendModule = await import('./server/dist/index.js');
-    const backend = backendModule.default || backendModule;
-    app.use(backend);
-    console.log('✅ Moteur Backend prêt');
+    
+    // Diagnostic
+    console.log('Keys trouvées:', Object.keys(backendModule));
+    
+    const backend = backendModule.default || (typeof backendModule === 'function' ? backendModule : null);
+    
+    if (backend) {
+      app.use(backend);
+      console.log('✅ Moteur Backend prêt (Express App détectée)');
+    } else {
+      console.error('❌ Le module backend ne semble pas exporter une application Express par défaut.');
+    }
   } catch (err) {
     console.error('❌ Erreur chargement backend:', err.message);
     try {
       console.log('⚠️ Tentative fallback source...');
-      const backendTS = await import('./server/src/index.ts');
-      app.use(backendTS.default || backendTS);
-      console.log('✅ Moteur Backend (Source) prêt');
+      // Note: On évite import() sur .ts directement sans loader
+      console.log('Faites npm run build:server si cette erreur persiste.');
     } catch (err2) {
       console.error('❌ Échec total du chargement backend:', err2.message);
     }
