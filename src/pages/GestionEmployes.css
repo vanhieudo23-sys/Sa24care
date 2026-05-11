@@ -43,21 +43,33 @@
 .ge-v7-table th { background: var(--cf-bg-page); padding: 0.75rem 1.25rem; text-align: left; font-size: 0.7rem; font-weight: 800; color: var(--cf-text-muted); text-transform: uppercase; border-bottom: 1px solid var(--cf-border); }
 .ge-v7-table td { padding: 0.85rem 1.25rem; border-bottom: 1px solid var(--cf-border); font-size: 0.85rem; }
 
-.ge-v7-emp-row { display: flex; align-items: center; gap: 12px; }
-.ge-v7-avatar { width: 36px; height: 36px; background: var(--cf-primary-light); color: var(--cf-primary); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 800; }
-.ge-v7-name { font-weight: 700; color: var(--cf-text-main); display: block; }
-.ge-v7-id { font-size: 0.7rem; color: #94a3b8; font-weight: 600; }
+.ge-v7-user-cell { display: flex; align-items: center; gap: 12px; }
+.ge-v7-avatar { width: 36px; height: 36px; background: var(--cf-primary-light); color: var(--cf-primary); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 0.85rem; flex-shrink: 0; }
+.ge-v7-user-info { display: flex; flex-direction: column; }
+.ge-v7-user-info strong { font-weight: 700; color: var(--cf-text-main); font-size: 0.875rem; }
+.ge-v7-user-info span { font-size: 0.7rem; color: var(--cf-text-muted); font-weight: 600; }
 
-.ge-v7-role { font-weight: 600; color: #475569; display: block; }
-.ge-v7-team { font-size: 0.75rem; color: #94a3b8; font-weight: 500; }
+.ge-v7-role-cell { display: flex; flex-direction: column; gap: 2px; }
+.ge-v7-role-tag { font-weight: 700; color: var(--cf-text-main); font-size: 0.85rem; }
+.ge-v7-team-name { font-size: 0.75rem; color: var(--cf-text-muted); font-weight: 600; }
 
-.ge-v7-contact { display: flex; flex-direction: column; gap: 2px; font-size: 0.8rem; color: #64748b; }
-.ge-v7-contact span { display: flex; align-items: center; gap: 6px; }
+.ge-v7-contact-cell { display: flex; flex-direction: column; gap: 4px; font-size: 0.75rem; color: var(--cf-text-sub); }
+.ge-v7-contact-cell div { display: flex; align-items: center; gap: 6px; }
+.ge-v7-contact-cell svg { color: var(--cf-text-muted); }
 
-.ge-v7-status-pill { padding: 4px 10px; border-radius: 99px; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; }
-.ge-v7-status-pill.actif { background: #f0fdf4; color: #10b981; }
-.ge-v7-status-pill.absent { background: #fffbeb; color: #f59e0b; }
-.ge-v7-status-pill.inactif { background: #f1f5f9; color: #94a3b8; }
+.ge-v7-status-badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; }
+.ge-v7-status-badge.actif { background: #f0fdf4; color: #10b981; }
+.ge-v7-status-badge.absent { background: #fffbeb; color: #f59e0b; }
+.ge-v7-status-badge.inactif { background: #f1f5f9; color: #94a3b8; }
+.status-dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+
+.ge-v7-date-cell { display: flex; align-items: center; gap: 8px; font-size: 0.8rem; color: var(--cf-text-sub); font-weight: 600; }
+.ge-v7-date-cell svg { color: var(--cf-text-muted); }
+
+.ge-v7-action-buttons { display: flex; align-items: center; gap: 8px; }
+.ge-v7-icon-btn { width: 32px; height: 32px; border-radius: 8px; display: flex; align-items: center; justify-content: center; background: var(--cf-bg-hover); color: var(--cf-text-sub); transition: all 0.2s; }
+.ge-v7-icon-btn:hover { background: var(--cf-primary-light); color: var(--cf-primary); }
+.ge-v7-icon-btn.delete:hover { background: #fee2e2; color: #ef4444; }
 
 /* Drawer V7 */
 .ge-v7-drawer {

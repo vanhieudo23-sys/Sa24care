@@ -181,19 +181,21 @@ const Comptabilite = ({ noLayout = false }: { noLayout?: boolean }) => {
 
   const content = (
     <div className="cf-accounting-hub-v7">
-      <header className="compta-main-header">
-         <div className="cmh-info">
-            <h1>Hub Comptable & Financier</h1>
-            <div className="cmh-meta">
-               <span className="badge-v7 green"><CheckCircle size={14}/> Exercice 2026 Ouvert</span>
-               <span className="badge-v7 blue"><ShieldCheck size={14}/> Certifié Fiduciaire</span>
-            </div>
-         </div>
-         <div className="cmh-actions">
-            <button className="btn-v7 outline"><Receipt size={18} /> Rapports TVA</button>
-            <button className="btn-v7 primary"><Scan size={18} /> Scanner Facture</button>
-         </div>
-      </header>
+      {!noLayout && (
+        <header className="compta-main-header">
+           <div className="cmh-info">
+              <h1>Hub Comptable & Financier</h1>
+              <div className="cmh-meta">
+                 <span className="badge-v7 green"><CheckCircle size={14}/> Exercice 2026 Ouvert</span>
+                 <span className="badge-v7 blue"><ShieldCheck size={14}/> Certifié Fiduciaire</span>
+              </div>
+           </div>
+           <div className="cmh-actions">
+              <button className="btn-v7 outline"><Receipt size={18} /> Rapports TVA</button>
+              <button className="btn-v7 primary"><Scan size={18} /> Scanner Facture</button>
+           </div>
+        </header>
+      )}
 
       <nav className="compta-nav-tabs">
          {tabs.map(tab => (

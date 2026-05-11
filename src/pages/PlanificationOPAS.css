@@ -1545,6 +1545,33 @@
   gap: 1.5rem;
 }
 
+.popas-refresh-btn {
+  background: transparent;
+  border: none;
+  color: var(--cf-text-muted);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.popas-refresh-btn:hover {
+  background: var(--cf-bg-hover);
+  color: var(--cf-primary);
+}
+
+.popas-refresh-btn.spinning {
+  animation: cf-spin 1s linear infinite;
+}
+
+@keyframes cf-spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
 .popas-hub-nav {
   display: flex;
   gap: 8px;

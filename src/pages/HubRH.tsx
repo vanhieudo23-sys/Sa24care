@@ -4,7 +4,7 @@ import {
   Users, TrendingUp,
   GraduationCap, ClipboardList, UserPlus, Clock,
   AlertTriangle, ChevronRight, Sparkles, Activity, BarChart3,
-  Layers, DollarSign, ChevronDown, MessageCircle
+  Layers, DollarSign, ChevronDown, MessageCircle, Lock
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import './HubRH.css';
@@ -13,6 +13,7 @@ import GestionEmployes from './GestionEmployes';
 import Salaires from './Salaires';
 import Absences from './Absences';
 import GestionFormationsRH from './GestionFormationsRH';
+import GestionLogins from './GestionLogins';
 
 /* ────────────────────────────────────────────────────────────────
    CATEGORIES (Merged from DomainRH for unified Catalogue view)
@@ -80,25 +81,27 @@ const HubRH = () => {
   const [activeTab, setActiveTab] = useState('dashboard');
   const [expandedCategories, setExpandedCategories] = useState<Set<string>>(new Set(CATEGORIES.map(c => c.id)));
 
-  const mainTabs = ['dashboard', 'catalogue', 'collaborateurs', 'salaires', 'absences', 'formations'];
+const mainTabs = ['dashboard', 'catalogue', 'collaborateurs', 'salaires', 'absences', 'formations', 'logins'];
 
-  const tabLabels: Record<string, string> = {
-    dashboard: 'Tableau de Bord',
-    catalogue: 'Catalogue RH',
-    collaborateurs: 'Collaborateurs',
-    salaires: 'Salaires & Paie',
-    absences: 'Absences',
-    formations: 'Formations',
-  };
+const tabLabels: Record<string, string> = {
+  dashboard: 'Tableau de Bord',
+  catalogue: 'Catalogue RH',
+  collaborateurs: 'Collaborateurs',
+  salaires: 'Salaires & Paie',
+  absences: 'Absences',
+  formations: 'Formations',
+  logins: 'Logins',
+};
 
-  const tabIcons: Record<string, React.ElementType> = {
-    dashboard: Activity,
-    catalogue: Layers,
-    collaborateurs: Users,
-    salaires: DollarSign,
-    absences: Clock,
-    formations: GraduationCap,
-  };
+const tabIcons: Record<string, React.ElementType> = {
+  dashboard: Activity,
+  catalogue: Layers,
+  collaborateurs: Users,
+  salaires: DollarSign,
+  absences: Clock,
+  formations: GraduationCap,
+  logins: Lock,
+};
 
   const stats = [
     { id: 'employees', icon: Users, color: '#6366f1', value: 19, label: 'Employés actifs' },
@@ -114,6 +117,7 @@ const HubRH = () => {
     { id: 'salary-report', title: 'Rapport salaires', desc: 'Générer les fiches de paie', icon: BarChart3, color: '#10b981' },
     { id: 'catalogue-rh', title: 'Catalogue RH', desc: 'Tous les modules RH', icon: Layers, color: '#ec4899' },
     { id: 'plan-conge', title: 'Planifier congé', desc: 'Gérer les demandes', icon: Clock, color: '#8b5cf6' },
+    { id: 'gestion-logins', title: 'Gestion des Logins', desc: 'Gérer les comptes utilisateur', icon: Lock, color: '#6366f1' },
   ];
 
   const toggleCategory = (id: string) => setExpandedCategories(prev => {
@@ -210,7 +214,7 @@ const HubRH = () => {
       'new-formation': 'formations', 'salary-report': 'salaires',
       'catalogue-rh': 'catalogue', 'plan-conge': 'absences',
       'gestion-employes': 'collaborateurs', 'gestion-salaires': 'salaires',
-      'formations': 'formations'
+      'formations': 'formations', 'gestion-logins': 'logins'
     };
     setActiveTab(map[id] || 'dashboard');
   };
@@ -223,6 +227,7 @@ const HubRH = () => {
       case 'salaires': return <Salaires noLayout />;
       case 'absences': return <Absences noLayout />;
       case 'formations': return <GestionFormationsRH noLayout />;
+      case 'logins': return <GestionLogins noLayout />;
       default: return renderDashboard();
     }
   };

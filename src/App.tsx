@@ -28,6 +28,7 @@ import StaffDashboard from './pages/StaffDashboard';
 import PlanningQuotidien from './pages/PlanningQuotidien';
 import EmployeeTimesheet from './pages/EmployeeTimesheet';
 import GestionEmployes from './pages/GestionEmployes';
+import GestionLogins from './pages/GestionLogins';
 import GestionFormationsRH from './pages/GestionFormationsRH';
 import ValidationDemandesAbsence from './pages/ValidationDemandesAbsence';
 import GestionTarifs from './pages/GestionTarifs';
@@ -84,6 +85,7 @@ function App() {
                   <Route path="/salaires" element={<ProtectedRoute allowedRoles={['ADMIN']}><Salaires /></ProtectedRoute>} />
                   <Route path="/absences" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF']}><Absences /></ProtectedRoute>} />
                   <Route path="/gestion-employes" element={<ProtectedRoute allowedRoles={['ADMIN']}><GestionEmployes /></ProtectedRoute>} />
+<Route path="/gestion-logins" element={<ProtectedRoute allowedRoles={['ADMIN']}><GestionLogins /></ProtectedRoute>} />
                   <Route path="/timesheets" element={<ProtectedRoute allowedRoles={['ADMIN', 'STAFF']}><EmployeeTimesheet /></ProtectedRoute>} />
 
                   {/* Finance */}

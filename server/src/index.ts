@@ -8,6 +8,7 @@ import billingRoutes from './routes/billing';
 import staffRoutes from './routes/staff';
 import accountingRoutes from './routes/accounting';
 import opasRoutes from './routes/opas';
+import userRoutes from './routes/users';
 
 dotenv.config();
 
@@ -25,6 +26,7 @@ app.use('/api/billing', billingRoutes);
 app.use('/api/staff', staffRoutes);
 app.use('/api/accounting', accountingRoutes);
 app.use('/api/opas', opasRoutes);
+app.use('/api/users', userRoutes);
 
 // Basic health check
 app.get('/health', (req, res) => {

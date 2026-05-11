@@ -467,25 +467,27 @@ const Facturation = ({ noLayout = false }: { noLayout?: boolean }) => {
 
   const content = (
     <div className="cf-facturation-hub cf-page-habit">
-      <header className="section-header-v7">
-        <div className="title-group">
-          <h1 className="plan-main-title">Facturation et analytiques</h1>
-          <p className="plan-subtitle">Pilotage financier & encaissements.</p>
-        </div>
-        
-        <div className="cf-pills-nav">
-          {tabs.map(tab => (
-            <button
-              key={tab.id}
-              className={`cf-pill-btn ${activeTab === tab.id ? 'active' : ''}`}
-              onClick={() => setActiveTab(tab.id)}
-            >
-              <tab.icon size={16} />
-              <span>{tab.label}</span>
-            </button>
-          ))}
-        </div>
-      </header>
+      {!noLayout && (
+        <header className="section-header-v7">
+          <div className="title-group">
+            <h1 className="plan-main-title">Facturation et analytiques</h1>
+            <p className="plan-subtitle">Pilotage financier & encaissements.</p>
+          </div>
+          
+          <div className="cf-pills-nav">
+            {tabs.map(tab => (
+              <button
+                key={tab.id}
+                className={`cf-pill-btn ${activeTab === tab.id ? 'active' : ''}`}
+                onClick={() => setActiveTab(tab.id)}
+              >
+                <tab.icon size={16} />
+                <span>{tab.label}</span>
+              </button>
+            ))}
+          </div>
+        </header>
+      )}
 
       <AnimatePresence mode="wait">
         <motion.div

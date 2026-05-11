@@ -3,12 +3,11 @@ import {
   Search, Plus, User, FileText, Calendar, CheckCircle2,
   X, Printer, Trash2, Stethoscope, Heart, BarChart4,
   BookOpen, Info, ClipboardList, CreditCard, Filter, Activity,
-  MoreVertical, Circle, Edit3
+  MoreVertical, Circle, Edit3, RefreshCw
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { OPAS_CATALOG } from '../constants/opasCatalog';
-import { PATIENTS as MOCK_PATIENTS } from '../data/patients';
-import { getPatients } from '../services';
+import { usePatientSearch } from '../hooks/usePatientSearch';
 import * as nursingDiagService from '../services/nursingDiagnosticService';
 import type { NursingDiagnostic, PatientNursingDiagnostic } from '../types';
 import './PlanificationOPAS.css';
@@ -52,7 +51,17 @@ interface PrestationItem {
    ================================================================ */
 export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boolean }) {
   const [viewMode, setViewMode] = useState<'patients' | 'suivi' | 'facturation'>('patients');
-  const [searchQuery, setSearchQuery] = useState('');
+  const { 
+    patients, 
+    filteredPatients, 
+    searchQuery, 
+    setSearchQuery, 
+    loading,
+    refreshPatients 
+  } = usePatientSearch();
+
+
+
   const [selectedPatient, setSelectedPatient] = useState<any>(null);
   const [activeTab, setActiveTab] = useState('prestations');
   const [showCatalogModal, setShowCatalogModal] = useState(false);
@@ -62,37 +71,6 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
   const [selectedPrestation, setSelectedPrestation] = useState<PrestationItem | null>(null);
   const [showDetailModal, setShowDetailModal] = useState(false);
   const [showPrintPreview, setShowPrintPreview] = useState(false);
-  const [patients, setPatients] = useState<any[]>([]);
-
-  useEffect(() => {
-    const fetchPatients = async () => {
-      try {
-        const data = await getPatients();
-        const mapped = data.map((p: any) => ({
-          ...p,
-          name: p.name || `${p.firstName} ${p.lastName}`.trim() || 'Patient Sans Nom',
-          dob: p.dob ? format(new Date(p.dob), 'dd.MM.yyyy') : (p.dob || '-')
-        }));
-        setPatients(mapped);
-      } catch (error) {
-        setPatients(MOCK_PATIENTS);
-      }
-    };
-    fetchPatients();
-  }, []);
-
-
-
-  const filteredPatients = (patients.length > 0 ? patients : MOCK_PATIENTS).filter(p => {
-    const q = searchQuery.toLowerCase();
-    return !q || 
-      (p.name && p.name.toLowerCase().includes(q)) ||
-      (p.avs && p.avs.toLowerCase().includes(q)) ||
-      (p.city && p.city.toLowerCase().includes(q)) ||
-      (p.id && p.id.toString().toLowerCase().includes(q)) ||
-      (p.address && p.address.toLowerCase().includes(q)) ||
-      (p.phone && p.phone.includes(q));
-  });
 
   const calculatedTotals = useMemo(() => {
     const domains = ['A', 'B', 'C', 'N', 'PSY'];
@@ -341,6 +319,14 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
           <div className="popas-patient-list">
             <div className="popas-patient-list-header">
               <span>{searchQuery ? `${filteredPatients.length} patient${filteredPatients.length !== 1 ? 's' : ''} trouvé${filteredPatients.length !== 1 ? 's' : ''}` : `Tous les patients (${filteredPatients.length})`}</span>
+              <button 
+                className={`popas-refresh-btn ${loading ? 'spinning' : ''}`} 
+                onClick={refreshPatients}
+                disabled={loading}
+                title="Actualiser la liste"
+              >
+                <RefreshCw size={14} />
+              </button>
             </div>
             <div className="popas-patient-list-body">
               {filteredPatients.map(p => (

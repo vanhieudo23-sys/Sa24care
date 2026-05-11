@@ -10,4 +10,5 @@ export * from './nursingDiagnosticService';
 export * from './opasPdfService';
 export * from './planningService';
 export * from './staffService';
+export * from './userService';
 export * from './api';
