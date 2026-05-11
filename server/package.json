@@ -6,6 +6,7 @@
   "scripts": {
     "start": "ts-node --transpile-only src/index.ts",
     "dev": "nodemon --exec ts-node --transpile-only src/index.ts",
+    "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],

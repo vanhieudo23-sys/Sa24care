@@ -11,7 +11,7 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "moduleResolution": "NodeNext",
-    "rootDir": ".",
+    "rootDir": "src",
     "types": ["node"]
   },
   "include": ["src/**/*", "prisma/seed.ts"],
