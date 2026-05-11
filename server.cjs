@@ -6,12 +6,18 @@ const app = express();
 app.get('/ping', (req, res) => res.status(200).send('PONG'));
 app.get('/health', (req, res) => res.json({ status: 'ALIVE', time: new Date() }));
 
-const port = process.env.PORT || 8080;
+const port = process.env.PORT || process.env.SERVER_PORT || 8080;
 
 console.log('=== SYSTÈME CAREFLOW DÉMARRAGE ===');
+console.log('Date:', new Date().toISOString());
 console.log('PID:', process.pid);
-console.log('Port:', port);
+console.log('Port Detecté:', port);
 console.log('Node:', process.version);
+console.log('Env:', JSON.stringify({
+  PORT: process.env.PORT,
+  SERVER_PORT: process.env.SERVER_PORT,
+  NODE_ENV: process.env.NODE_ENV
+}));
 
 // Configuration Environnement
 process.env.INTEGRATED = 'true';
@@ -76,8 +82,13 @@ const server = app.listen(port, '0.0.0.0', () => {
 
 server.on('error', (err) => {
   if (err.code === 'EADDRINUSE') {
-    console.error(`❌ Port ${port} occupé. Tentative sur 3000...`);
-    app.listen(3000, '0.0.0.0');
+    if (port === 8080 || port === process.env.PORT) {
+      console.error(`❌ Port ${port} occupé. Tentative sur 3000...`);
+      app.listen(3000, '0.0.0.0');
+    } else if (port === 3000) {
+      console.error(`❌ Port 3000 occupé. Tentative sur 7979...`);
+      app.listen(7979, '0.0.0.0');
+    }
   } else {
     console.error('❌ Erreur Serveur:', err);
   }
