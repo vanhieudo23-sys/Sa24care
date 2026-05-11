@@ -219,8 +219,5 @@
 @media (max-width: 768px) {
   .msg-theme-tabs { grid-template-columns: repeat(2, 1fr); gap: 0.5rem; }
   .msg-theme-tab { padding: 1rem 0.5rem; }
-  .msg-theme-label { font-size: 0.7rem; }
-}
-er; }
   .msg-theme-label { font-size: 0.75rem; }
 }
