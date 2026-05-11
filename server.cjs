@@ -30,25 +30,28 @@ if (process.platform === 'linux') {
 // 1. Servir le Frontend
 app.use(express.static(path.join(__dirname, 'dist')));
 
-// 2. Charger le Backend (Version Compilée pour stabilité Jelastic)
-try {
-  console.log('⏳ Chargement du Backend (compiled)...');
-  const backend = require('./server/dist/index.js');
-  app.use(backend.default || backend);
-  console.log('✅ Moteur Backend prêt');
-} catch (e) {
-  console.error('❌ Échec critique chargement Backend:', e.message);
-  // On tente quand même de charger le TS si le JS manque (dev/fallback)
+// Chargement du Backend
+async function loadBackend() {
   try {
-    console.log('⚠️ Fallback sur ts-node...');
-    require('ts-node').register({ transpileOnly: true });
-    const backendTS = require('./server/src/index.ts');
-    app.use(backendTS.default || backendTS);
-    console.log('✅ Moteur Backend (TS) prêt');
-  } catch (e2) {
-    console.error('❌ Échec total chargement Backend:', e2.message);
+    console.log('⏳ Chargement du Backend (compiled)...');
+    const backendModule = await import('./server/dist/index.js');
+    const backend = backendModule.default || backendModule;
+    app.use(backend);
+    console.log('✅ Moteur Backend prêt');
+  } catch (err) {
+    console.error('❌ Erreur chargement backend:', err.message);
+    try {
+      console.log('⚠️ Tentative fallback source...');
+      const backendTS = await import('./server/src/index.ts');
+      app.use(backendTS.default || backendTS);
+      console.log('✅ Moteur Backend (Source) prêt');
+    } catch (err2) {
+      console.error('❌ Échec total du chargement backend:', err2.message);
+    }
   }
 }
+
+loadBackend();
 
 // 3. Routes de base
 app.get('/debug', (req, res) => {
