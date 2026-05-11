@@ -130,28 +130,26 @@ const DashboardSoignant: React.FC<{ noLayout?: boolean; excludedEmployeeIds?: st
       </AnimatePresence>
 
       {/* Header (shared) */}
-      <header className="ds-header">
-        <div className="ds-header-left" onClick={() => setShowProfile(!showProfile)} style={{ cursor: 'pointer' }}>
-          <div className="ds-avatar-wrapper">
-            <div className="ds-avatar-circle">{caregiverDisplay.charAt(0) || '?'}</div>
-            <span className="ds-avatar-link">Mon profil employé</span>
-          </div>
-          <div>
-            <h1 className="ds-greeting">{caregiverDisplay.split(' ')[0] || 'Soignant'}</h1>
-            <p className="ds-subtitle">{user?.role || 'Soignant'} · {formatDateSafe(p.selectedDate, 'EEEE d MMMM')}</p>
-          </div>
-        </div>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-          {activeTab === 'tournee' && (
-            <div className="ds-date-pager">
-              <button className="ds-pager-btn" onClick={prevDate}><ChevronLeft size={20} /></button>
-              <span className="ds-pager-label">{p.selectedDate ? formatDateSafe(p.selectedDate, 'dd/MM') : '...'}</span>
-              <button className="ds-pager-btn" onClick={nextDate}><ChevronRight size={20} /></button>
+      <header className="cf-page-header">
+        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '24px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '16px', cursor: 'pointer' }} onClick={() => setShowProfile(true)}>
+            <div style={{ width: '56px', height: '56px', borderRadius: '50%', background: 'var(--primary-light)', color: 'var(--primary-dark)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.25rem', fontWeight: 700 }}>
+              {caregiverDisplay[0]}
             </div>
-          )}
-          <button className="ds-logout-btn" onClick={handleLogout} title="Déconnexion">
-            <LogOut size={18} />
-          </button>
+            <div>
+              <h1 className="cf-page-title" style={{ fontSize: '1.75rem' }}>{caregiverDisplay}</h1>
+              <p className="cf-page-subtitle">{user?.role || 'Soignant'} &middot; {formatDateSafe(p.selectedDate, 'EEEE d MMMM')}</p>
+            </div>
+          </div>
+          <div style={{ display: 'flex', gap: '8px' }}>
+            <div className="cf-stat-card" style={{ padding: '8px 16px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+              <Clock size={16} color="var(--primary)" />
+              <span style={{ fontWeight: 600 }}>{p.grandTotals.actualHours.toFixed(1)}h</span>
+            </div>
+            <button className="ds-logout-btn" style={{ background: 'white', border: '1px solid var(--border-color)', borderRadius: '50%', width: '40px', height: '40px', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#ef4444' }} onClick={handleLogout} title="Déconnexion">
+              <LogOut size={18} />
+            </button>
+          </div>
         </div>
       </header>
 
@@ -240,11 +238,16 @@ const DashboardSoignant: React.FC<{ noLayout?: boolean; excludedEmployeeIds?: st
         )}
       </AnimatePresence>
 
-      {/* Tabs (shared) */}
-      <div className="ds-main-tabs">
-        <button className={`ds-main-tab ${activeTab === 'tournee' ? 'active' : ''}`} onClick={() => setActiveTab('tournee')}><User size={16} /> Ma tournée</button>
-        <button className={`ds-main-tab ${activeTab === 'equipe' ? 'active' : ''}`} onClick={() => setActiveTab('equipe')}><Users size={16} /> Équipe</button>
-      </div>
+      <nav className="cf-pills-nav">
+        <button className={`cf-pill-btn ${activeTab === 'tournee' ? 'active' : ''}`} onClick={() => setActiveTab('tournee')}>
+          <User size={22} />
+          Ma tournée
+        </button>
+        <button className={`cf-pill-btn ${activeTab === 'equipe' ? 'active' : ''}`} onClick={() => setActiveTab('equipe')}>
+          <Users size={22} />
+          Équipe
+        </button>
+      </nav>
 
       {/* Tournée content */}
       {activeTab === 'tournee' && (

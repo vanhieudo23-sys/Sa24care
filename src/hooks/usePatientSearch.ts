@@ -17,8 +17,10 @@ export function usePatientSearch() {
     setLoading(true);
     try {
       // Fetch with high limit to ensure we get "all" patients for administrative modules
-      const data = await getPatients({ limit: 1000 });
-      const mapped = data.map((p: any) => ({
+      const response = await getPatients({ limit: 1000 });
+      const rawPatients = response.patients || (Array.isArray(response) ? response : []);
+      
+      const mapped = rawPatients.map((p: any) => ({
         ...p,
         // Ensure consistent name field
         name: p.name || `${p.firstName || ''} ${p.lastName || ''}`.trim() || 'Patient Sans Nom',

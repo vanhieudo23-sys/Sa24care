@@ -1370,37 +1370,45 @@ const PatientDetails = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="cf-patient-details-v7 cf-hub-root">
-        <div className="pp-banner-premium cf-glass-card">
-          <div className="pp-profile-header-v7">
-            <div className="pp-avatar-v7-large">{patient.lastName[0]}{patient.firstName[0]}</div>
-            <div className="pp-identity-v7">
-              <h1 className="pp-title-v7">{patient.lastName} {patient.firstName}</h1>
-              <div className="pp-meta-v7">
-                <span><Calendar size={14}/> {patient.dob ? format(new Date(patient.dob), 'dd.MM.yyyy') : '-'}</span>
-                <span><MapPin size={14}/> {patient.address}</span>
+      <div className="cf-container">
+        <header className="cf-page-header">
+          <div className="pp-banner-premium" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', background: 'white', padding: '32px', borderRadius: 'var(--radius-lg)', border: '1px solid var(--border-color)', boxShadow: 'var(--shadow-md)', marginBottom: '32px' }}>
+            <div className="pp-profile-header-v7" style={{ display: 'flex', alignItems: 'center', gap: '24px' }}>
+              <div className="pp-avatar-v7-large" style={{ width: '80px', height: '80px', borderRadius: '50%', background: 'var(--primary-light)', color: 'var(--primary-dark)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '2rem', fontWeight: 800 }}>
+                {patient.lastName[0]}{patient.firstName[0]}
+              </div>
+              <div className="pp-identity-v7">
+                <h1 className="cf-page-title" style={{ fontSize: '2.25rem', marginBottom: '8px' }}>{patient.lastName} {patient.firstName}</h1>
+                <div className="pp-meta-v7" style={{ display: 'flex', gap: '20px', color: 'var(--text-muted)', fontSize: '1rem' }}>
+                  <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><Calendar size={18}/> {patient.dob ? format(new Date(patient.dob), 'dd.MM.yyyy') : '-'}</span>
+                  <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><MapPin size={18}/> {patient.address}</span>
+                  <span style={{ display: 'flex', alignItems: 'center', gap: '6px' }}><Activity size={18} color="#10b981"/> {patient.status}</span>
+                </div>
               </div>
             </div>
+            <div className="pp-actions-v7" style={{ display: 'flex', gap: '12px' }}>
+               <button className="cf-btn-circle" onClick={() => setShowAlertModal(true)} style={{ width: '48px', height: '48px', borderRadius: '50%', border: '1px solid var(--border-color)', background: 'white', display: 'flex', alignItems: 'center', justifyContent: 'center', cursor: 'pointer' }}>
+                 <AlertCircle size={24} color="#f59e0b"/>
+               </button>
+               <button className="cf-btn cf-btn-primary" onClick={() => handleEdit('Dossier Complet')} style={{ padding: '12px 24px', borderRadius: 'var(--radius-md)', background: 'var(--primary)', color: 'white', border: 'none', fontWeight: 600, cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                 <Edit3 size={18}/> Modifier le dossier
+               </button>
+            </div>
           </div>
-          <div className="pp-actions-v7">
-             <button className="cf-btn-circle" onClick={() => setShowAlertModal(true)}><AlertCircle size={20}/></button>
-             <button className="cf-btn cf-btn-primary" onClick={() => handleEdit('Dossier Complet')}><Edit3 size={16}/> Modifier</button>
-             <button className="cf-btn cf-btn-secondary" onClick={handleDelete}><Trash2 size={16}/></button>
-          </div>
-        </div>
 
-        <div className="cf-pills-nav">
-          {tabs.map(tab => (
-            <button 
-              key={tab.id}
-              className={`cf-pill-btn ${activeTab === tab.id ? 'active' : ''}`}
-              onClick={() => setActiveTab(tab.id)}
-            >
-              <tab.icon size={16} />
-              <span>{tab.label}</span>
-            </button>
-          ))}
-        </div>
+          <nav className="cf-pills-nav">
+            {tabs.map(tab => (
+              <button 
+                key={tab.id}
+                className={`cf-pill-btn ${activeTab === tab.id ? 'active' : ''}`}
+                onClick={() => setActiveTab(tab.id)}
+              >
+                <tab.icon size={22} />
+                <span>{tab.label}</span>
+              </button>
+            ))}
+          </nav>
+        </header>
 
         <main className="pp-content-area-v7">
           <AnimatePresence mode="wait">

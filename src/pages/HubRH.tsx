@@ -238,30 +238,42 @@ const tabIcons: Record<string, React.ElementType> = {
       default: return renderDashboard();
     }
   };
-
   return (
     <Layout title="" showBack>
-      <div className="cf-hub-root">
-        <header className="section-header-v7">
-          <div className="title-group">
-            <h1 className="plan-main-title">Hub RH</h1>
-            <p className="plan-subtitle">Gestion du capital humain & paie.</p>
+      <div className="cf-container">
+        <header className="cf-page-header">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '20px' }}>
+            <div>
+              <h1 className="cf-page-title">Hub RH</h1>
+              <p className="cf-page-subtitle">Gestion du capital humain, paie et développement.</p>
+            </div>
+            <div style={{ display: 'flex', gap: '16px' }}>
+              <div className="cf-stat-card" style={{ padding: '12px 20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#10b981' }} />
+                <span style={{ fontWeight: 600 }}>{stats[0].value} actifs</span>
+              </div>
+              <div className="cf-stat-card" style={{ padding: '12px 20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#f59e0b' }} />
+                <span style={{ fontWeight: 600 }}>{stats[1].value} absences</span>
+              </div>
+            </div>
           </div>
-          <div className="cf-pills-nav">
+          
+          <nav className="cf-pills-nav">
             {mainTabs.map(tab => {
               const Icon = tabIcons[tab];
               return (
-                <button key={tab} className={`cf-pill-btn ${activeTab === tab ? 'active' : ''}`} onClick={() => setActiveTab(tab)}>
-                  {Icon && <Icon size={18} />}
+                <button 
+                  key={tab} 
+                  className={`cf-pill-btn ${activeTab === tab ? 'active' : ''}`} 
+                  onClick={() => setActiveTab(tab)}
+                >
+                  {Icon && <Icon size={22} />}
                   <span>{tabLabels[tab]}</span>
                 </button>
               );
             })}
-          </div>
-          <div className="header-actions">
-             <div className="hub-tb-indicator"><div className="hub-tb-dot hub-tb-dot-green" /><span>{stats[0].value} actifs</span></div>
-             <div className="hub-tb-indicator"><div className="hub-tb-dot hub-tb-dot-amber" /><span>{stats[1].value} absences</span></div>
-          </div>
+          </nav>
         </header>
         <div className="hub-content-v7">
           <AnimatePresence mode="wait">

@@ -1400,7 +1400,18 @@
 .popas-patient-info { display:flex; align-items:center; gap:12px; }
 .popas-patient-avatar { width:44px; height:44px; border-radius:var(--cf-radius-md); background:var(--cf-primary-light); color:var(--cf-primary); display:flex; align-items:center; justify-content:center; }
 
-.popas-summary-bar { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; padding:14px 20px; background:var(--cf-bg); border:1px solid var(--cf-border); border-radius:var(--cf-radius-lg); box-shadow:var(--cf-shadow-xs); }
+.popas-summary-bar { 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center; 
+  flex-wrap: wrap; 
+  gap: 1.5rem; 
+  padding: 1.25rem 1.5rem; 
+  background: white; 
+  border: 1px solid var(--border-color); 
+  border-radius: var(--radius-lg); 
+  box-shadow: var(--shadow-sm); 
+}
 .popas-summary-left, .popas-summary-right { display:flex; align-items:center; gap:1rem; flex-wrap:wrap; }
 .popas-summary-item { display:flex; flex-direction:column; gap:2px; }
 .popas-summary-label { font-size:0.68rem; font-weight:700; text-transform:uppercase; color:var(--cf-text-muted); }
@@ -1651,20 +1662,19 @@
 .popas-tabs-bar {
   display: flex;
   gap: 8px;
-  background: var(--white);
+  background: white;
   padding: 8px;
-  border-radius: var(--radius-2xl);
-  border: 1.5px solid var(--glass-border);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--border-color);
   overflow-x: auto;
   margin-top: 1rem;
   box-shadow: var(--shadow-sm);
-  scrollbar-width: thin;
-  scrollbar-color: var(--primary-color) transparent;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
 }
 
 .popas-tabs-bar::-webkit-scrollbar {
-  height: 4px;
-  display: block;
+  display: none;
 }
 
 .popas-tabs-bar::-webkit-scrollbar-thumb {
@@ -1675,26 +1685,28 @@
 .popas-tab {
   display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 8px 14px;
-  border-radius: var(--cf-radius-md);
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
   border: none;
   background: transparent;
-  color: var(--cf-text-muted);
+  color: var(--text-muted);
   font-weight: 600;
-  font-size: 0.8rem;
+  font-size: 0.85rem;
   cursor: pointer;
   white-space: nowrap;
+  flex-shrink: 0; /* Ensure no truncation */
+  transition: all 0.2s;
 }
 
 .popas-tab:hover {
-  background: var(--cf-bg-hover);
-  color: var(--cf-text-main);
+  background: #f1f5f9;
+  color: var(--text-main);
 }
 
 .popas-tab.active {
-  background: var(--cf-primary-light);
-  color: var(--cf-primary);
+  background: var(--primary-light);
+  color: var(--primary-dark);
 }
 
 .popas-tab-content {

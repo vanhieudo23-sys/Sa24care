@@ -73,13 +73,33 @@ const HubFinancier = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="hf-container cf-hub-root">
-        <header className="section-header-v7">
-          <div className="title-group">
-            <h1 className="plan-main-title">Hub Financier</h1>
-            <p className="plan-subtitle">Facturation et analytiques, Comptabilité, Salaires, rapport et gestion des tatifs.</p>
+      <div className="cf-container">
+        <header className="cf-page-header">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '24px' }}>
+            <div>
+              <h1 className="cf-page-title">Hub Financier</h1>
+              <p className="cf-page-subtitle">Facturation, comptabilité, salaires et analytiques.</p>
+            </div>
+            <div style={{ display: 'flex', gap: '16px' }}>
+              <div className="cf-stat-card" style={{ padding: '12px 20px', display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <TrendingUp size={16} color="#10b981" />
+                <span style={{ fontWeight: 600 }}>CHF 142.5k</span>
+              </div>
+            </div>
           </div>
-          {tabBar}
+          
+          <nav className="cf-pills-nav">
+            {mainTabs.map(tab => (
+              <button
+                key={tab.id}
+                className={`cf-pill-btn ${activeTab === tab.id ? 'active' : ''}`}
+                onClick={() => setActiveTab(tab.id)}
+              >
+                <tab.icon size={22} />
+                <span>{tab.label}</span>
+              </button>
+            ))}
+          </nav>
         </header>
         <AnimatePresence mode="wait">
           {activeTab === 'dashboard' ? (

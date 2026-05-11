@@ -90,12 +90,7 @@
 .ac-dem-act { bottom: 0; left: 0; background: #fef2f2; color: #ef4444; transform: translate(5px, -5px); }
 
 /* Indicators */
-.section-header-v7 {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 1.5rem;
-}
+
 
 .section-header-v7 h3 {
   font-size: 1.25rem;

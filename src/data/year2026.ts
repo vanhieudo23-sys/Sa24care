@@ -10209,7 +10209,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-13",
     "dayNumber": 13,
     "startTime": "08:25",
@@ -10217,7 +10217,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "pending",
     "kilometers": 0,
-    "notes": "médics, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "6962212c440e8aad8323e862",
@@ -10226,7 +10226,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773c56ea3db7c4788e5baa",
     "patientName": "Françoise Monney",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-01-13",
     "dayNumber": 13,
     "startTime": "13:30",
@@ -10234,7 +10234,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 135,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "6962212c440e8aad8323e863",
@@ -10243,7 +10243,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-13",
     "dayNumber": 13,
     "startTime": "16:40",
@@ -10251,7 +10251,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "pending",
     "kilometers": 0,
-    "notes": "soins + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "6962212c440e8aad8323e864",
@@ -10260,7 +10260,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-13",
     "dayNumber": 13,
     "startTime": "17:10",
@@ -10268,7 +10268,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "pending",
     "kilometers": 0,
-    "notes": "sécu + surveil prise médics"
+    "notes": "Statut: C"
   },
   {
     "id": "6962212c440e8aad8323e836",
@@ -15632,7 +15632,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544be17f54cc53240f0b6a",
     "patientName": "M Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "08:25",
@@ -15640,7 +15640,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbdd9e98cd5c58abbebb0",
@@ -15649,7 +15649,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544b2a3f21c9230c1abf80",
     "patientName": "Mme Seiler",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "08:50",
@@ -15657,7 +15657,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbdd9e98cd5c58abbebb1",
@@ -15666,7 +15666,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "09:25",
@@ -15674,7 +15674,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbdd9e98cd5c58abbebb2",
@@ -15683,7 +15683,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "09:51",
@@ -15691,7 +15691,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "pending",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbdd9e98cd5c58abbebb3",
@@ -15700,7 +15700,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773c56ea3db7c4788e5baa",
     "patientName": "Françoise Monney",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "13:30",
@@ -15708,7 +15708,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbdd9e98cd5c58abbebb4",
@@ -15734,7 +15734,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "16:50",
@@ -15742,7 +15742,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics + surveillance = DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbdd9e98cd5c58abbebb6",
@@ -15751,7 +15751,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "17:20",
@@ -15759,7 +15759,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbdd9e98cd5c58abbebb7",
@@ -15768,7 +15768,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "17:45",
@@ -15776,7 +15776,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "repas + médicaments, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbdd9e98cd5c58abbebb8",
@@ -15785,7 +15785,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-20",
     "dayNumber": 20,
     "startTime": "18:02",
@@ -15793,7 +15793,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "pending",
     "kilometers": 0,
-    "notes": "repas + médicaments, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "696cbd7277807387e28dac5f",
@@ -17859,7 +17859,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6955b23174810f60d3a03556",
     "patientName": "M Di Vito",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-22",
     "dayNumber": 22,
     "startTime": "10:05",
@@ -17867,7 +17867,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "pending",
     "kilometers": 0,
-    "notes": "contrôle santé + évalu. Vie quotidienne"
+    "notes": "Statut: C"
   },
   {
     "id": "696cc0c524738d549e1063f6",
@@ -17876,7 +17876,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6955b23174810f60d3a03556",
     "patientName": "M Di Vito",
     "type": "ménages",
-    "code": "",
+    "code": "C",
     "date": "2026-01-22",
     "dayNumber": 22,
     "startTime": "10:00",
@@ -17884,7 +17884,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "ménages M. Di Vito"
+    "notes": "Statut: C"
   },
   {
     "id": "696cc0c524738d549e1063f7",
@@ -17910,7 +17910,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-22",
     "dayNumber": 22,
     "startTime": "16:35",
@@ -17918,7 +17918,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "pending",
     "kilometers": 0,
-    "notes": "sécu + surveil prise médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cc0997c144a1bd50d5365",
@@ -17927,7 +17927,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-22",
     "dayNumber": 22,
     "startTime": "16:50",
@@ -17935,7 +17935,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "pending",
     "kilometers": 0,
-    "notes": "DOUCHE + soins + médics + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "696cc0997c144a1bd50d5366",
@@ -17944,7 +17944,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-22",
     "dayNumber": 22,
     "startTime": "17:20",
@@ -17952,7 +17952,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "pending",
     "kilometers": 0,
-    "notes": "médics + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "696cc0997c144a1bd50d5367",
@@ -17961,7 +17961,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "695457c762eab695e9b1fa9b",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-22",
     "dayNumber": 22,
     "startTime": "17:45",
@@ -17969,7 +17969,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "pending",
     "kilometers": 0,
-    "notes": "repas + médicaments + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "696cc0997c144a1bd50d5368",
@@ -17978,7 +17978,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "695ae07af1b658e31b750ef4",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-22",
     "dayNumber": 22,
     "startTime": "18:02",
@@ -17986,7 +17986,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "pending",
     "kilometers": 0,
-    "notes": "repas + médicaments + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "696cc07a10b078dd5b389682",
@@ -19559,7 +19559,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "19:28",
@@ -19567,7 +19567,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Mme Diezi Mireille \nPassage du soir pour mettre au WC et administrer les medicaments. \nCécile "
+    "notes": "Statut: T/C"
   },
   {
     "id": "69738a387c2eb8f2ae586d34",
@@ -19576,7 +19576,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "12:30",
@@ -19584,7 +19584,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 66,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Début de la prise en charge: contrôle médics, matériels, copie carte d'assurance, demander ses besoins, etc. Demande combien de passage par jour?"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cdb15e0a5e2664ed782fe",
@@ -19593,7 +19593,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "07:50",
@@ -19601,7 +19601,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 2,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb15e0a5e2664ed782ff",
@@ -19610,7 +19610,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "08:15",
@@ -19618,7 +19618,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb15e0a5e2664ed78300",
@@ -19627,7 +19627,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544b2a3f21c9230c1abf80",
     "patientName": "Mme Seiler",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "08:30",
@@ -19635,7 +19635,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "pending",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb15e0a5e2664ed78301",
@@ -19644,7 +19644,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "08:55",
@@ -19652,7 +19652,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "pending",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb15e0a5e2664ed78302",
@@ -19661,7 +19661,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977576429fd64c0d66c4828",
     "patientName": "Franco Sandrini",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "09:20",
@@ -19669,7 +19669,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Douche, soins, pommade, boissons"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb15e0a5e2664ed78303",
@@ -19678,7 +19678,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "10:10",
@@ -19686,7 +19686,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "pending",
     "kilometers": 0,
-    "notes": "lui donner médicaments + DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb15e0a5e2664ed78304",
@@ -19695,7 +19695,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "695457c762eab695e9b1fa9b",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "11:00",
@@ -19703,7 +19703,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "pending",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb15e0a5e2664ed78305",
@@ -19712,7 +19712,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "695ae07af1b658e31b750ef4",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "11:21",
@@ -19720,7 +19720,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 9,
     "status": "pending",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb15e0a5e2664ed78306",
@@ -19729,7 +19729,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544b2a3f21c9230c1abf7c",
     "patientName": "M Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "11:35",
@@ -19737,7 +19737,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Soins, trachéo"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdaf9eebc5c43ea25cb16",
@@ -20069,7 +20069,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "09:00",
@@ -20077,7 +20077,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64001",
@@ -20086,7 +20086,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "09:45",
@@ -20094,7 +20094,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, bas contention + médics + transport"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64002",
@@ -20103,7 +20103,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6955be96c5383f1a965046ba",
     "patientName": "M Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "08:20",
@@ -20111,7 +20111,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médics + toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64003",
@@ -20120,7 +20120,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69691b628a259cf0692a8216",
     "patientName": "Schweizer Nadia",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "08:00",
@@ -20128,7 +20128,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64004",
@@ -20137,7 +20137,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Mme Houmard M",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "10:20",
@@ -20145,7 +20145,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 52,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette/médic + repas"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64005",
@@ -20154,7 +20154,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "11:30",
@@ -20162,7 +20162,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "10min max"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64006",
@@ -20171,7 +20171,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6955be96c5383f1a965046ba",
     "patientName": "M Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "11:45",
@@ -20179,7 +20179,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 13,
     "status": "validated",
     "kilometers": 0,
-    "notes": "15 min"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64007",
@@ -20188,7 +20188,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "16:40",
@@ -20196,7 +20196,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics + transport CAT"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64008",
@@ -20205,7 +20205,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "17:20",
@@ -20213,7 +20213,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins médics+ Pose aliment SNG + rinçage"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f64009",
@@ -20222,7 +20222,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "17:55",
@@ -20230,7 +20230,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f6400a",
@@ -20239,7 +20239,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6955be96c5383f1a965046ba",
     "patientName": "M Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "18:20",
@@ -20247,7 +20247,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 13,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + insulines+ toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cda1f3085b047b4f6400b",
@@ -20256,7 +20256,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Mme Houmard M",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-01-24",
     "dayNumber": 24,
     "startTime": "19:00",
@@ -20264,7 +20264,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médicaments"
+    "notes": "Statut: T/C"
   },
   {
     "id": "696cd9e0142c99acdc5bab74",
@@ -20460,7 +20460,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "18:15",
@@ -20468,7 +20468,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins, repas, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef09",
@@ -20477,7 +20477,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544b2a3f21c9230c1abf80",
     "patientName": "Mme Seiler",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "18:50",
@@ -20485,7 +20485,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7eefd",
@@ -20494,7 +20494,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "07:50",
@@ -20502,7 +20502,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7eefe",
@@ -20511,7 +20511,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "08:15",
@@ -20519,7 +20519,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7eeff",
@@ -20528,7 +20528,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544b2a3f21c9230c1abf80",
     "patientName": "Mme Seiler",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "08:30",
@@ -20536,7 +20536,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef00",
@@ -20545,7 +20545,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "08:55",
@@ -20553,7 +20553,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef01",
@@ -20562,7 +20562,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "10:10",
@@ -20570,7 +20570,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médicaments + DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef02",
@@ -20579,7 +20579,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "695457c762eab695e9b1fa9b",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "11:00",
@@ -20587,7 +20587,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef03",
@@ -20596,7 +20596,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "695ae07af1b658e31b750ef4",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "11:21",
@@ -20604,7 +20604,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef04",
@@ -20613,7 +20613,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544b2a3f21c9230c1abf7c",
     "patientName": "M Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "11:35",
@@ -20621,7 +20621,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, trachéo"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef05",
@@ -20630,7 +20630,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544b2a3f21c9230c1abf76",
     "patientName": "Mr Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "17:00",
@@ -20638,7 +20638,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef06",
@@ -20647,7 +20647,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "695ae07af1b658e31b750ef4",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "17:30",
@@ -20655,7 +20655,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "repas + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdbc5f8cf92d08df7ef07",
@@ -20664,7 +20664,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "695457c762eab695e9b1fa9b",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-25",
     "dayNumber": 25,
     "startTime": "18:00",
@@ -20672,7 +20672,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "repas + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "696cdb8ab8094178a035cc81",
@@ -22619,7 +22619,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "09:51",
@@ -22627,7 +22627,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668d6",
@@ -22653,7 +22653,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "17:20",
@@ -22661,7 +22661,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668cd",
@@ -22670,7 +22670,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773c56ea3db7c4788e5baa",
     "patientName": "Françoise Monney",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "13:30",
@@ -22678,7 +22678,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668c5",
@@ -22721,7 +22721,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "07:50",
@@ -22729,7 +22729,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 9,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668d2",
@@ -22738,7 +22738,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "18:02",
@@ -22746,7 +22746,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "repas + médicaments, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668d8",
@@ -22823,7 +22823,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "08:25",
@@ -22831,7 +22831,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668e8",
@@ -23044,7 +23044,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "08:50",
@@ -23052,7 +23052,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668d1",
@@ -23061,7 +23061,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "17:45",
@@ -23069,7 +23069,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "repas + médicaments, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668cf",
@@ -23078,7 +23078,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "16:50",
@@ -23086,7 +23086,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics + surveillance = DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668e6",
@@ -23282,7 +23282,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-27",
     "dayNumber": 27,
     "startTime": "09:25",
@@ -23290,7 +23290,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8668e5",
@@ -24812,7 +24812,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-29",
     "dayNumber": 29,
     "startTime": "18:50",
@@ -24820,7 +24820,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Aide soins de base + médics + aide au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "697656dee2e8e7a72ce0e0eb",
@@ -24897,7 +24897,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-29",
     "dayNumber": 29,
     "startTime": "18:15",
@@ -24905,7 +24905,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "pending",
     "kilometers": 0,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac866892",
@@ -24931,7 +24931,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-29",
     "dayNumber": 29,
     "startTime": "17:40",
@@ -24939,7 +24939,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "pending",
     "kilometers": 0,
-    "notes": "médics, coller Nitroder + douche, changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac86688e",
@@ -24999,7 +24999,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-01-29",
     "dayNumber": 29,
     "startTime": "17:10",
@@ -25007,7 +25007,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Transport CAT-domicile"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac86688b",
@@ -25050,7 +25050,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-29",
     "dayNumber": 29,
     "startTime": "08:45",
@@ -25058,7 +25058,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "pending",
     "kilometers": 0,
-    "notes": "toilette, bas contention + médics + transport"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac86687f",
@@ -25220,7 +25220,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Mme Houmard M",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-29",
     "dayNumber": 29,
     "startTime": "10:00",
@@ -25228,7 +25228,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "pending",
     "kilometers": 0,
-    "notes": "toilette/médicic + repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac866868",
@@ -25509,7 +25509,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-29",
     "dayNumber": 29,
     "startTime": "07:50",
@@ -25517,7 +25517,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "pending",
     "kilometers": 0,
-    "notes": "toilette/médicic + repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac866883",
@@ -25798,7 +25798,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6955001e510448630bd51411",
     "patientName": " M Cuadros",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-29",
     "dayNumber": 29,
     "startTime": "15:44",
@@ -25806,7 +25806,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Soins+ douche+ transfert+ sonde vésicale"
+    "notes": "Statut: C"
   },
   {
     "id": "695c47ec5c442d86edd4d230",
@@ -26308,7 +26308,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-30",
     "dayNumber": 30,
     "startTime": "08:45",
@@ -26316,7 +26316,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 46,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, bas contention + médics + transport"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac86684b",
@@ -26427,7 +26427,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-30",
     "dayNumber": 30,
     "startTime": "09:45",
@@ -26435,7 +26435,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac866842",
@@ -26580,7 +26580,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-01-30",
     "dayNumber": 30,
     "startTime": "16:40",
@@ -26588,7 +26588,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "pending",
     "kilometers": 0,
-    "notes": "soins + médics + transport CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac86684d",
@@ -28195,7 +28195,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "18:50",
@@ -28203,7 +28203,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667e1",
@@ -28246,7 +28246,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "17:30",
@@ -28254,7 +28254,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "repas + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667cf",
@@ -28263,7 +28263,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "07:50",
@@ -28271,7 +28271,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667ed",
@@ -28314,7 +28314,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "08:30",
@@ -28322,7 +28322,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667e5",
@@ -28348,7 +28348,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "11:00",
@@ -28356,7 +28356,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667df",
@@ -28382,7 +28382,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "18:00",
@@ -28390,7 +28390,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "repas + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667ec",
@@ -28450,7 +28450,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "08:15",
@@ -28458,7 +28458,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667d3",
@@ -28467,7 +28467,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "10:10",
@@ -28475,7 +28475,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médicaments + DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667dd",
@@ -28518,7 +28518,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "08:55",
@@ -28526,7 +28526,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667d6",
@@ -28535,7 +28535,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "11:35",
@@ -28543,7 +28543,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, trachéo"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667d5",
@@ -28552,7 +28552,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "11:21",
@@ -28560,7 +28560,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667ee",
@@ -28671,7 +28671,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "18:15",
@@ -28679,7 +28679,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins, repas, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667d7",
@@ -28688,7 +28688,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-01",
     "dayNumber": 1,
     "startTime": "17:00",
@@ -28696,7 +28696,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69738bd94983e449ac8667e4",
@@ -28994,7 +28994,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "12:45",
@@ -29002,7 +29002,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médicaments + Aérosol"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b23c",
@@ -29232,7 +29232,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "16:45",
@@ -29240,7 +29240,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + toilette si besoin + transport Mme Savaris"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0e0",
@@ -29300,7 +29300,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "12:10",
@@ -29308,7 +29308,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 6.4,
-    "notes": "médics, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0e6",
@@ -29317,7 +29317,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "08:10",
@@ -29325,7 +29325,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 6.4,
-    "notes": "toilette/médicic + repas"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0e8",
@@ -29419,7 +29419,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "09:30",
@@ -29427,7 +29427,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 6.8,
-    "notes": "toilette + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0f0",
@@ -29453,7 +29453,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "18:40",
@@ -29461,7 +29461,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 6.8,
-    "notes": "médics, coller Nitroder + changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0f3",
@@ -29504,7 +29504,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "17:45",
@@ -29512,7 +29512,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Transport CAT-domicile"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0f6",
@@ -29521,7 +29521,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "19:15",
@@ -29529,7 +29529,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0.3,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0f7",
@@ -29538,7 +29538,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "10:05",
@@ -29546,7 +29546,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Transport au CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0f8",
@@ -29555,7 +29555,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772b5388a0e997442c3671",
     "patientName": "Jean-Pierre Broquet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "10:45",
@@ -29563,7 +29563,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 31,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche + sonde"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0fe",
@@ -29810,7 +29810,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "19:45",
@@ -29818,7 +29818,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 14.4,
-    "notes": "Soins, mettre au lit, médicaments "
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0d5",
@@ -29827,7 +29827,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "07:50",
@@ -29835,7 +29835,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 9.3,
-    "notes": "Soins et aide toilette et  médicaments "
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0d6",
@@ -29844,7 +29844,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "11:30",
@@ -29852,7 +29852,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 9.3,
-    "notes": "Soins et aide toilette et  médicaments "
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0d7",
@@ -29912,7 +29912,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "08:50",
@@ -29920,7 +29920,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 18,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0db",
@@ -29963,7 +29963,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-02",
     "dayNumber": 2,
     "startTime": "17:15",
@@ -29971,7 +29971,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "soins + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69825e30689a64c94ea50d45",
@@ -31884,7 +31884,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-04",
     "dayNumber": 4,
     "startTime": "08:40",
@@ -31892,7 +31892,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: T/C"
   },
   {
     "id": "697cb7030313499c4d54b15f",
@@ -31918,7 +31918,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-04",
     "dayNumber": 4,
     "startTime": "09:15",
@@ -31926,7 +31926,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "697cb7030313499c4d54b161",
@@ -31952,7 +31952,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-04",
     "dayNumber": 4,
     "startTime": "08:50",
@@ -31960,7 +31960,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + surveil pris médic"
+    "notes": "Statut: T/C"
   },
   {
     "id": "697cb7030313499c4d54b164",
@@ -32071,7 +32071,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-04",
     "dayNumber": 4,
     "startTime": "08:00",
@@ -32079,7 +32079,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, soins"
+    "notes": "Statut: T/C"
   },
   {
     "id": "697cb7030313499c4d54b16b",
@@ -34502,7 +34502,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "10:10",
@@ -34510,7 +34510,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 6,
-    "notes": "lui donner médicaments + DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1ef",
@@ -34536,7 +34536,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "08:15",
@@ -34544,7 +34544,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1f1",
@@ -34553,7 +34553,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "11:00",
@@ -34561,7 +34561,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "cancelled",
     "kilometers": 3,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1f3",
@@ -34570,7 +34570,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "08:30",
@@ -34578,7 +34578,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 6,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1f4",
@@ -34604,7 +34604,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977576429fd64c0d66c4828",
     "patientName": "Franco Sandrini",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "09:20",
@@ -34612,7 +34612,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 1,
-    "notes": "Douche, soins, pommade, boissons"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1f6",
@@ -34876,7 +34876,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "08:30",
@@ -34884,7 +34884,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b20d",
@@ -34893,7 +34893,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "19:00",
@@ -34901,7 +34901,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "soins + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b20e",
@@ -34910,7 +34910,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "08:55",
@@ -34918,7 +34918,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 5,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b20f",
@@ -34944,7 +34944,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "09:10",
@@ -34952,7 +34952,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b213",
@@ -34995,7 +34995,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "18:15",
@@ -35003,7 +35003,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1db",
@@ -35012,7 +35012,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "17:15",
@@ -35020,7 +35020,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + toilette si besoin + transport Mme Savaris"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1dc",
@@ -35029,7 +35029,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "17:40",
@@ -35037,7 +35037,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, coller Nitroder + douche, changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1df",
@@ -35063,7 +35063,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "11:35",
@@ -35071,7 +35071,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, trachéo"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1e2",
@@ -35199,7 +35199,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "07:50",
@@ -35207,7 +35207,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 7,
     "status": "validated",
     "kilometers": 1,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1ed",
@@ -35216,7 +35216,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "11:21",
@@ -35224,7 +35224,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 6,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b09b",
@@ -35233,7 +35233,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697cb202256f4a58f5ac0df0",
     "patientName": "Suzane Charpilloz",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "10:40",
@@ -35241,7 +35241,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Aide partielle douche"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0bb",
@@ -35250,7 +35250,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "11:30",
@@ -35258,7 +35258,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médicaments, aide repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0c5",
@@ -35267,7 +35267,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "18:50",
@@ -35275,7 +35275,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics, toilettes, psmt"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0c6",
@@ -35284,7 +35284,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-07",
     "dayNumber": 7,
     "startTime": "08:10",
@@ -35292,7 +35292,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "6988eeb3a3eb5077c716a6cb",
@@ -35386,7 +35386,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "08:25",
@@ -35394,7 +35394,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 2.2,
-    "notes": "Douche ? + médics + instller sur chaise"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b232",
@@ -35471,7 +35471,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "09:40",
@@ -35479,7 +35479,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b238",
@@ -35539,7 +35539,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "08:00",
@@ -35547,7 +35547,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 1.8,
-    "notes": "Douche"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b23f",
@@ -35607,7 +35607,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "09:40",
@@ -35615,7 +35615,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 0.65,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b243",
@@ -35624,7 +35624,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "12:30",
@@ -35632,7 +35632,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "validated",
     "kilometers": 0,
-    "notes": "WC , DOUCHE + repas, fruits, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1f2",
@@ -35641,7 +35641,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "09:10",
@@ -35649,7 +35649,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 6,
-    "notes": "toilette + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b1f9",
@@ -35760,7 +35760,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "08:30",
@@ -35768,7 +35768,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 10,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b210",
@@ -35777,7 +35777,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "07:50",
@@ -35785,7 +35785,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette/médicic + repas"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b214",
@@ -35794,7 +35794,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "11:15",
@@ -35802,7 +35802,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 3.6,
-    "notes": "Aide"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b215",
@@ -35845,7 +35845,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "11:45",
@@ -35853,7 +35853,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 3.6,
-    "notes": "soins + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b218",
@@ -35930,7 +35930,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "10:30",
@@ -35938,7 +35938,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 24,
     "status": "validated",
     "kilometers": 1,
-    "notes": "WC , bross les dents+ médic"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b227",
@@ -36015,7 +36015,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "09:10",
@@ -36023,7 +36023,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 3.5,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b22d",
@@ -36168,7 +36168,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "10:50",
@@ -36176,7 +36176,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 44,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Soins, toilette, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "697cb7030313499c4d54b0be",
@@ -36185,7 +36185,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-08",
     "dayNumber": 8,
     "startTime": "08:10",
@@ -36193,7 +36193,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 18,
-    "notes": "Toilettes, lever, médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69b08b8b0de9ee033edc78ce",
@@ -36372,7 +36372,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771ac5581551e403855528",
     "patientName": "Maria Alessandro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-09",
     "dayNumber": 9,
     "startTime": "10:35",
@@ -36380,7 +36380,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics + aide famille"
+    "notes": "Statut: C"
   },
   {
     "id": "698733d80e7f6eb9b9a17c8a",
@@ -36746,7 +36746,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-09",
     "dayNumber": 9,
     "startTime": "08:15",
@@ -36754,7 +36754,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "698733d80e7f6eb9b9a17c61",
@@ -36797,7 +36797,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-09",
     "dayNumber": 9,
     "startTime": "07:50",
@@ -36805,7 +36805,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + préparation médics + contrôle TA/P, poids"
+    "notes": "Statut: C"
   },
   {
     "id": "698733d80e7f6eb9b9a17c6a",
@@ -37103,7 +37103,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a1b43385e8ae3b1c739",
     "patientName": "Teresa LISTA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-09",
     "dayNumber": 9,
     "startTime": "10:15",
@@ -37111,7 +37111,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0,
-    "notes": "mise des bass + médics + ranger lit/WC"
+    "notes": "Statut: C"
   },
   {
     "id": "698733d80e7f6eb9b9a17c09",
@@ -38599,7 +38599,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977dd910f3747b336a4c0d8",
     "patientName": "Philippe Sordet",
     "type": "menages",
-    "code": "",
+    "code": "V",
     "date": "2026-02-11",
     "dayNumber": 11,
     "startTime": "15:45",
@@ -38607,7 +38607,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 120,
     "status": "validated",
     "kilometers": 0,
-    "notes": "ménages + lessives"
+    "notes": "Statut: V"
   },
   {
     "id": "698733d80e7f6eb9b9a17c5b",
@@ -38684,7 +38684,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "698c95c3b63f56184db8455c",
     "patientName": "Angela Formaggio",
     "type": "menages",
-    "code": "",
+    "code": "V",
     "date": "2026-02-11",
     "dayNumber": 11,
     "startTime": "13:30",
@@ -38692,7 +38692,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 69,
     "status": "validated",
     "kilometers": 0.4,
-    "notes": "Ménages"
+    "notes": "Statut: V"
   },
   {
     "id": "698733d80e7f6eb9b9a17c16",
@@ -42424,7 +42424,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "698b4dbb7228eb224e69d6d6",
     "patientName": "André FÜEG",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-15",
     "dayNumber": 15,
     "startTime": "17:50",
@@ -42432,7 +42432,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 10,
-    "notes": "Soins + médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "698733d80e7f6eb9b9a17c9d",
@@ -42543,7 +42543,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-15",
     "dayNumber": 15,
     "startTime": "07:50",
@@ -42551,7 +42551,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Soins, médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "698733d80e7f6eb9b9a17b75",
@@ -42747,7 +42747,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-15",
     "dayNumber": 15,
     "startTime": "08:00",
@@ -42755,7 +42755,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche"
+    "notes": "Statut: C"
   },
   {
     "id": "698733d80e7f6eb9b9a17b30",
@@ -42832,7 +42832,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-15",
     "dayNumber": 15,
     "startTime": "09:30",
@@ -42840,7 +42840,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 2,
-    "notes": "toilette + médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "698733d80e7f6eb9b9a17b45",
@@ -42917,7 +42917,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-15",
     "dayNumber": 15,
     "startTime": "11:00",
@@ -42925,7 +42925,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 20,
-    "notes": "médics, repas"
+    "notes": "Statut: T/C"
   },
   {
     "id": "698733d80e7f6eb9b9a17b53",
@@ -42951,7 +42951,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-15",
     "dayNumber": 15,
     "startTime": "08:50",
@@ -42959,7 +42959,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 22,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: T/C"
   },
   {
     "id": "698733d80e7f6eb9b9a17b5c",
@@ -42968,7 +42968,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-15",
     "dayNumber": 15,
     "startTime": "08:00",
@@ -42976,7 +42976,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 2,
-    "notes": "toilette/médicic + repas"
+    "notes": "Statut: T/C"
   },
   {
     "id": "698733d80e7f6eb9b9a17b60",
@@ -43852,7 +43852,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773bc38425fac7d003feb6",
     "patientName": "Achille Philippe Miche",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-02-16",
     "dayNumber": 16,
     "startTime": "08:40",
@@ -43860,7 +43860,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "validated",
     "kilometers": 0,
-    "notes": "nettoyage + rangement"
+    "notes": "Statut: C"
   },
   {
     "id": "6990cf634da76d2350115a7a",
@@ -44039,7 +44039,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771bb9de30b4b71341f4e7",
     "patientName": "Mireille Danielle Aranphong",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-02-16",
     "dayNumber": 16,
     "startTime": "09:50",
@@ -44047,7 +44047,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "validated",
     "kilometers": 0,
-    "notes": "nettoyage, débarassage, nettoyage + achat alimentaire"
+    "notes": "Statut: C"
   },
   {
     "id": "6990cf634da76d2350115a6a",
@@ -46368,7 +46368,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:22",
@@ -46376,7 +46376,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Passage pharmacie "
+    "notes": "Statut: T/C"
   },
   {
     "id": "6996efd4dba771a964ad924d",
@@ -46419,7 +46419,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "10:20",
@@ -46427,7 +46427,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 107,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Triage de médicaments et semainier. \nAdministration"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6996cb1b7bbce19d1811936f",
@@ -46436,7 +46436,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6990c7a87482f19ea50f7160",
     "patientName": "Christianne VON KAENEL",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:30",
@@ -46444,7 +46444,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 7,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Pharmacie pour Mme Von Kaenel"
+    "notes": "Statut: T/C"
   },
   {
     "id": "699588434492d0da151a50c2",
@@ -46487,7 +46487,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:50",
@@ -46495,7 +46495,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics + psmt"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6994b127379ee1aaa0302ebf",
@@ -46504,7 +46504,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:20",
@@ -46512,7 +46512,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6994afd8bb323c7ff3eaf265",
@@ -46657,7 +46657,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "07:50",
@@ -46665,7 +46665,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche, Soins + médic + hydratation, aliment"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115bb0",
@@ -46691,7 +46691,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "16:40",
@@ -46699,7 +46699,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 10,
-    "notes": "soins + médics + transport CAT"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b55",
@@ -46725,7 +46725,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "08:10",
@@ -46733,7 +46733,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 10,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b53",
@@ -46776,7 +46776,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697742289f92bf5c30bfd0d6",
     "patientName": "Jacqueline Stuck",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "08:20",
@@ -46784,7 +46784,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 89,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "douche, TA/P, médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b4c",
@@ -46827,7 +46827,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "17:59",
@@ -46835,7 +46835,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 12,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b56",
@@ -46844,7 +46844,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:04",
@@ -46852,7 +46852,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 6,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médicaments"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b4e",
@@ -46878,7 +46878,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "17:51",
@@ -46886,7 +46886,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 11,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + préparation médics + contrôle TA/P, poids"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b21",
@@ -46912,7 +46912,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "19:19",
@@ -46920,7 +46920,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 6,
-    "notes": "Soins, médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b3b",
@@ -46946,7 +46946,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "18:13",
@@ -46954,7 +46954,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 4,
-    "notes": "médics + insulines + toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b27",
@@ -46980,7 +46980,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "11:30",
@@ -46988,7 +46988,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics + tel"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b39",
@@ -46997,7 +46997,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "17:35",
@@ -47005,7 +47005,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b10",
@@ -47031,7 +47031,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "08:40",
@@ -47039,7 +47039,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 11,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b2a",
@@ -47048,7 +47048,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "12:10",
@@ -47056,7 +47056,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 10,
-    "notes": "médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b3c",
@@ -47116,7 +47116,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "08:45",
@@ -47124,7 +47124,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 3,
-    "notes": "toilette, bas contention + médics + transport"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b1e",
@@ -47167,7 +47167,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:20",
@@ -47175,7 +47175,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 6,
-    "notes": "glycémie + médics + toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b04",
@@ -47184,7 +47184,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:00",
@@ -47192,7 +47192,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b0f",
@@ -47218,7 +47218,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "18:22",
@@ -47226,7 +47226,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115aec",
@@ -47235,7 +47235,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "18:50",
@@ -47243,7 +47243,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Soins médics + Pose aliment SNG + rinçage"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115ad9",
@@ -47286,7 +47286,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "transport",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:55",
@@ -47294,7 +47294,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "cancelled",
     "kilometers": 26,
-    "notes": "Transport au CAT"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115aea",
@@ -47303,7 +47303,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "09:30",
@@ -47311,7 +47311,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 0,
-    "notes": "DOUCHE + médic"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115aed",
@@ -47337,7 +47337,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-19",
     "dayNumber": 19,
     "startTime": "10:15",
@@ -47345,7 +47345,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 10,
-    "notes": "Soins, médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115afd",
@@ -47456,7 +47456,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "11:55",
@@ -47464,7 +47464,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Montre alarme"
+    "notes": "Statut: I"
   },
   {
     "id": "6998076640e36af84f38730b",
@@ -47473,7 +47473,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "autre_activite",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "08:00",
@@ -47481,7 +47481,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Chercher médicaments Oase"
+    "notes": "Statut: I"
   },
   {
     "id": "699807636a52980e980b27e4",
@@ -47490,7 +47490,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "autre_activite",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "08:00",
@@ -47498,7 +47498,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Chercher médicaments Oase"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6997159921ad7c0ce10b1aae",
@@ -47575,7 +47575,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "09:11",
@@ -47583,7 +47583,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + repas, + hydratation + Médics + habiilage"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6996e9a513c026d630c09acb",
@@ -47592,7 +47592,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "08:50",
@@ -47600,7 +47600,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, + médics + repas + habillage + sortir médic midi "
+    "notes": "Statut: T/C"
   },
   {
     "id": "6991061601ab868e709846cc",
@@ -47626,7 +47626,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "698081df58ab070f3db25089",
     "patientName": "Patrick Suter",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "14:00",
@@ -47634,7 +47634,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 3,
-    "notes": "Soins+médicaments+évaluation"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115bb1",
@@ -47745,7 +47745,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "17:20",
@@ -47753,7 +47753,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 1,
-    "notes": "Soins médics + Pose aliment SNG + rinçage"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b49",
@@ -47796,7 +47796,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "10:40",
@@ -47804,7 +47804,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 8,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics + appel"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b57",
@@ -47847,7 +47847,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "09:20",
@@ -47855,7 +47855,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 4,
-    "notes": "lui donner médicaments + aide toilette si elle souhaite"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b60",
@@ -47864,7 +47864,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "09:10",
@@ -47872,7 +47872,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 12,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b54",
@@ -47881,7 +47881,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "09:00",
@@ -47889,7 +47889,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 11,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b5d",
@@ -47915,7 +47915,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "12:00",
@@ -47923,7 +47923,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "douche + soins tracheo + Contrôle TA/P"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b25",
@@ -47932,7 +47932,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "08:10",
@@ -47940,7 +47940,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 47,
     "status": "validated",
     "kilometers": 9,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b2f",
@@ -48017,7 +48017,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "09:20",
@@ -48025,7 +48025,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 2,
-    "notes": "toilette, bas contention + médics + transport"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b34",
@@ -48034,7 +48034,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977bbfe9d50ca908e331ba0",
     "patientName": "Iolanda ZUERCHER",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "09:30",
@@ -48042,7 +48042,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "TA/P et poids + douche"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b33",
@@ -48051,7 +48051,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "16:40",
@@ -48059,7 +48059,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 17,
-    "notes": "soins + médics + transport CAT"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b35",
@@ -48068,7 +48068,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "07:50",
@@ -48076,7 +48076,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + surveil pris médic"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b13",
@@ -48102,7 +48102,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "08:30",
@@ -48110,7 +48110,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115b2e",
@@ -48136,7 +48136,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "18:20",
@@ -48144,7 +48144,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + insulines + toilette"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b2d",
@@ -48153,7 +48153,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "09:45",
@@ -48161,7 +48161,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 3,
-    "notes": "Soins, médics"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b40",
@@ -48170,7 +48170,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "08:50",
@@ -48178,7 +48178,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b19",
@@ -48187,7 +48187,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "07:50",
@@ -48195,7 +48195,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 7,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b3a",
@@ -48221,7 +48221,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "17:55",
@@ -48229,7 +48229,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 31,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b18",
@@ -48255,7 +48255,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771ac5581551e403855528",
     "patientName": "Maria Alessandro",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "11:30",
@@ -48263,7 +48263,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "prépa médics + TA/P + rangt lits"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b22",
@@ -48289,7 +48289,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771c27455ba525b8921c22",
     "patientName": "Wanda Arnoux",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "10:12",
@@ -48297,7 +48297,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "TA/P + poids + hydratation peau"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b2c",
@@ -48323,7 +48323,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "08:50",
@@ -48331,7 +48331,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 5,
-    "notes": "glycémie + médics + toilette"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115af2",
@@ -48340,7 +48340,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "08:15",
@@ -48348,7 +48348,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115af5",
@@ -48527,7 +48527,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a1b43385e8ae3b1c739",
     "patientName": "Teresa LISTA",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "11:00",
@@ -48535,7 +48535,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Piqures Ozempic"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115a3b",
@@ -48544,7 +48544,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "698a587c1787ed6db0581e4a",
     "patientName": "Lilly Wiche",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "13:45",
@@ -48552,7 +48552,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics + contrôle santé"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115a56",
@@ -48595,7 +48595,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6981fb5e35bccd62758b05e4",
     "patientName": "Horst WICHE",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-02-20",
     "dayNumber": 20,
     "startTime": "13:30",
@@ -48603,7 +48603,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics + contrôle santé"
+    "notes": "Statut: T/C"
   },
   {
     "id": "6990cf634da76d2350115a28",
@@ -48629,7 +48629,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "autre_activite",
-    "code": "",
+    "code": "C",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "17:05",
@@ -48637,7 +48637,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Chercher medics et clé oase "
+    "notes": "Statut: C"
   },
   {
     "id": "69996a258590c4ec892d2bda",
@@ -48646,7 +48646,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6990c7a87482f19ea50f7160",
     "patientName": "Christianne VON KAENEL",
     "type": "semainier",
-    "code": "",
+    "code": "C",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "08:51",
@@ -48654,7 +48654,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 15,
-    "notes": "Chercher médicaments à la pharmacie à St-Imier"
+    "notes": "Statut: C"
   },
   {
     "id": "699880f84c503a775aaed258",
@@ -48663,7 +48663,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6990c7a87482f19ea50f7160",
     "patientName": "Christianne VON KAENEL",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "12:40",
@@ -48671,7 +48671,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Semainier + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69977a5a30de4b7b3d136f3c",
@@ -48680,7 +48680,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697742289f92bf5c30bfd0d6",
     "patientName": "Jacqueline Stuck",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "11:55",
@@ -48688,7 +48688,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, psmt"
+    "notes": "Statut: I"
   },
   {
     "id": "69977a2f2b4ae03fb71ba6a9",
@@ -48697,7 +48697,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "08:15",
@@ -48705,7 +48705,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "6997770468cd17b1cde86bbb",
@@ -48850,7 +48850,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "16:30",
@@ -48858,7 +48858,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 6.6,
-    "notes": "Soins, médics + douche"
+    "notes": "Statut: C/T"
   },
   {
     "id": "6990cf634da76d2350115b86",
@@ -48867,7 +48867,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "17:05",
@@ -48875,7 +48875,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "6990cf634da76d2350115b8c",
@@ -48935,7 +48935,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "08:45",
@@ -48943,7 +48943,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médics + toilette + douche"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b88",
@@ -48952,7 +48952,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "09:40",
@@ -48960,7 +48960,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115ba7",
@@ -49020,7 +49020,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "17:30",
@@ -49028,7 +49028,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins médics+ Pose aliment SNG + rinçage"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b76",
@@ -49258,7 +49258,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "18:40",
@@ -49266,7 +49266,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "validated",
     "kilometers": 4.8,
-    "notes": "médics + bas de contention, installer au lit"
+    "notes": "Statut: C/T"
   },
   {
     "id": "6990cf634da76d2350115b65",
@@ -49275,7 +49275,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "16:40",
@@ -49283,7 +49283,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics + transport CAT"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b02",
@@ -49292,7 +49292,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "10:29",
@@ -49300,7 +49300,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins appel"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b07",
@@ -49309,7 +49309,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "17:40",
@@ -49317,7 +49317,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 7,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C/T"
   },
   {
     "id": "6990cf634da76d2350115b08",
@@ -49343,7 +49343,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "17:00",
@@ -49351,7 +49351,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 0.35,
-    "notes": "médics, coller Nitroder + douche, changt protection"
+    "notes": "Statut: C/T"
   },
   {
     "id": "6990cf634da76d2350115ae9",
@@ -49411,7 +49411,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "18:15",
@@ -49419,7 +49419,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "validated",
     "kilometers": 18,
-    "notes": "médics, repas + toilette si besoin "
+    "notes": "Statut: C/T"
   },
   {
     "id": "6990cf634da76d2350115af3",
@@ -49428,7 +49428,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "10:05",
@@ -49436,7 +49436,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, bas contention + médics"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115aee",
@@ -49530,7 +49530,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-21",
     "dayNumber": 21,
     "startTime": "19:20",
@@ -49538,7 +49538,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 9,
-    "notes": "Soins + médics, toilettes, psmt"
+    "notes": "Statut: C/T"
   },
   {
     "id": "6990cf634da76d2350115a29",
@@ -49564,7 +49564,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "rapport",
-    "code": "",
+    "code": "C",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "20:15",
@@ -49572,7 +49572,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Rapport à Ophélie"
+    "notes": "Statut: C"
   },
   {
     "id": "699abc1a5038cf185cb8e08f",
@@ -49581,7 +49581,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "autre_activite",
-    "code": "",
+    "code": "C",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "09:14",
@@ -49589,7 +49589,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Oase= medicaments et nourriture "
+    "notes": "Statut: C"
   },
   {
     "id": "699882e2f707dc424540b951",
@@ -49615,7 +49615,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "18:20",
@@ -49623,7 +49623,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics bas contention"
+    "notes": "Statut: C"
   },
   {
     "id": "69979262e4455bdf58a48150",
@@ -49819,7 +49819,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "10:00",
@@ -49827,7 +49827,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b74",
@@ -49921,7 +49921,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "11:00",
@@ -49929,7 +49929,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "10 min max"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b7e",
@@ -49938,7 +49938,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "19:15",
@@ -49946,7 +49946,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b90",
@@ -49955,7 +49955,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "10:00",
@@ -49963,7 +49963,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Toilette, bas contention + médics + transport"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b69",
@@ -49989,7 +49989,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "08:30",
@@ -49997,7 +49997,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b79",
@@ -50040,7 +50040,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "17:45",
@@ -50048,7 +50048,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics + insulines + toilette"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b9a",
@@ -50074,7 +50074,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "17:20",
@@ -50082,7 +50082,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins médics + Pose aliment SNG + rinçage"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b70",
@@ -50125,7 +50125,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "16:40",
@@ -50133,7 +50133,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche + Soins + médics "
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b84",
@@ -50159,7 +50159,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "07:45",
@@ -50167,7 +50167,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette + médics"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115bae",
@@ -50176,7 +50176,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "11:30",
@@ -50184,7 +50184,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + contrôle santé + ECG, + psmt"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115ba5",
@@ -50244,7 +50244,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "11:45",
@@ -50252,7 +50252,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b4f",
@@ -50346,7 +50346,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-02-22",
     "dayNumber": 22,
     "startTime": "09:30",
@@ -50354,7 +50354,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Glycémie + médics + toilette"
+    "notes": "Statut: I"
   },
   {
     "id": "6990cf634da76d2350115b37",
@@ -51689,7 +51689,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773c56ea3db7c4788e5baa",
     "patientName": "Françoise Monney",
     "type": "soins",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-24",
     "dayNumber": 24,
     "startTime": "13:00",
@@ -51697,7 +51697,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins de base, couper les ongles"
+    "notes": "Statut: C/T"
   },
   {
     "id": "69979b4643a70339b9e1bdec",
@@ -51842,7 +51842,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773c56ea3db7c4788e5baa",
     "patientName": "Françoise Monney",
     "type": "menages",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-24",
     "dayNumber": 24,
     "startTime": "13:15",
@@ -51850,7 +51850,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C/T"
   },
   {
     "id": "69979b4643a70339b9e1bdbe",
@@ -52522,7 +52522,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977dd910f3747b336a4c0d8",
     "patientName": "Philippe Sordet",
     "type": "menages",
-    "code": "",
+    "code": "C/T",
     "date": "2026-02-24",
     "dayNumber": 24,
     "startTime": "15:30",
@@ -52530,7 +52530,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages à la demande de Mme Sordet"
+    "notes": "Statut: C/T"
   },
   {
     "id": "69979b4643a70339b9e1bca3",
@@ -54205,7 +54205,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-02-26",
     "dayNumber": 26,
     "startTime": "09:55",
@@ -54213,7 +54213,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 61,
     "status": "validated",
     "kilometers": 26,
-    "notes": "Transport au CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bd5c",
@@ -54222,7 +54222,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-26",
     "dayNumber": 26,
     "startTime": "09:30",
@@ -54230,7 +54230,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 0,
-    "notes": "DOUCHE + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bcf8",
@@ -54273,7 +54273,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697742289f92bf5c30bfd0d6",
     "patientName": "Jacqueline Stuck",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-26",
     "dayNumber": 26,
     "startTime": "08:50",
@@ -54281,7 +54281,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "douche, TA/P, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bcff",
@@ -54885,7 +54885,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6990c7a87482f19ea50f7160",
     "patientName": "Christianne VON KAENEL",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-26",
     "dayNumber": 26,
     "startTime": "10:30",
@@ -54893,7 +54893,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 1,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Pharmacie pour Mme Von Kaenel"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bc7a",
@@ -55089,7 +55089,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-02-27",
     "dayNumber": 27,
     "startTime": "09:10",
@@ -55097,7 +55097,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 110,
     "status": "validated",
     "kilometers": 0,
-    "notes": "ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bded",
@@ -55378,7 +55378,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-27",
     "dayNumber": 27,
     "startTime": "10:00",
@@ -55386,7 +55386,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 3,
-    "notes": "Soins, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bd37",
@@ -55395,7 +55395,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-27",
     "dayNumber": 27,
     "startTime": "08:50",
@@ -55403,7 +55403,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bd39",
@@ -55531,7 +55531,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-27",
     "dayNumber": 27,
     "startTime": "08:00",
@@ -55539,7 +55539,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, médics, enlever Nitroderm , aérosol, repas, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bd4c",
@@ -55820,7 +55820,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-27",
     "dayNumber": 27,
     "startTime": "07:30",
@@ -55828,7 +55828,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + surveil pris médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bd22",
@@ -55854,7 +55854,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-02-27",
     "dayNumber": 27,
     "startTime": "08:30",
@@ -55862,7 +55862,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bccd",
@@ -55888,7 +55888,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977f050dc5063910503040e",
     "patientName": "Hassin Romdhani",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-02-27",
     "dayNumber": 27,
     "startTime": "11:00",
@@ -55896,7 +55896,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 150,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69979b4643a70339b9e1bce0",
@@ -56160,7 +56160,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697724f745ece1af235ca02a",
     "patientName": "Claude Boder",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-02-27",
     "dayNumber": 27,
     "startTime": "13:45",
@@ -56168,7 +56168,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 180,
     "status": "validated",
     "kilometers": 0,
-    "notes": "ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69a2b7f5182a3b67c91c3c47",
@@ -59220,7 +59220,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "07:50",
@@ -59228,7 +59228,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 13,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f99a4",
@@ -59288,7 +59288,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "17:45",
@@ -59296,7 +59296,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 43,
     "status": "validated",
     "kilometers": 18,
-    "notes": "médics, coller Nitroder, DOUCHE, changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98dd",
@@ -59339,7 +59339,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "08:30",
@@ -59347,7 +59347,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f990f",
@@ -59356,7 +59356,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "09:30",
@@ -59364,7 +59364,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "validated",
     "kilometers": 6.8,
-    "notes": "toilette + médic + transport au CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98e4",
@@ -59424,7 +59424,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "11:40",
@@ -59432,7 +59432,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, repas + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98f4",
@@ -59526,7 +59526,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "19:09",
@@ -59534,7 +59534,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + toilette si besoin + transport Mme Savaris"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98ee",
@@ -59815,7 +59815,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "18:45",
@@ -59823,7 +59823,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0.3,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98aa",
@@ -59866,7 +59866,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "19:30",
@@ -59874,7 +59874,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + aide toilette + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9895",
@@ -60019,7 +60019,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "10:25",
@@ -60027,7 +60027,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 120,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9865",
@@ -60155,7 +60155,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6990c7a87482f19ea50f7160",
     "patientName": "Christianne VON KAENEL",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-03",
     "dayNumber": 3,
     "startTime": "13:30",
@@ -60163,7 +60163,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 80,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "699b8fd14827dd5846a3cac0",
@@ -61498,7 +61498,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "19:50",
@@ -61506,7 +61506,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Soins + médics + aide hydratation, laver dents"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f99b6",
@@ -61515,7 +61515,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "19:40",
@@ -61523,7 +61523,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "cancelled",
     "kilometers": 4.4,
-    "notes": "Soins + médics + aide hydratation, laver les dents"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f995e",
@@ -61583,7 +61583,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "18:45",
@@ -61591,7 +61591,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 5.5,
-    "notes": "Toilette, médics, instal au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f997a",
@@ -61685,7 +61685,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697736787e1c191f0c5be3a2",
     "patientName": "Sven Hasler",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "13:55",
@@ -61693,7 +61693,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 2.6,
-    "notes": "Ménages + achat alimentaire"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9971",
@@ -61719,7 +61719,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "16:50",
@@ -61727,7 +61727,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 6,
     "status": "validated",
     "kilometers": 1.3,
-    "notes": "DOUCHE + soins + médics + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f99a1",
@@ -61736,7 +61736,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "17:45",
@@ -61744,7 +61744,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 3,
-    "notes": "Soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f99a6",
@@ -61753,7 +61753,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "12:30",
@@ -61761,7 +61761,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + repas, + hydratation + Médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9988",
@@ -61804,7 +61804,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "12:15",
@@ -61812,7 +61812,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 3.3,
-    "notes": "Soins + repas, + hydratation + Médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f999d",
@@ -61855,7 +61855,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "17:20",
@@ -61863,7 +61863,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f99a2",
@@ -61889,7 +61889,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "18:20",
@@ -61897,7 +61897,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 3.5,
-    "notes": "médics + soins + changt habits"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f994d",
@@ -61974,7 +61974,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "08:40",
@@ -61982,7 +61982,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 3.2,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f993c",
@@ -61991,7 +61991,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69776369dde09f1ff0487eb0",
     "patientName": "Enriqué Cuadros",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "15:10",
@@ -61999,7 +61999,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins+ douche+ transfert+ sonde vésicale"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9923",
@@ -62008,7 +62008,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "11:11",
@@ -62016,7 +62016,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, repas, aide toilette si besoin"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9932",
@@ -62025,7 +62025,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "09:30",
@@ -62033,7 +62033,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": "DOUCHE + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9941",
@@ -62076,7 +62076,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "07:50",
@@ -62084,7 +62084,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "DOUCHE soins + surveil pris médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9942",
@@ -62127,7 +62127,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "08:15",
@@ -62135,7 +62135,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f993a",
@@ -62144,7 +62144,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "10:00",
@@ -62152,7 +62152,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "validated",
     "kilometers": 26,
-    "notes": "ménage sdb, wc, cuisine, salon, chambres, frigo??"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9949",
@@ -62178,7 +62178,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "10:01",
@@ -62186,7 +62186,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 61,
     "status": "validated",
     "kilometers": 26,
-    "notes": "Transport au CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9919",
@@ -62212,7 +62212,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697742289f92bf5c30bfd0d6",
     "patientName": "Jacqueline Stuck",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "08:50",
@@ -62220,7 +62220,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "douche, TA/P, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9948",
@@ -62229,7 +62229,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697744d8fd83b9073a7083c4",
     "patientName": "Eliane Waechter",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "09:25",
@@ -62237,7 +62237,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 44,
     "status": "validated",
     "kilometers": 27.8,
-    "notes": "Transport à OASE"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9918",
@@ -62280,7 +62280,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "18:05",
@@ -62288,7 +62288,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 12,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98d0",
@@ -62297,7 +62297,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "16:35",
@@ -62305,7 +62305,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 6.4,
-    "notes": "sécu + surveil prise médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98fd",
@@ -62348,7 +62348,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "16:40",
@@ -62356,7 +62356,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 8,
     "status": "validated",
     "kilometers": 7,
-    "notes": "médics + toilette si besoin + transport Mme Savaris"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9911",
@@ -62382,7 +62382,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "17:40",
@@ -62390,7 +62390,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, coller Nitroder + douche, changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98fb",
@@ -62399,7 +62399,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "08:20",
@@ -62407,7 +62407,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 2,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98ab",
@@ -62416,7 +62416,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "19:30",
@@ -62424,7 +62424,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 9,
-    "notes": "Aide soins de base + médics + aide au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98c0",
@@ -62450,7 +62450,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "10:36",
@@ -62458,7 +62458,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 12,
-    "notes": "Toilette, habillage, lever, médicas, repas , lever"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98c8",
@@ -62467,7 +62467,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-03-05",
     "dayNumber": 5,
     "startTime": "17:00",
@@ -62475,7 +62475,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 21,
-    "notes": "Transport CAT-domicile"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98cc",
@@ -63589,7 +63589,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6979a7c09ed6e7b339441f12",
     "patientName": "Violette Liengme",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-06",
     "dayNumber": 6,
     "startTime": "12:35",
@@ -63597,7 +63597,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 0,
-    "notes": "semainiers + TA/P et poids"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98bf",
@@ -63691,7 +63691,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-06",
     "dayNumber": 6,
     "startTime": "09:30",
@@ -63699,7 +63699,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 6,
-    "notes": "Aide toilette, soins médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9853",
@@ -63725,7 +63725,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-06",
     "dayNumber": 6,
     "startTime": "10:30",
@@ -63733,7 +63733,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 33,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + Médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9879",
@@ -63810,7 +63810,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6990c7a87482f19ea50f7160",
     "patientName": "Christianne VON KAENEL",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "12:48",
@@ -63818,7 +63818,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Amener Laxoberon car Mme est constipée"
+    "notes": "Statut: C"
   },
   {
     "id": "69ac06038f519a5bacc4213d",
@@ -63827,7 +63827,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6990c7a87482f19ea50f7160",
     "patientName": "Christianne VON KAENEL",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "12:08",
@@ -63835,7 +63835,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 8,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Téléphone "
+    "notes": "Statut: C"
   },
   {
     "id": "69abcaec6bcb58c6f832b424",
@@ -63895,7 +63895,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "08:20",
@@ -63903,7 +63903,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche + changer habits"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f996c",
@@ -63929,7 +63929,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "11:10",
@@ -63937,7 +63937,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins + médics + aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f996e",
@@ -63946,7 +63946,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "10:30",
@@ -63954,7 +63954,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "WC , bross les dents + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f997b",
@@ -63963,7 +63963,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "07:50",
@@ -63971,7 +63971,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "in_progress",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9984",
@@ -64014,7 +64014,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "10:30",
@@ -64022,7 +64022,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f99a8",
@@ -64031,7 +64031,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697742289f92bf5c30bfd0d6",
     "patientName": "Jacqueline Stuck",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "09:45",
@@ -64039,7 +64039,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, psmt"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f998e",
@@ -64116,7 +64116,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "10:56",
@@ -64124,7 +64124,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Appel 10min max"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9917",
@@ -64150,7 +64150,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "17:40",
@@ -64158,7 +64158,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9914",
@@ -64167,7 +64167,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "17:55",
@@ -64175,7 +64175,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 24,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, coller Nitroder + douche, changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98e6",
@@ -64184,7 +64184,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "11:45",
@@ -64192,7 +64192,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 12,
     "status": "validated",
     "kilometers": 0,
-    "notes": "15 min"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9883",
@@ -64218,7 +64218,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "08:45",
@@ -64226,7 +64226,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 58,
     "status": "validated",
     "kilometers": 6.6,
-    "notes": "Soins, médics + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9848",
@@ -64235,7 +64235,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "08:55",
@@ -64243,7 +64243,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "planned",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9850",
@@ -64269,7 +64269,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "17:20",
@@ -64277,7 +64277,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9849",
@@ -64286,7 +64286,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "08:00",
@@ -64294,7 +64294,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f984a",
@@ -64320,7 +64320,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "16:10",
@@ -64328,7 +64328,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "planned",
     "kilometers": 0,
-    "notes": "soins + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9840",
@@ -64337,7 +64337,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "16:30",
@@ -64345,7 +64345,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 42,
     "status": "validated",
     "kilometers": 4.8,
-    "notes": "médics + bas de contention, installer au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9847",
@@ -64371,7 +64371,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "09:12",
@@ -64379,7 +64379,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "planned",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f983e",
@@ -64456,7 +64456,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "18:50",
@@ -64464,7 +64464,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Médics, aide toilette, coucher"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9846",
@@ -64490,7 +64490,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "09:25",
@@ -64498,7 +64498,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "planned",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9841",
@@ -64609,7 +64609,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "17:15",
@@ -64617,7 +64617,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 18,
-    "notes": "médics, repas + toilette si besoin "
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9839",
@@ -64643,7 +64643,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "17:00",
@@ -64651,7 +64651,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f983a",
@@ -64728,7 +64728,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "08:15",
@@ -64736,7 +64736,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9831",
@@ -64745,7 +64745,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-07",
     "dayNumber": 7,
     "startTime": "15:20",
@@ -64753,7 +64753,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "planned",
     "kilometers": 0,
-    "notes": "WC, protections, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69adbd03fa5bbaf1b5cd0ec3",
@@ -64830,7 +64830,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "semainier",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "10:19",
@@ -64838,7 +64838,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Chercher médicaments "
+    "notes": "Statut: C"
   },
   {
     "id": "69a6c51fc0919c575f62e7be",
@@ -64847,7 +64847,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69a543f97073ab5266d077c5",
     "patientName": "Elsbeth GERBER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "16:00",
@@ -64855,7 +64855,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins +contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f99b8",
@@ -64898,7 +64898,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "07:50",
@@ -64906,7 +64906,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette/médicic + repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9976",
@@ -64949,7 +64949,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "09:08",
@@ -64957,7 +64957,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9975",
@@ -64966,7 +64966,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "18:35",
@@ -64974,7 +64974,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins, repas, médics, coucher"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f997e",
@@ -65000,7 +65000,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "09:10",
@@ -65008,7 +65008,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9987",
@@ -65102,7 +65102,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "10:10",
@@ -65110,7 +65110,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médicaments + DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9946",
@@ -65119,7 +65119,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "09:35",
@@ -65127,7 +65127,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 8,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9959",
@@ -65136,7 +65136,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "08:35",
@@ -65144,7 +65144,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f994f",
@@ -65170,7 +65170,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "19:00",
@@ -65178,7 +65178,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, coller Nitroder + douche, changt protection + Aérosol"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f98c1",
@@ -65187,7 +65187,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "17:55",
@@ -65195,7 +65195,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + toilette si besoin"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9814",
@@ -65272,7 +65272,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "18:35",
@@ -65280,7 +65280,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f981f",
@@ -65306,7 +65306,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "17:30",
@@ -65314,7 +65314,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 7,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9818",
@@ -65323,7 +65323,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "11:50",
@@ -65331,7 +65331,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f981a",
@@ -65340,7 +65340,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "11:35",
@@ -65348,7 +65348,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9828",
@@ -65357,7 +65357,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "07:45",
@@ -65365,7 +65365,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f981b",
@@ -65476,7 +65476,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "19:10",
@@ -65484,7 +65484,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Toilette, coucher + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f982d",
@@ -65493,7 +65493,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "08:30",
@@ -65501,7 +65501,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f982e",
@@ -65527,7 +65527,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "10:30",
@@ -65535,7 +65535,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "WC , bross les dents+ médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9816",
@@ -65595,7 +65595,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "18:00",
@@ -65603,7 +65603,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics, soins de base"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9815",
@@ -65629,7 +65629,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "08:40",
@@ -65637,7 +65637,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9826",
@@ -65646,7 +65646,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-08",
     "dayNumber": 8,
     "startTime": "16:15",
@@ -65654,7 +65654,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69a0aa95361346c6ae9f9825",
@@ -69131,7 +69131,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "15:25",
@@ -69139,7 +69139,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "validated",
     "kilometers": 0,
-    "notes": "ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae0861b29d577207a26b55",
@@ -69386,7 +69386,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "07:50",
@@ -69394,7 +69394,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 66,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae085ccac82de7527bde1b",
@@ -69437,7 +69437,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "08:15",
@@ -69445,7 +69445,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae085a71326497d59cc1f7",
@@ -69471,7 +69471,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977e1e1bdbbaae6a526c0f6",
     "patientName": "Domenico Di Vito",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "09:45",
@@ -69479,7 +69479,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "contrôle santé + évalu. Vie quotidienne"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae0859fce59eeb21351ab9",
@@ -69539,7 +69539,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771ac5581551e403855528",
     "patientName": "Maria Alessandro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "10:46",
@@ -69547,7 +69547,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 0,
-    "notes": "douche + médics + ranger lit/nettoyer WC"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae08580e4b48e1f04ce2a0",
@@ -69692,7 +69692,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "08:45",
@@ -69700,7 +69700,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, soins toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae08551509ef223204ac9f",
@@ -69845,7 +69845,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "12:45",
@@ -69853,7 +69853,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages: rangement, lessives?"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae085292520818d6eb7da7",
@@ -70015,7 +70015,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a1b43385e8ae3b1c739",
     "patientName": "Teresa LISTA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "10:20",
@@ -70023,7 +70023,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": "mise des bass + toilette + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae084e95635eca8d2627f5",
@@ -70032,7 +70032,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "12:20",
@@ -70040,7 +70040,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, toilette + médicas"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae084e0f3b16ca306d57b1",
@@ -70083,7 +70083,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977e1e1bdbbaae6a526c0f6",
     "patientName": "Domenico Di Vito",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-12",
     "dayNumber": 12,
     "startTime": "14:20",
@@ -70091,7 +70091,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 184,
     "status": "validated",
     "kilometers": 0,
-    "notes": "ménages M. Di Vito"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae084d254c4eaa315ac105",
@@ -72293,7 +72293,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-15",
     "dayNumber": 15,
     "startTime": "09:20",
@@ -72301,7 +72301,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas, habillage"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae08c2f218a9192c97fc91",
@@ -72429,7 +72429,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-15",
     "dayNumber": 15,
     "startTime": "10:30",
@@ -72437,7 +72437,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "WC , bross les dents+ médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae08bf3edbaa07c2ed6f91",
@@ -72718,7 +72718,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-15",
     "dayNumber": 15,
     "startTime": "08:50",
@@ -72726,7 +72726,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas, habillage"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae08b90b931f55cfe4db7e",
@@ -72871,7 +72871,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-15",
     "dayNumber": 15,
     "startTime": "08:00",
@@ -72879,7 +72879,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette intime + médic, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae08b63ca15173ebca1d91",
@@ -73075,7 +73075,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "17:20",
@@ -73083,7 +73083,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b8344941569e65cf2bcbc3",
@@ -73092,7 +73092,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "17:50",
@@ -73100,7 +73100,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0.249,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b82c2dfdac8b67c3fa79b1",
@@ -73143,7 +73143,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69b80a13f25ccc85ef44bd67",
     "patientName": "Frédéric HIRSCHI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "16:15",
@@ -73151,7 +73151,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 95,
     "status": "validated",
     "kilometers": 25,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b81ab13c5d41c4ec6da9ec",
@@ -73415,7 +73415,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "08:45",
@@ -73423,7 +73423,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb997",
@@ -73517,7 +73517,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977c5091930bf3f4fb7faa4",
     "patientName": "Chijioke Jerry Ugwu",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "08:00",
@@ -73525,7 +73525,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb99d",
@@ -73619,7 +73619,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "09:55",
@@ -73627,7 +73627,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0.187,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb9a3",
@@ -73721,7 +73721,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "08:20",
@@ -73729,7 +73729,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 49,
     "status": "validated",
     "kilometers": 2,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb9a9",
@@ -73891,7 +73891,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "09:10",
@@ -73899,7 +73899,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 3.819,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb9b5",
@@ -73942,7 +73942,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977bbfe9d50ca908e331ba0",
     "patientName": "Iolanda ZUERCHER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "11:05",
@@ -73950,7 +73950,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 6.816,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb9b8",
@@ -74146,7 +74146,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "10:30",
@@ -74154,7 +74154,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 51,
     "status": "validated",
     "kilometers": 3.237,
-    "notes": "mets en place prise en charge"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb94c",
@@ -74163,7 +74163,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69a92c9e50439035483bc9e3",
     "patientName": "Ahcene BOURAI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-16",
     "dayNumber": 16,
     "startTime": "11:30",
@@ -74171,7 +74171,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 13,
     "status": "validated",
     "kilometers": 1.995,
-    "notes": "Soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb835",
@@ -74486,7 +74486,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771b79e08acbd49ad34a68",
     "patientName": "Fafani Abidi",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-17",
     "dayNumber": 17,
     "startTime": "09:30",
@@ -74494,7 +74494,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 120,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb951",
@@ -74520,7 +74520,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-17",
     "dayNumber": 17,
     "startTime": "16:15",
@@ -74528,7 +74528,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb953",
@@ -74996,7 +74996,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a1b43385e8ae3b1c739",
     "patientName": "Teresa LISTA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-17",
     "dayNumber": 17,
     "startTime": "12:00",
@@ -75004,7 +75004,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb972",
@@ -75183,7 +75183,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-17",
     "dayNumber": 17,
     "startTime": "08:30",
@@ -75191,7 +75191,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb97d",
@@ -75234,7 +75234,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771ac5581551e403855528",
     "patientName": "Maria Alessandro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-17",
     "dayNumber": 17,
     "startTime": "11:30",
@@ -75242,7 +75242,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb980",
@@ -75302,7 +75302,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-17",
     "dayNumber": 17,
     "startTime": "17:15",
@@ -75310,7 +75310,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médicaments, soins,"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb984",
@@ -77784,7 +77784,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "16:30",
@@ -77792,7 +77792,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 19,
-    "notes": "Soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69bd5d69d0b28b9fa924d4d0",
@@ -77801,7 +77801,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "18:40",
@@ -77809,7 +77809,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8c3",
@@ -77818,7 +77818,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "11:50",
@@ -77826,7 +77826,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Médics, toilette, médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8c4",
@@ -77835,7 +77835,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "698081df58ab070f3db25089",
     "patientName": "Patrick Suter",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "14:30",
@@ -77843,7 +77843,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 2,
-    "notes": "soins, médics, massages"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8c5",
@@ -77852,7 +77852,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "17:45",
@@ -77860,7 +77860,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 31,
     "status": "validated",
     "kilometers": 6,
-    "notes": "Soins médics + Pose aliment SNG + rinçage"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8c6",
@@ -77869,7 +77869,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "11:15",
@@ -77877,7 +77877,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "planned",
     "kilometers": 0,
-    "notes": "WC , bross les dents+ médic, repas midi"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8c7",
@@ -77971,7 +77971,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "07:45",
@@ -77979,7 +77979,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 41,
     "status": "validated",
     "kilometers": 0,
-    "notes": "douche + médics + TA/P"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8cd",
@@ -77988,7 +77988,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "09:00",
@@ -77996,7 +77996,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 13,
-    "notes": "toilette, bas contention + médics + transport"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8cf",
@@ -78073,7 +78073,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69a87894032473f0d8441d0a",
     "patientName": "Regula Faivet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "10:00",
@@ -78081,7 +78081,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 56,
     "status": "validated",
     "kilometers": 22,
-    "notes": "Soins + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8d5",
@@ -78141,7 +78141,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "12:15",
@@ -78149,7 +78149,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 21,
-    "notes": "Glycémie + médicaments + soins de base"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb89c",
@@ -78158,7 +78158,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6981fb5e35bccd62758b05e4",
     "patientName": "Horst WICHE",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "13:30",
@@ -78166,7 +78166,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 16,
-    "notes": "Médics + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb89d",
@@ -78226,7 +78226,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "698a587c1787ed6db0581e4a",
     "patientName": "Lilly Wiche",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "14:00",
@@ -78234,7 +78234,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8a1",
@@ -78243,7 +78243,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773bc38425fac7d003feb6",
     "patientName": "Achille Philippe Miche",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "10:00",
@@ -78251,7 +78251,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 65,
     "status": "planned",
     "kilometers": 1.38,
-    "notes": "nettoyage + lessives"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8a2",
@@ -78311,7 +78311,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6979a7c09ed6e7b339441f12",
     "patientName": "Violette Liengme",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "12:45",
@@ -78319,7 +78319,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 52,
     "status": "validated",
     "kilometers": 16,
-    "notes": "semainiers + TA/P et poids"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8a6",
@@ -78379,7 +78379,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771c27455ba525b8921c22",
     "patientName": "Wanda Arnoux",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "11:30",
@@ -78387,7 +78387,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 10,
-    "notes": "TA/P + poids + hydratation peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8ac",
@@ -78498,7 +78498,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "08:30",
@@ -78506,7 +78506,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 1.5,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8b4",
@@ -78515,7 +78515,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "16:00",
@@ -78523,7 +78523,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 3,
-    "notes": "soins + médics + transport CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8b5",
@@ -78566,7 +78566,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "17:15",
@@ -78574,7 +78574,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 3,
-    "notes": "médics + insulines + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8b8",
@@ -78651,7 +78651,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "17:00",
@@ -78659,7 +78659,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "planned",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8be",
@@ -78668,7 +78668,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "13:30",
@@ -78676,7 +78676,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "planned",
     "kilometers": 0,
-    "notes": "ménage"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8bf",
@@ -78702,7 +78702,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "08:00",
@@ -78710,7 +78710,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médics + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8c1",
@@ -78719,7 +78719,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "09:30",
@@ -78727,7 +78727,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "validated",
     "kilometers": 1.627,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb8c2",
@@ -78736,7 +78736,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "08:30",
@@ -78744,7 +78744,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 49,
     "status": "validated",
     "kilometers": 2.46,
-    "notes": "toilette intime + médic, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb82a",
@@ -78753,7 +78753,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-20",
     "dayNumber": 20,
     "startTime": "10:45",
@@ -78761,7 +78761,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 24,
-    "notes": "Soins, douche."
+    "notes": "Statut: C"
   },
   {
     "id": "69be8e7dba91ac4afe5defae",
@@ -78940,7 +78940,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "17:45",
@@ -78948,7 +78948,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Soins, médics, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb9c3",
@@ -79008,7 +79008,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "10:00",
@@ -79016,7 +79016,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb877",
@@ -79059,7 +79059,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "08:30",
@@ -79067,7 +79067,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb87c",
@@ -79076,7 +79076,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "17:15",
@@ -79084,7 +79084,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb87d",
@@ -79110,7 +79110,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "17:00",
@@ -79118,7 +79118,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + préparation médics + contrôle TA/P, poids"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb87f",
@@ -79144,7 +79144,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "16:00",
@@ -79152,7 +79152,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb881",
@@ -79161,7 +79161,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "11:15",
@@ -79169,7 +79169,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb882",
@@ -79348,7 +79348,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "16:30",
@@ -79356,7 +79356,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb88f",
@@ -79382,7 +79382,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977576429fd64c0d66c4828",
     "patientName": "Franco Sandrini",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "09:05",
@@ -79390,7 +79390,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche, soins, pommade, boissons"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb891",
@@ -79620,7 +79620,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "18:50",
@@ -79628,7 +79628,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb86f",
@@ -79654,7 +79654,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "07:30",
@@ -79662,7 +79662,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb871",
@@ -79688,7 +79688,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "18:15",
@@ -79696,7 +79696,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins, repas, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb873",
@@ -79722,7 +79722,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "11:40",
@@ -79730,7 +79730,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb81f",
@@ -79739,7 +79739,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-21",
     "dayNumber": 21,
     "startTime": "10:30",
@@ -79747,7 +79747,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Lui donner médics, Fresubin, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae10a51d60e4ace604ce7d",
@@ -79960,7 +79960,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "11:10",
@@ -79968,7 +79968,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Aide toilette, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb84a",
@@ -79977,7 +79977,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "07:45",
@@ -79985,7 +79985,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb84b",
@@ -80028,7 +80028,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "17:15",
@@ -80036,7 +80036,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 7,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb84e",
@@ -80096,7 +80096,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "16:45",
@@ -80104,7 +80104,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": " Médics, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb852",
@@ -80215,7 +80215,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "09:15",
@@ -80223,7 +80223,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "DOuche + médicaments "
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb859",
@@ -80436,7 +80436,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "17:45",
@@ -80444,7 +80444,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics, repas, boissons"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb81d",
@@ -80453,7 +80453,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "10:30",
@@ -80461,7 +80461,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics repas, frésubin"
+    "notes": "Statut: C"
   },
   {
     "id": "69b333ea6caa5d05181eb81e",
@@ -80521,7 +80521,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "09:00",
@@ -80529,7 +80529,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae10993ca15173ebca4405",
@@ -80538,7 +80538,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "10:00",
@@ -80546,7 +80546,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae10990fb645e623bdd721",
@@ -80589,7 +80589,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "08:15",
@@ -80597,7 +80597,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae1090926b3b7cb532dd46",
@@ -80606,7 +80606,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-22",
     "dayNumber": 22,
     "startTime": "07:30",
@@ -80614,7 +80614,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche ? + médics + instller sur chaise"
+    "notes": "Statut: C"
   },
   {
     "id": "69ae10905184dff1b504daea",
@@ -85400,7 +85400,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fcd9ea9234352ff05d0",
     "patientName": "Marco Serra",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "08:30",
@@ -85408,7 +85408,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 71,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9e6831d6fbf0b47dcc224",
@@ -85519,7 +85519,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "18:15",
@@ -85527,7 +85527,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins, repas, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c0e15cf2a1c71b0f9de3",
@@ -85536,7 +85536,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "13:00",
@@ -85544,7 +85544,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "planned",
     "kilometers": 0,
-    "notes": "ménage"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c0e1a37ddc4dc88af69a",
@@ -85944,7 +85944,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773bc38425fac7d003feb6",
     "patientName": "Achille Philippe Miche",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "09:45",
@@ -85952,7 +85952,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 65,
     "status": "planned",
     "kilometers": 0,
-    "notes": "nettoyage + lessives"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c0d76e1393e47690a29f",
@@ -86131,7 +86131,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "17:20",
@@ -86139,7 +86139,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics, repas, "
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c0d40a1619bd30bbc486",
@@ -86199,7 +86199,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "17:40",
@@ -86207,7 +86207,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics, repas, "
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c0d2da527a3d57fbae11",
@@ -86284,7 +86284,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6980a15523ced50ab3c17098",
     "patientName": "Marthe Moser",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "09:00",
@@ -86292,7 +86292,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 115,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c0d0589c91d68d79c249",
@@ -86301,7 +86301,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "18:50",
@@ -86309,7 +86309,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Toilette, soins + médics + installer au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c0d0a4e77acebd81dc8e",
@@ -86335,7 +86335,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-27",
     "dayNumber": 27,
     "startTime": "07:45",
@@ -86343,7 +86343,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche. Aide se lever, médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c0cf1a4cdbed0d63d76a",
@@ -86539,7 +86539,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "17:00",
@@ -86547,7 +86547,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 4.1,
-    "notes": "Soins, médics, glycémie"
+    "notes": "Statut: C"
   },
   {
     "id": "69c0388d17748e185b4413bb",
@@ -86556,7 +86556,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "07:45",
@@ -86564,7 +86564,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, glycémie, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69bdb2f04ed77169a94393d6",
@@ -86675,7 +86675,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "10:00",
@@ -86683,7 +86683,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Lui donner médics, Fresubin, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1c5e637d7cf10470388",
@@ -86811,7 +86811,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "17:30",
@@ -86819,7 +86819,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 3,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1c29df76f307b166dfa",
@@ -86862,7 +86862,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "08:30",
@@ -86870,7 +86870,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 46,
     "status": "validated",
     "kilometers": 2.4,
-    "notes": "toilette intime + médic, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1c28adb66367932321f",
@@ -86930,7 +86930,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "07:45",
@@ -86938,7 +86938,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche + changer habits"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1c0d0dfa685c63246ae",
@@ -86947,7 +86947,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "11:10",
@@ -86955,7 +86955,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 3.9,
-    "notes": "Soins + médics + aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1c0deb1fd195d612a53",
@@ -86964,7 +86964,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "10:30",
@@ -86972,7 +86972,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 43,
     "status": "validated",
     "kilometers": 3.5,
-    "notes": "WC , bross les dents + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1c079a5130fe68f15f6",
@@ -87015,7 +87015,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977576429fd64c0d66c4828",
     "patientName": "Franco Sandrini",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "09:00",
@@ -87023,7 +87023,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 43,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Douche, soins, pommade, boissons"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1beeae28d90f0b21002",
@@ -87049,7 +87049,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "16:45",
@@ -87057,7 +87057,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 1.7,
-    "notes": "médics, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1bd9338ef2906ef711e",
@@ -87168,7 +87168,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "09:15",
@@ -87176,7 +87176,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 2,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1bb3d1d820f48e25b7d",
@@ -87202,7 +87202,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "18:00",
@@ -87210,7 +87210,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1bb78d4e7e49fdc59cd",
@@ -87253,7 +87253,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "16:15",
@@ -87261,7 +87261,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1b9e65feb0c6f29bfc4",
@@ -87287,7 +87287,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "10:00",
@@ -87295,7 +87295,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1b9925c865dcbf7a5e4",
@@ -87338,7 +87338,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "18:30",
@@ -87346,7 +87346,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 3.6,
-    "notes": "Médics, aide toilette, coucher"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1b85d8a8ede50f60edc",
@@ -87372,7 +87372,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-28",
     "dayNumber": 28,
     "startTime": "09:40",
@@ -87380,7 +87380,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 2,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1b7fb79d9879116007d",
@@ -87440,7 +87440,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "semainier",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "19:50",
@@ -87448,7 +87448,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c96b4d38cea61ec899fa1b",
@@ -87457,7 +87457,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "semainier",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "20:15",
@@ -87465,7 +87465,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c96b12ebb6f1e0e9c60b45",
@@ -87474,7 +87474,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "semainier",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "20:40",
@@ -87482,7 +87482,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c964aaa2ecd9f4f94ec15d",
@@ -87559,7 +87559,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "17:00",
@@ -87567,7 +87567,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, glycémie"
+    "notes": "Statut: C"
   },
   {
     "id": "69c0388d20d6565798ea650d",
@@ -87576,7 +87576,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "07:30",
@@ -87584,7 +87584,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, glycémie, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69bdb2f1a6d52f2b73831136",
@@ -87644,7 +87644,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "15:30",
@@ -87652,7 +87652,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 0,
-    "notes": "WC, protections, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1e31567cc1804a492fa",
@@ -87661,7 +87661,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "07:30",
@@ -87669,7 +87669,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche ? + médics + instller sur chaise"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1e2feb0bfe2e0a7e7b8",
@@ -87678,7 +87678,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "08:15",
@@ -87686,7 +87686,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 1.7,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1e2e36559720072b31f",
@@ -87729,7 +87729,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "10:00",
@@ -87737,7 +87737,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 4.2,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1e170acc8cb487f3381",
@@ -87746,7 +87746,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "09:00",
@@ -87754,7 +87754,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 3.7,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1e1f4a9bff43d4d6060",
@@ -87763,7 +87763,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "18:45",
@@ -87771,7 +87771,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1e0cb87c4ae28606daa",
@@ -87780,7 +87780,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "18:30",
@@ -87788,7 +87788,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 4.2,
-    "notes": "Soins, médics, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1e0070e0f444184f8f3",
@@ -87797,7 +87797,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "10:00",
@@ -87805,7 +87805,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 2.4,
-    "notes": "Médics + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1dfdeb1fd195d612a77",
@@ -87814,7 +87814,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "18:00",
@@ -87822,7 +87822,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 7,
-    "notes": "soins + médics, soins de base"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1dfc1e516b36b905815",
@@ -87831,7 +87831,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "12:00",
@@ -87839,7 +87839,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "validated",
     "kilometers": 3.7,
-    "notes": "WC , DOUCHE + repas, fruits, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1ded9bbe184428c2249",
@@ -87848,7 +87848,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "09:30",
@@ -87856,7 +87856,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas, habillage"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1de5fb9963e31120a37",
@@ -87916,7 +87916,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "18:35",
@@ -87924,7 +87924,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 4.1,
-    "notes": "soins, repas, médics, coucher"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1dd07870653b314b876",
@@ -87950,7 +87950,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "08:00",
@@ -87958,7 +87958,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 49,
     "status": "validated",
     "kilometers": 3,
-    "notes": "toilette intime + médic, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1dc7cd48521687a40fd",
@@ -88018,7 +88018,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "09:15",
@@ -88026,7 +88026,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 3.2,
-    "notes": "DOuche + médicaments "
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1db2faf2e7ca926ad79",
@@ -88103,7 +88103,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "08:45",
@@ -88111,7 +88111,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 0.65,
-    "notes": "Soins, médics, repas, habillage"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d946e080a42893b99b",
@@ -88137,7 +88137,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "17:30",
@@ -88145,7 +88145,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 4.5,
-    "notes": " Médics, soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d85ee1f68b57629146",
@@ -88205,7 +88205,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "17:30",
@@ -88213,7 +88213,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 2.4,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d76ca19ca1be4e2522",
@@ -88222,7 +88222,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "12:00",
@@ -88230,7 +88230,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d6756577f6ba3eaca5",
@@ -88239,7 +88239,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "11:30",
@@ -88247,7 +88247,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 0.65,
-    "notes": "Soins, médics, repas, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d6292f78b186407d26",
@@ -88256,7 +88256,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "07:45",
@@ -88264,7 +88264,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d518a7f2304bac0c1e",
@@ -88273,7 +88273,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "16:45",
@@ -88281,7 +88281,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Soins + préparation médics + contrôle TA/P, poids"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d54d8a765ba6c0dbb9",
@@ -88290,7 +88290,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "11:10",
@@ -88298,7 +88298,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Aide toilette, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d54f78d80711b64916",
@@ -88341,7 +88341,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "19:10",
@@ -88349,7 +88349,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 4.1,
-    "notes": "Toilette, coucher + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d4e080b79b20c17448",
@@ -88358,7 +88358,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-03-29",
     "dayNumber": 29,
     "startTime": "10:30",
@@ -88366,7 +88366,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 2.4,
-    "notes": "WC , bross les dents+ médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69b9c1d375e127f3c143efb7",
@@ -88494,7 +88494,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "09:15",
@@ -88502,7 +88502,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 41,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, aide repas"
+    "notes": "Statut: I"
   },
   {
     "id": "69c904e6a516993bd2b9f1f8",
@@ -88511,7 +88511,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "08:45",
@@ -88519,7 +88519,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 53,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, aide repas"
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc0f20483b6e36d7c3e4",
@@ -88528,7 +88528,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "18:45",
@@ -88536,7 +88536,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc0f870ff5645cf0c0d9",
@@ -88545,7 +88545,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "19:30",
@@ -88553,7 +88553,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 33,
     "status": "validated",
     "kilometers": 8,
-    "notes": ""
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc0e0beaa42ad282358b",
@@ -88570,7 +88570,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 24.7,
-    "notes": "soins + transport CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc0e75d3473fb44ddd5a",
@@ -88587,7 +88587,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 4.197,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc0d870ff5645cf0c0d6",
@@ -88672,7 +88672,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc0cf17d9469d81a1884",
@@ -88681,7 +88681,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "12:00",
@@ -88689,7 +88689,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas"
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc0cb63d119e87c96a8c",
@@ -88698,7 +88698,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "12:30",
@@ -88706,7 +88706,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 25,
-    "notes": "soins, médics, repas"
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc0bb63d119e87c96a8b",
@@ -88757,7 +88757,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc0a19b99f9e07802713",
@@ -88774,7 +88774,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 41,
     "status": "validated",
     "kilometers": 7.549,
-    "notes": "Soins, médics, insuline"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc0ac214402b9c9ca340",
@@ -88791,7 +88791,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 6.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc0a67005f47a719dca4",
@@ -88800,7 +88800,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977c5091930bf3f4fb7faa4",
     "patientName": "Chijioke Jerry Ugwu",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "07:45",
@@ -88808,7 +88808,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc0ae56bce6bbfa83885",
@@ -88842,7 +88842,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 5.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc09345d49ed451d9ad5",
@@ -88859,7 +88859,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "validated",
     "kilometers": 0.3,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc09fe39e43653c1bbf2",
@@ -88885,7 +88885,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "10:30",
@@ -88893,7 +88893,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc082a69fc77cee5ab27",
@@ -88910,7 +88910,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 12,
     "status": "validated",
     "kilometers": 0.454,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc088c352bc8da0892d8",
@@ -88944,7 +88944,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc07e49991588c4a5136",
@@ -88961,7 +88961,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 14,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc07067aba1e4ebe90e5",
@@ -89046,7 +89046,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 6.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc06737ec23b43fde240",
@@ -89072,7 +89072,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "17:00",
@@ -89080,7 +89080,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc05b048df9e560a2b1e",
@@ -89106,7 +89106,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "10:00",
@@ -89114,7 +89114,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc04433fd6e86d6a05d6",
@@ -89140,7 +89140,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977bbfe9d50ca908e331ba0",
     "patientName": "Iolanda ZUERCHER",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "11:00",
@@ -89148,7 +89148,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc04929cff61b03f39a1",
@@ -89293,7 +89293,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69a92c9e50439035483bc9e3",
     "patientName": "Ahcene BOURAI",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "11:30",
@@ -89301,7 +89301,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics + controle TA/P et poids"
+    "notes": "Statut: I"
   },
   {
     "id": "69c8fc01a2ac45d1e5dd4ba8",
@@ -89318,7 +89318,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc0082be85d9a480c4ce",
@@ -89352,7 +89352,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 124,
     "status": "validated",
     "kilometers": 9.4,
-    "notes": "ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc00542314b652bca9ee",
@@ -89420,7 +89420,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 67,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fbfee2423fd213fe6d30",
@@ -89463,7 +89463,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "17:45",
@@ -89471,7 +89471,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, glycémie"
+    "notes": "Statut: I"
   },
   {
     "id": "69c0388e01bdbebacbb0f3b9",
@@ -89480,7 +89480,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-03-30",
     "dayNumber": 30,
     "startTime": "08:15",
@@ -89488,7 +89488,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, glycémie, médics"
+    "notes": "Statut: I"
   },
   {
     "id": "69bdb0c45a6cf510e678f8d7",
@@ -89590,7 +89590,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "cancelled",
     "kilometers": 4,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cbfa9b475bf9ffeadc451e",
@@ -89624,7 +89624,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 25,
-    "notes": "retour à domicile + mdicament"
+    "notes": "Statut: C"
   },
   {
     "id": "69cbede4b2c0f290642fb09b",
@@ -89709,7 +89709,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 33,
     "status": "validated",
     "kilometers": 23,
-    "notes": "chgt ttt"
+    "notes": "Statut: C"
   },
   {
     "id": "69cb94dbf6adc2653da2b3be",
@@ -89896,7 +89896,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 150,
     "status": "validated",
     "kilometers": 4,
-    "notes": "[ROUTE:{\"trip_type\":\"aller_retour\",\"from\":\"Domicile\",\"to\":\"Bureau curatel\"}] Transport+accomp chez son médecin"
+    "notes": "Statut: C"
   },
   {
     "id": "69cb75e4b0dcd24d29a5bd11",
@@ -89964,7 +89964,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "validated",
     "kilometers": 3,
-    "notes": "Semainier + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69c9169315f17c12c8f2b29b",
@@ -89981,7 +89981,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 108,
     "status": "validated",
     "kilometers": 3.018,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69c915c10cd8d81d261543c5",
@@ -89998,7 +89998,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 0,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Semainier + TA/P"
+    "notes": "Statut: C"
   },
   {
     "id": "69c914e0159104e43d487143",
@@ -90015,7 +90015,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 3,
-    "notes": "Douche + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc20429123de1bec30c9",
@@ -90083,7 +90083,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 3.1,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1fb1c5130f464c4ac2",
@@ -90100,7 +90100,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 42,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1e8a5531a486bc9977",
@@ -90151,7 +90151,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 5.2,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1d862f3c6cfa31a796",
@@ -90168,7 +90168,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1db277b873994f2d7f",
@@ -90185,7 +90185,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 41,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins, hadratation peau + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1de18681e5adaffce8",
@@ -90219,7 +90219,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 3,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1c7bdbcfa3fbd13078",
@@ -90253,7 +90253,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1c9398a9e71b24a810",
@@ -90270,7 +90270,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 4.994,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1b12af9eea61d4d85c",
@@ -90287,7 +90287,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 14,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1b30d77a12500ea204",
@@ -90304,7 +90304,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1b788c3d3911dde002",
@@ -90321,7 +90321,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 487,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1a1eff6ab6e8be0b5e",
@@ -90338,7 +90338,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 0.3,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1a7ceca6d179d975fd",
@@ -90423,7 +90423,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 5.3,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc190d8b5f046f20d95a",
@@ -90440,7 +90440,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 43,
     "status": "validated",
     "kilometers": 5.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc19d9aa774deacb0622",
@@ -90525,7 +90525,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 1.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc17346f9718ddccdac5",
@@ -90559,7 +90559,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0.9,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1620483b6e36d7c3e6",
@@ -90576,7 +90576,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 5.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc16cd791c0a839ec3da",
@@ -90593,7 +90593,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 3.552,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc169bcd576f6277ee57",
@@ -90610,7 +90610,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 1.9,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc162365e08fd6acbc9e",
@@ -90644,7 +90644,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 3.5,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1577813cd53d883d36",
@@ -90661,7 +90661,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 5.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1590fbc0d13df7e301",
@@ -90729,7 +90729,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche, + soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc14e94977237ca15745",
@@ -90746,7 +90746,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 6.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc13f417ac8b7e4b247f",
@@ -90780,7 +90780,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 4.2,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc13b1344a06270394ae",
@@ -90797,7 +90797,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 62,
     "status": "validated",
     "kilometers": 18,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc1382be85d9a480c4d8",
@@ -90831,7 +90831,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc129cefec5f563420c4",
@@ -90848,7 +90848,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 18,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc10a0078fc9e1229c40",
@@ -90882,7 +90882,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Soins. semainier + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69c038ff9e100d3224b46a9c",
@@ -90916,7 +90916,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, glycémie, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69bdb2f1e52dfbc0e0c2d839",
@@ -90993,7 +90993,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "11:06",
@@ -91001,7 +91001,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69cd3ee3deb6caeadaf7a6fc",
@@ -91163,7 +91163,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "17:35",
@@ -91171,7 +91171,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + évaluation"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948420e55a91ea9016bc3",
@@ -91248,7 +91248,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "19:16",
@@ -91256,7 +91256,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins + médicaments + contrôle ECG"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94840cd8275fbdddcd29d",
@@ -91265,7 +91265,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6972481fdb69619562d8e566",
     "patientName": "Chaignant-Gisiger Mariette",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "10:35",
@@ -91273,7 +91273,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Contrôle santé et évaluer besoins"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948400a7e7a5219d0603a",
@@ -91418,7 +91418,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "12:15",
@@ -91426,7 +91426,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, repas, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69c9483d64a62748ac9a14f1",
@@ -91520,7 +91520,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "09:30",
@@ -91528,7 +91528,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 3,
-    "notes": "toilette, bas contention + médic + transport"
+    "notes": "Statut: C"
   },
   {
     "id": "69c9483bbd8ceb0b8379c7f5",
@@ -91690,7 +91690,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "11:45",
@@ -91698,7 +91698,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 6,
-    "notes": "pas de description"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948374c96d698e2f34bbc",
@@ -91741,7 +91741,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "09:00",
@@ -91749,7 +91749,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 12,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94836ddb21450d2e7a36c",
@@ -91775,7 +91775,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "17:00",
@@ -91783,7 +91783,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Soins médic + Pose aliment SNG + rinçage"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94836e72ce1d024667222",
@@ -91809,7 +91809,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "16:26",
@@ -91817,7 +91817,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 12,
-    "notes": "soins + médic + transport CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94835464e7d993f981219",
@@ -91826,7 +91826,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "18:22",
@@ -91834,7 +91834,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 2.311,
-    "notes": "médic + insulines + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94834e6928d7d6f45cb85",
@@ -91843,7 +91843,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "08:00",
@@ -91851,7 +91851,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94834b4f6c039b008cc29",
@@ -91894,7 +91894,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69a92c9e50439035483bc9e3",
     "patientName": "Ahcene BOURAI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "18:48",
@@ -91902,7 +91902,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "planned",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c948334ea4d1bfe211b4ad",
@@ -91928,7 +91928,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "17:57",
@@ -91936,7 +91936,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 3.197,
-    "notes": "Soins+ médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94832b37777152990991d",
@@ -91945,7 +91945,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "08:35",
@@ -91953,7 +91953,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0.037,
-    "notes": "Soins + médics + évalu"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc24c53e380de6baeb6a",
@@ -91979,7 +91979,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "10:56",
@@ -91987,7 +91987,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69c8fc243f21537281e6d277",
@@ -91996,7 +91996,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-04-01",
     "dayNumber": 1,
     "startTime": "10:00",
@@ -92004,7 +92004,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 31,
     "status": "validated",
     "kilometers": 7,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c408c5236d2c46d1b7100c",
@@ -92149,7 +92149,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69c54d72010114b6d807d57b",
     "patientName": "Yvonne Hirschi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-02",
     "dayNumber": 2,
     "startTime": "11:37",
@@ -92157,7 +92157,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 5.8,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cc0d74001f24042abd2c87",
@@ -92285,7 +92285,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-02",
     "dayNumber": 2,
     "startTime": "11:15",
@@ -92293,7 +92293,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "médics, repas, aide toilette si besoin"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94863a60098008864d266",
@@ -92438,7 +92438,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-02",
     "dayNumber": 2,
     "startTime": "08:30",
@@ -92446,7 +92446,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 5,
-    "notes": "Soins, médics, base "
+    "notes": "Statut: C"
   },
   {
     "id": "69c94860ddb21450d2e7a37d",
@@ -92778,7 +92778,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-02",
     "dayNumber": 2,
     "startTime": "11:02",
@@ -92786,7 +92786,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 7,
-    "notes": "Toilette, habillage, lever, médicas, repas , lever"
+    "notes": "Statut: C"
   },
   {
     "id": "69c9485a0a2d558098b1d90f",
@@ -92795,7 +92795,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-02",
     "dayNumber": 2,
     "startTime": "10:37",
@@ -92803,7 +92803,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 24,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Soins, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69c9485ada1aa3e82ca1ab62",
@@ -92863,7 +92863,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-02",
     "dayNumber": 2,
     "startTime": "10:12",
@@ -92871,7 +92871,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 14,
-    "notes": "toilette, bas contention + médics + transport"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94859d54335c24a2c8719",
@@ -93033,7 +93033,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-02",
     "dayNumber": 2,
     "startTime": "07:45",
@@ -93041,7 +93041,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette/médicic + repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94856f10ef56aecd0307b",
@@ -93203,7 +93203,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-02",
     "dayNumber": 2,
     "startTime": "09:23",
@@ -93211,7 +93211,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 11,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69c9485187e36c0585df380c",
@@ -93254,7 +93254,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-03",
     "dayNumber": 3,
     "startTime": "11:00",
@@ -93262,7 +93262,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69d0043ae128a8a142575859",
@@ -94478,7 +94478,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "11:00",
@@ -94486,7 +94486,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69d120dcac4865caa07a1337",
@@ -94512,7 +94512,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "12:38",
@@ -94520,7 +94520,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 9,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69d0d10eb16fd07ec4a51acc",
@@ -94529,7 +94529,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "autre_activite",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "10:44",
@@ -94537,7 +94537,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 7,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Pharmacie "
+    "notes": "Statut: T/C"
   },
   {
     "id": "69d0ab65039f28d4925c0c65",
@@ -94546,7 +94546,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "08:05",
@@ -94554,7 +94554,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Repas et médicaments "
+    "notes": "Statut: T/C"
   },
   {
     "id": "69cfdb04a09c5b238d9da115",
@@ -94852,7 +94852,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "09:15",
@@ -94860,7 +94860,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 31,
     "status": "validated",
     "kilometers": 6.8,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948e65aeab2cf8deab8f8",
@@ -94920,7 +94920,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "08:30",
@@ -94928,7 +94928,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 55,
     "status": "validated",
     "kilometers": 24.7,
-    "notes": "Soins, médics + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948e411ead3da4b26a9c2",
@@ -94937,7 +94937,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "10:05",
@@ -94945,7 +94945,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 55,
     "status": "validated",
     "kilometers": 25.5,
-    "notes": "SOINS + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948e4278a016c890f1151",
@@ -94954,7 +94954,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "18:09",
@@ -94962,7 +94962,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0.3,
-    "notes": "médics, coller Nitroder + douche, changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948e4e1307aeb86da38ab",
@@ -94971,7 +94971,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "17:49",
@@ -94979,7 +94979,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 18,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948e339e3ea7260012a4e",
@@ -94988,7 +94988,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "10:00",
@@ -94996,7 +94996,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 0.971,
-    "notes": "toilette, bas contention + médics + transport"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c948e36573a9ae6514c428",
@@ -95005,7 +95005,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "08:15",
@@ -95013,7 +95013,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 52,
     "status": "validated",
     "kilometers": 12.428,
-    "notes": "glycémie + médics + toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c948e32fa8fee20e1fd80b",
@@ -95039,7 +95039,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "09:05",
@@ -95047,7 +95047,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 5.509,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c948e2258a0566c8e14c39",
@@ -95073,7 +95073,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "10:56",
@@ -95081,7 +95081,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 11.877,
-    "notes": "Soins, médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c948e21270f13c50faff2e",
@@ -95158,7 +95158,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "07:43",
@@ -95166,7 +95166,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948e08cfea1c574c5ca6a",
@@ -95192,7 +95192,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "12:14",
@@ -95200,7 +95200,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "cancelled",
     "kilometers": 6.505,
-    "notes": "médicaments, aide repas, hydratation"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c948df457a9242f8da444e",
@@ -95277,7 +95277,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "17:15",
@@ -95285,7 +95285,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 5,
-    "notes": "médics, repas + toilette si besoin "
+    "notes": "Statut: C"
   },
   {
     "id": "69c948de70c7ecbf73887f5f",
@@ -95311,7 +95311,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "19:51",
@@ -95319,7 +95319,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 52,
     "status": "validated",
     "kilometers": 20,
-    "notes": "Soins + médics, toilettes, psmt"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948dd7f60f5a15e5bdfef",
@@ -95345,7 +95345,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "10:50",
@@ -95353,7 +95353,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 42,
     "status": "validated",
     "kilometers": 8.6,
-    "notes": "médics, repas + soins de base, lever habillage"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948ddb377771529909942",
@@ -95379,7 +95379,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "11:51",
@@ -95387,7 +95387,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 42,
     "status": "validated",
     "kilometers": 7.325,
-    "notes": "15 min"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c948dc74265f98f022ad91",
@@ -95396,7 +95396,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "16:45",
@@ -95404,7 +95404,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + bas de contention, installer au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948dc7f3c1c4fbf747d0e",
@@ -95430,7 +95430,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "10:23",
@@ -95438,7 +95438,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 11,
     "status": "validated",
     "kilometers": 3.416,
-    "notes": "Soins + médics + évalu"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c948db49b29d06b136e8af",
@@ -95464,7 +95464,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69b80a13f25ccc85ef44bd67",
     "patientName": "Frédéric HIRSCHI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "18:50",
@@ -95472,7 +95472,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 46,
     "status": "validated",
     "kilometers": 6.2,
-    "notes": "Soins. semainier + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69c948da8fc10454333a6e70",
@@ -95481,7 +95481,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-04",
     "dayNumber": 4,
     "startTime": "11:31",
@@ -95489,7 +95489,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 1.399,
-    "notes": "Appel-soins"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c948d97b3d0314bf722290",
@@ -95515,7 +95515,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "11:00",
@@ -95523,7 +95523,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69d29ba53a09a5200a9b5867",
@@ -95532,7 +95532,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "10:00",
@@ -95540,7 +95540,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 70,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche aide "
+    "notes": "Statut: C"
   },
   {
     "id": "69d296fefcd0e6ffb25bd2cd",
@@ -95736,7 +95736,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "10:47",
@@ -95744,7 +95744,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 49,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, toilette, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94919464e28f9d9f720f5",
@@ -95872,7 +95872,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "17:50",
@@ -95880,7 +95880,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 0,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94916ebaa7c6204001473",
@@ -95889,7 +95889,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "19:00",
@@ -95897,7 +95897,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 44,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics bas contention"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94916435e12bf107b88da",
@@ -95957,7 +95957,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "17:15",
@@ -95965,7 +95965,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + toilette si besoin"
+    "notes": "Statut: C"
   },
   {
     "id": "69c949157f10c800ad152844",
@@ -95974,7 +95974,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "18:15",
@@ -95982,7 +95982,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, coller Nitroder + douche, changt protection + Aérosol"
+    "notes": "Statut: C"
   },
   {
     "id": "69c949157ebacb013d317da1",
@@ -96110,7 +96110,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "07:30",
@@ -96118,7 +96118,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94912c70efe101c12a143",
@@ -96161,7 +96161,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "08:55",
@@ -96169,7 +96169,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "69c94911bb3e78ac4e570d18",
@@ -96178,7 +96178,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "11:35",
@@ -96186,7 +96186,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette/médicic + repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69c949111c2b116e12167f16",
@@ -96314,7 +96314,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "10:04",
@@ -96322,7 +96322,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 56,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + contrôle santé, médias"
+    "notes": "Statut: C"
   },
   {
     "id": "69c9490fac9b0c660e710b0d",
@@ -96331,7 +96331,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "19:40",
@@ -96339,7 +96339,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, toilette, médics, installé au lit??"
+    "notes": "Statut: C"
   },
   {
     "id": "69c9490e9545a5585a8ade48",
@@ -96399,7 +96399,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-05",
     "dayNumber": 5,
     "startTime": "08:05",
@@ -96407,7 +96407,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 55,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69c9490d9dd8ee9d3a7b48f1",
@@ -96518,7 +96518,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "19:15",
@@ -96526,7 +96526,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Médics, repas, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69d37d586a2268de818e4391",
@@ -96535,7 +96535,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977c5091930bf3f4fb7faa4",
     "patientName": "Chijioke Jerry Ugwu",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "11:15",
@@ -96543,7 +96543,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69d00cefaeea6a159b48b0f1",
@@ -96552,7 +96552,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69add5a5da522b073335e6b7",
     "patientName": "Corinne COULLERY-TSCHUMI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "10:15",
@@ -96560,7 +96560,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 33,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics, aide habillage"
+    "notes": "Statut: C"
   },
   {
     "id": "69cd346495d77e68c46b581f",
@@ -96586,7 +96586,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "08:30",
@@ -96594,7 +96594,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, glycémie, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69cd3463d50d05894d0af078",
@@ -96739,7 +96739,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "17:45",
@@ -96747,7 +96747,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 4.6,
-    "notes": "Soins, médicaments,hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69cd345fa280d06d7a7e66f5",
@@ -96773,7 +96773,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a1b43385e8ae3b1c739",
     "patientName": "Teresa LISTA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "11:00",
@@ -96781,7 +96781,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 1.8,
-    "notes": "Soins + douche + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69cd345f98d6d6bd0ba28c43",
@@ -96790,7 +96790,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "09:00",
@@ -96798,7 +96798,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 5.74,
-    "notes": "Soins, changts habits"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69cd345efa2cf2c4836f3321",
@@ -96807,7 +96807,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "18:05",
@@ -96815,7 +96815,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 24,
     "status": "validated",
     "kilometers": 1.7,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cd345e842485d7480710d8",
@@ -96858,7 +96858,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977bbfe9d50ca908e331ba0",
     "patientName": "Iolanda ZUERCHER",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "12:10",
@@ -96866,7 +96866,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 5.404,
-    "notes": "Contrôle TA,P et médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69cd345dace6c510bb8f0cfe",
@@ -96875,7 +96875,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "09:45",
@@ -96883,7 +96883,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 2.5,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cd345d3784922228144d92",
@@ -96892,7 +96892,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "10:00",
@@ -96900,7 +96900,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 4.851,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69cd345c7eb310d404d798b1",
@@ -96909,7 +96909,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "09:00",
@@ -96917,7 +96917,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 2.4,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cd345cb06263ffd79b7c30",
@@ -96926,7 +96926,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "10:30",
@@ -96934,7 +96934,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 1.398,
-    "notes": "Soins"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69cd345b4d6a153d7dea4692",
@@ -97079,7 +97079,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "09:30",
@@ -97087,7 +97087,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 1.656,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69cd3458ea1b26aa6c31abed",
@@ -97164,7 +97164,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977c5091930bf3f4fb7faa4",
     "patientName": "Chijioke Jerry Ugwu",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "07:45",
@@ -97172,7 +97172,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69cd345775d2a57f72659a27",
@@ -97317,7 +97317,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "08:15",
@@ -97325,7 +97325,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "validated",
     "kilometers": 1.988,
-    "notes": "Soins + médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69cd34533bd41cb6e5a56ab6",
@@ -97334,7 +97334,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "12:45",
@@ -97342,7 +97342,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 2.1,
-    "notes": "SOins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69cd345356582a483a7eb024",
@@ -97351,7 +97351,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771ac5581551e403855528",
     "patientName": "Maria Alessandro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "11:30",
@@ -97359,7 +97359,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche, + médics + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69cd34532c0fbed26bde4dd8",
@@ -97436,7 +97436,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "18:30",
@@ -97444,7 +97444,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 3.5,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cd34500278d3cfe925463d",
@@ -97453,7 +97453,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "16:45",
@@ -97461,7 +97461,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cd344f35643c0b6e1fa0ae",
@@ -97470,7 +97470,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "19:45",
@@ -97478,7 +97478,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 2,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cc0d74118347273e5f2873",
@@ -97487,7 +97487,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "17:15",
@@ -97495,7 +97495,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics + changt protections"
+    "notes": "Statut: C"
   },
   {
     "id": "69cc082d9ed3747317a5ff11",
@@ -97521,7 +97521,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-06",
     "dayNumber": 6,
     "startTime": "08:00",
@@ -97529,7 +97529,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins +médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69c03e5210c64464cf0edc3a",
@@ -100241,7 +100241,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697742289f92bf5c30bfd0d6",
     "patientName": "Jacqueline Stuck",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-09",
     "dayNumber": 9,
     "startTime": "09:10",
@@ -100249,7 +100249,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 51,
     "status": "validated",
     "kilometers": 5.803,
-    "notes": "Soins, médics, douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69d2cddd41c58db45a23a5b8",
@@ -100258,7 +100258,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-09",
     "dayNumber": 9,
     "startTime": "07:45",
@@ -100266,7 +100266,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 0,
-    "notes": "DOUCHE + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69d2cddd665b88672ca9f026",
@@ -100343,7 +100343,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-09",
     "dayNumber": 9,
     "startTime": "08:45",
@@ -100351,7 +100351,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 6.817,
-    "notes": "toilette, médics, enlever Nitroderm, aérosol, repas, etc"
+    "notes": "Statut: C"
   },
   {
     "id": "69d2cddb0748890125414bf8",
@@ -100513,7 +100513,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-09",
     "dayNumber": 9,
     "startTime": "10:55",
@@ -100521,7 +100521,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 113,
     "status": "validated",
     "kilometers": 6.004,
-    "notes": "Toilette, habillage, lever, médicas, repas , lever"
+    "notes": "Statut: C"
   },
   {
     "id": "69d2cdd505ef5a7a736359bb",
@@ -100836,7 +100836,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-09",
     "dayNumber": 9,
     "startTime": "09:35",
@@ -100844,7 +100844,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 58,
     "status": "validated",
     "kilometers": 16.726,
-    "notes": "Soins, médics, base "
+    "notes": "Statut: C"
   },
   {
     "id": "69d2cdcefd90e6997a3e9dcb",
@@ -101040,7 +101040,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69c54d72010114b6d807d57b",
     "patientName": "Yvonne Hirschi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-09",
     "dayNumber": 9,
     "startTime": "10:10",
@@ -101048,7 +101048,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "cancelled",
     "kilometers": 5.843,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cc0d740b9390c4b15a933f",
@@ -102264,7 +102264,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "11:00",
@@ -102272,7 +102272,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69da118e21753781b1572729",
@@ -102468,7 +102468,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "07:45",
@@ -102476,7 +102476,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5d115253a5b5689ef0f",
@@ -102655,7 +102655,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "10:15",
@@ -102663,7 +102663,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 4.7,
-    "notes": "lui donner médicaments + DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5c8638ead61e967c6a9",
@@ -102689,7 +102689,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977576429fd64c0d66c4828",
     "patientName": "Franco Sandrini",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "09:00",
@@ -102697,7 +102697,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 47,
     "status": "validated",
     "kilometers": 2.4,
-    "notes": "Douche, soins, pommade, boissons"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5c86c03c24634534cc6",
@@ -102944,7 +102944,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "18:00",
@@ -102952,7 +102952,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 12,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + préparation médics + contrôle TA/P, poids"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5bd53a8b721117bd204",
@@ -102978,7 +102978,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "17:30",
@@ -102986,7 +102986,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5bccb81c74519290809",
@@ -102995,7 +102995,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "08:30",
@@ -103003,7 +103003,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 1.7,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5bc8ce5ea85628b113b",
@@ -103012,7 +103012,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "18:45",
@@ -103020,7 +103020,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 2.2,
-    "notes": "Médics, aide toilette, coucher"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5bbf9e1fdff40b60015",
@@ -103046,7 +103046,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "09:54",
@@ -103054,7 +103054,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5b9510427e9ef3d8c90",
@@ -103097,7 +103097,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "11:45",
@@ -103105,7 +103105,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 120,
     "status": "validated",
     "kilometers": 4,
-    "notes": "soins +chagt protection + psmt"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5b8a2512f937dba6be1",
@@ -103114,7 +103114,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-11",
     "dayNumber": 11,
     "startTime": "17:00",
@@ -103122,7 +103122,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics + changt protections"
+    "notes": "Statut: C"
   },
   {
     "id": "69d3c5b81dd1449b205c55f6",
@@ -103182,7 +103182,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "11:00",
@@ -103190,7 +103190,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69dbd8f022d4de0be7f8f5da",
@@ -103199,7 +103199,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "semainier",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "18:00",
@@ -103207,7 +103207,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69dbd6dff66dffa13a2c7982",
@@ -103233,7 +103233,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "15:05",
@@ -103241,7 +103241,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 75,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69db368262347a41b2a7638e",
@@ -103267,7 +103267,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "07:30",
@@ -103275,7 +103275,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69d7649625575c09c4da3046",
@@ -103335,7 +103335,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "17:00",
@@ -103343,7 +103343,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 3.2,
-    "notes": "Soins, médics + changt protections"
+    "notes": "Statut: C"
   },
   {
     "id": "69d76494a05ff88975f87ed4",
@@ -103352,7 +103352,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "11:45",
@@ -103360,7 +103360,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 4,
-    "notes": "soins +chagt protection + psmt"
+    "notes": "Statut: C"
   },
   {
     "id": "69d7649450782f9011ef700c",
@@ -103403,7 +103403,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "09:54",
@@ -103411,7 +103411,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 2.2,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69d76493571ba23538eebfed",
@@ -103437,7 +103437,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "18:45",
@@ -103445,7 +103445,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 2,
-    "notes": "Médics, aide toilette, coucher"
+    "notes": "Statut: C"
   },
   {
     "id": "69d7649215e715dcc916e20a",
@@ -103454,7 +103454,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "08:20",
@@ -103462,7 +103462,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 3.8,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69d76491a05ff88975f87ed1",
@@ -103471,7 +103471,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "17:30",
@@ -103479,7 +103479,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + glycémie + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69d76491ee4b63e66829b710",
@@ -103505,7 +103505,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "18:00",
@@ -103513,7 +103513,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 13,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + préparation médics + contrôle TA/P, poids"
+    "notes": "Statut: C"
   },
   {
     "id": "69d76490ac5c3f8bec0bafa4",
@@ -103777,7 +103777,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "10:15",
@@ -103785,7 +103785,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 4.7,
-    "notes": "lui donner médicaments + DOUCHE"
+    "notes": "Statut: C"
   },
   {
     "id": "69d7648a2f4c4e9074cd5d85",
@@ -103811,7 +103811,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "12:15",
@@ -103819,7 +103819,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 1.9,
-    "notes": "Soins + médics + aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69d76489864b23c548ba4f3a",
@@ -103964,7 +103964,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-12",
     "dayNumber": 12,
     "startTime": "08:55",
@@ -103972,7 +103972,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 43,
     "status": "validated",
     "kilometers": 1.7,
-    "notes": "déjeu + soins + médics matin"
+    "notes": "Statut: C"
   },
   {
     "id": "69d764868e6d12e1d0d08f15",
@@ -104389,7 +104389,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977923a3ecf8a01b7c361cc",
     "patientName": "Souad Koraiban Känel",
     "type": "menages",
-    "code": "",
+    "code": "M",
     "date": "2026-04-13",
     "dayNumber": 13,
     "startTime": "15:00",
@@ -104397,7 +104397,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 120,
     "status": "planned",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: M"
   },
   {
     "id": "69d523434d3d166a3fbe6dc7",
@@ -105086,7 +105086,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771b79e08acbd49ad34a68",
     "patientName": "Fafani Abidi",
     "type": "menages",
-    "code": "",
+    "code": "M",
     "date": "2026-04-13",
     "dayNumber": 13,
     "startTime": "10:00",
@@ -105094,7 +105094,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 120,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: M"
   },
   {
     "id": "69e649ecd376d050e164843f",
@@ -105375,7 +105375,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "17:00",
@@ -105383,7 +105383,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 4,
-    "notes": "soins +médics"
+    "notes": "Statut: D"
   },
   {
     "id": "69d52359b1c539def50f57a7",
@@ -105511,7 +105511,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "menages",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "14:30",
@@ -105519,7 +105519,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 85,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages + lessives"
+    "notes": "Statut: D"
   },
   {
     "id": "69d52357d8711b9966dee79a",
@@ -105613,7 +105613,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "12:00",
@@ -105621,7 +105621,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 2.1,
-    "notes": ""
+    "notes": "Statut: D"
   },
   {
     "id": "69d5235528b0ddc75faa6eee",
@@ -105630,7 +105630,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "07:45",
@@ -105638,7 +105638,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins, hadratation peau + médic"
+    "notes": "Statut: D"
   },
   {
     "id": "69d5235545660bb91ac61745",
@@ -105681,7 +105681,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "16:30",
@@ -105689,7 +105689,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 24,
     "status": "validated",
     "kilometers": 1.4,
-    "notes": ""
+    "notes": "Statut: D"
   },
   {
     "id": "69d523547b03e557f0b393c0",
@@ -105715,7 +105715,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "08:45",
@@ -105723,7 +105723,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 6,
-    "notes": ""
+    "notes": "Statut: D"
   },
   {
     "id": "69d52353690c8441cb3d5693",
@@ -105868,7 +105868,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "08:15",
@@ -105876,7 +105876,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 1.7,
-    "notes": ""
+    "notes": "Statut: D"
   },
   {
     "id": "69d52350d036ebdd512431a6",
@@ -105885,7 +105885,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a1b43385e8ae3b1c739",
     "patientName": "Teresa LISTA",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "11:00",
@@ -105893,7 +105893,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: D"
   },
   {
     "id": "69d5234f05ac4e83270bfd4a",
@@ -105987,7 +105987,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "16:15",
@@ -105995,7 +105995,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: D"
   },
   {
     "id": "69d5234eb1c539def50f579e",
@@ -106038,7 +106038,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771ac5581551e403855528",
     "patientName": "Maria Alessandro",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "11:30",
@@ -106046,7 +106046,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 3.9,
-    "notes": ""
+    "notes": "Statut: D"
   },
   {
     "id": "69d5234d660c47530d79b1b1",
@@ -106140,7 +106140,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "17:30",
@@ -106148,7 +106148,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, glycémie"
+    "notes": "Statut: D"
   },
   {
     "id": "69d5234b4395d6b983c8e82f",
@@ -106208,7 +106208,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771b79e08acbd49ad34a68",
     "patientName": "Fafani Abidi",
     "type": "menages",
-    "code": "",
+    "code": "D",
     "date": "2026-04-14",
     "dayNumber": 14,
     "startTime": "09:30",
@@ -106216,7 +106216,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 98,
     "status": "validated",
     "kilometers": 7.1,
-    "notes": "Ménages"
+    "notes": "Statut: D"
   },
   {
     "id": "69d5234a20a21a2d1027d930",
@@ -108996,7 +108996,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-17",
     "dayNumber": 17,
     "startTime": "08:30",
@@ -109004,7 +109004,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + surveil pris médic"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69d769e2001f3050ccf5e4d3",
@@ -109013,7 +109013,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-17",
     "dayNumber": 17,
     "startTime": "07:45",
@@ -109021,7 +109021,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 44,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche. Aide se lever, médicaments"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69d769e2001f3050ccf5e4d4",
@@ -109132,7 +109132,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773bc38425fac7d003feb6",
     "patientName": "Achille Philippe Miche",
     "type": "menages",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-17",
     "dayNumber": 17,
     "startTime": "09:15",
@@ -109140,7 +109140,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 70,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69d769e2001f3050ccf5e4a2",
@@ -109812,7 +109812,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fcd9ea9234352ff05d0",
     "patientName": "Marco Serra",
     "type": "menages",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-17",
     "dayNumber": 17,
     "startTime": "10:30",
@@ -109820,7 +109820,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 86,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69c12553e6d5b3cfbe6bd4e8",
@@ -109897,7 +109897,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "17:15",
@@ -109905,7 +109905,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + Contrôle"
+    "notes": "Statut: C"
   },
   {
     "id": "69e24677e2607f1dfee39c2a",
@@ -110067,7 +110067,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "10:45",
@@ -110075,7 +110075,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "WC , bross les dents + médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4f6",
@@ -110271,7 +110271,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "09:30",
@@ -110279,7 +110279,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e502",
@@ -110305,7 +110305,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "18:00",
@@ -110313,7 +110313,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e504",
@@ -110339,7 +110339,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "11:15",
@@ -110347,7 +110347,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e506",
@@ -110356,7 +110356,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "16:45",
@@ -110364,7 +110364,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e507",
@@ -110373,7 +110373,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "16:15",
@@ -110381,7 +110381,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + préparation médics + contrôle TA/P, poids"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e508",
@@ -110424,7 +110424,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "08:00",
@@ -110432,7 +110432,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e50b",
@@ -110713,7 +110713,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "11:45",
@@ -110721,7 +110721,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4e9",
@@ -110730,7 +110730,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "18:30",
@@ -110738,7 +110738,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins, repas, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4eb",
@@ -110781,7 +110781,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "17:40",
@@ -110789,7 +110789,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4ee",
@@ -110798,7 +110798,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "09:30",
@@ -110806,7 +110806,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4ef",
@@ -110815,7 +110815,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "09:00",
@@ -110823,7 +110823,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, hydration +habillage"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4f0",
@@ -110832,7 +110832,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "08:00",
@@ -110840,7 +110840,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette intime + médic, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4f1",
@@ -110849,7 +110849,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "15:15",
@@ -110857,7 +110857,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 0,
-    "notes": "WC, protections, hydratation"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4f2",
@@ -110883,7 +110883,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-18",
     "dayNumber": 18,
     "startTime": "10:00",
@@ -110891,7 +110891,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 66,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche + changer habits"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e4f4",
@@ -110934,7 +110934,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-19",
     "dayNumber": 19,
     "startTime": "11:00",
@@ -110942,7 +110942,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69e54bfbbbf35a22f3a3cf31",
@@ -111971,7 +111971,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "rapport",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "20:05",
@@ -111979,7 +111979,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Rapport à Cécile "
+    "notes": "Statut: C"
   },
   {
     "id": "69e64da5547cf9a509f45129",
@@ -112056,7 +112056,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6990c7a87482f19ea50f7160",
     "patientName": "Christianne VON KAENEL",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "10:05",
@@ -112064,7 +112064,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 7,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Demande d’ordonnance à son médecin traitant "
+    "notes": "Statut: C"
   },
   {
     "id": "69e5d8194dfcc7f71f32d302",
@@ -112073,7 +112073,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "10:20",
@@ -112081,7 +112081,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69e4ccac0b5b260d42294eda",
@@ -112141,7 +112141,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "18:00",
@@ -112149,7 +112149,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 4,
-    "notes": "Soins + médics "
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3786",
@@ -112192,7 +112192,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "11:30",
@@ -112200,7 +112200,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b378a",
@@ -112430,7 +112430,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "09:30",
@@ -112438,7 +112438,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 7.2,
-    "notes": "Soins, médics, insuline"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3776",
@@ -112447,7 +112447,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "17:30",
@@ -112455,7 +112455,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 20,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3777",
@@ -112464,7 +112464,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "19:00",
@@ -112472,7 +112472,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "validated",
     "kilometers": 0.3,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3778",
@@ -112498,7 +112498,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "18:30",
@@ -112506,7 +112506,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "validated",
     "kilometers": 23,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b377e",
@@ -112566,7 +112566,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "07:15",
@@ -112574,7 +112574,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 70,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette complète au lit, levers, hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe696604e1791d5b28e3b",
@@ -112583,7 +112583,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "19:30",
@@ -112591,7 +112591,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 8,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58e486732aec48f58c2",
@@ -112600,7 +112600,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "15:45",
@@ -112608,7 +112608,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 47,
     "status": "validated",
     "kilometers": 22.3,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d6e3f890fdccb3fede",
@@ -112617,7 +112617,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "20:15",
@@ -112625,7 +112625,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 22,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe484beb167ceafeb04e8",
@@ -112651,7 +112651,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "14:15",
@@ -112659,7 +112659,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, + changement protection, hydration peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe2b23e274c2dfc7a5385",
@@ -112668,7 +112668,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "09:30",
@@ -112676,7 +112676,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "validated",
     "kilometers": 7.5,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e561",
@@ -112719,7 +112719,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "16:45",
@@ -112727,7 +112727,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 56,
     "status": "validated",
     "kilometers": 23.6,
-    "notes": "Soins + transport à domicile"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e566",
@@ -112736,7 +112736,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "12:00",
@@ -112744,7 +112744,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 11.7,
-    "notes": "Soins, insuline"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e567",
@@ -112753,7 +112753,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "19:00",
@@ -112761,7 +112761,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 7.4,
-    "notes": "Soins, insulines + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e568",
@@ -112770,7 +112770,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "09:00",
@@ -112778,7 +112778,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 3.8,
-    "notes": "Soins, médics hygiène"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e56b",
@@ -112804,7 +112804,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "18:10",
@@ -112812,7 +112812,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 49,
     "status": "validated",
     "kilometers": 1.3,
-    "notes": "SOins + entretien"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e570",
@@ -112821,7 +112821,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "08:00",
@@ -112829,7 +112829,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, SNG, stop + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e573",
@@ -112855,7 +112855,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "17:00",
@@ -112863,7 +112863,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médicaments,hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e578",
@@ -112889,7 +112889,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "10:45",
@@ -112897,7 +112897,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 104,
     "status": "validated",
     "kilometers": 1.5,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e57d",
@@ -112906,7 +112906,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "18:30",
@@ -112914,7 +112914,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 10,
     "status": "validated",
     "kilometers": 2.5,
-    "notes": "Soins+ médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e54d",
@@ -112991,7 +112991,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "08:45",
@@ -112999,7 +112999,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 6.9,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e55b",
@@ -113008,7 +113008,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "08:00",
@@ -113016,7 +113016,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 1.5,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e55d",
@@ -113025,7 +113025,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "17:15",
@@ -113033,7 +113033,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 1.6,
-    "notes": "Soins sNG, aliments + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69d769e2001f3050ccf5e560",
@@ -113042,7 +113042,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772b5388a0e997442c3671",
     "patientName": "Jean-Pierre Broquet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "10:55",
@@ -113050,7 +113050,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 55,
     "status": "validated",
     "kilometers": 11.7,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69cc0780c68719ee6a0dc2de",
@@ -113076,7 +113076,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-20",
     "dayNumber": 20,
     "startTime": "08:30",
@@ -113084,7 +113084,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 12,
     "status": "validated",
     "kilometers": 2.6,
-    "notes": "Soins, + Médics"
+    "notes": "Statut: C"
   },
   {
     "id": "695b7d86f34c1292d0f0a1b4",
@@ -114453,7 +114453,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-22",
     "dayNumber": 22,
     "startTime": "12:25",
@@ -114461,7 +114461,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 18,
     "status": "validated",
     "kilometers": 13.6,
-    "notes": "Pharma "
+    "notes": "Statut: T/C"
   },
   {
     "id": "69e89aad2fd5e38839e78c0b",
@@ -114674,7 +114674,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-22",
     "dayNumber": 22,
     "startTime": "11:43",
@@ -114682,7 +114682,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 75,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69e25a0dcc6adc69903b3808",
@@ -114691,7 +114691,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-22",
     "dayNumber": 22,
     "startTime": "07:45",
@@ -114699,7 +114699,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 56,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69e25a0dcc6adc69903b380b",
@@ -115286,7 +115286,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69778fdc0ae85fb52a40f25e",
     "patientName": "Tania Cristofaro",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-22",
     "dayNumber": 22,
     "startTime": "09:00",
@@ -115294,7 +115294,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69e25a0dcc6adc69903b37f8",
@@ -115337,7 +115337,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-22",
     "dayNumber": 22,
     "startTime": "10:00",
@@ -115345,7 +115345,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69e25a0dcc6adc69903b37fb",
@@ -115354,7 +115354,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-22",
     "dayNumber": 22,
     "startTime": "10:35",
@@ -115362,7 +115362,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche "
+    "notes": "Statut: T/C"
   },
   {
     "id": "69e25a0dcc6adc69903b37fc",
@@ -115456,7 +115456,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69a92c9e50439035483bc9e3",
     "patientName": "Ahcene BOURAI",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-04-22",
     "dayNumber": 22,
     "startTime": "11:15",
@@ -115464,7 +115464,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69e25a0dcc6adc69903b3803",
@@ -115762,7 +115762,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "18:30",
@@ -115770,7 +115770,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + toilette + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69e8c687e565df8257fd22b6",
@@ -115830,7 +115830,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "13:30",
@@ -115838,7 +115838,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69e63e0a49b25b4951691116",
@@ -115966,7 +115966,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "08:00",
@@ -115974,7 +115974,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "DOUCHE soins + surveil pris médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3849",
@@ -115983,7 +115983,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a1b43385e8ae3b1c739",
     "patientName": "Teresa LISTA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "11:20",
@@ -115991,7 +115991,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 3.8,
-    "notes": "douche + médics + ranger lit/nettoyer WC"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b384a",
@@ -116034,7 +116034,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69b80cbcbf1ee8debda954e1",
     "patientName": "Natalia Leisi",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "14:30",
@@ -116042,7 +116042,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Menages"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b384f",
@@ -116170,7 +116170,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "08:45",
@@ -116178,7 +116178,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + gttes opht + massage"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3816",
@@ -116255,7 +116255,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "17:15",
@@ -116263,7 +116263,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 42,
     "status": "validated",
     "kilometers": 4.7,
-    "notes": "Soins + médics + enlever bas"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b381d",
@@ -116289,7 +116289,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "16:15",
@@ -116297,7 +116297,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 31,
     "status": "validated",
     "kilometers": 4.2,
-    "notes": "médics + soins + changt habits"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b381f",
@@ -116357,7 +116357,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697791250f7174b8a472a99b",
     "patientName": "Silvia Daverio",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "09:50",
@@ -116365,7 +116365,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 70,
     "status": "validated",
     "kilometers": 0,
-    "notes": "ménage sdb, wc, cuisine, salon, chambres, frigo??"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3823",
@@ -116612,7 +116612,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771ac5581551e403855528",
     "patientName": "Maria Alessandro",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "11:55",
@@ -116620,7 +116620,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "mise des bass + toilette + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3834",
@@ -116680,7 +116680,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "17:45",
@@ -116688,7 +116688,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3839",
@@ -116697,7 +116697,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "12:49",
@@ -116705,7 +116705,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + repas, + hydratation + Médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b383a",
@@ -116731,7 +116731,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "12:20",
@@ -116739,7 +116739,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 4.1,
-    "notes": "Soins + repas, + hydratation + Médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b383d",
@@ -116782,7 +116782,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-23",
     "dayNumber": 23,
     "startTime": "16:45",
@@ -116790,7 +116790,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 3.4,
-    "notes": "Médics + soins, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3841",
@@ -118108,7 +118108,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "10:00",
@@ -118116,7 +118116,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69e6124e93190c4274cb7e10",
@@ -118210,7 +118210,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69b80a13f25ccc85ef44bd67",
     "patientName": "Frédéric HIRSCHI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "18:35",
@@ -118218,7 +118218,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 6.2,
-    "notes": "Soins. semainier + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38c1",
@@ -118261,7 +118261,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "16:00",
@@ -118269,7 +118269,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + bas de contention, installer au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38c4",
@@ -118329,7 +118329,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "16:45",
@@ -118337,7 +118337,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics, repas + toilette si besoin "
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38c9",
@@ -118397,7 +118397,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "08:00",
@@ -118405,7 +118405,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 42,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette intime + médic, repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38cd",
@@ -118431,7 +118431,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "07:45",
@@ -118439,7 +118439,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38cf",
@@ -118448,7 +118448,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "08:45",
@@ -118456,7 +118456,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 44,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche + changer habits"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b389e",
@@ -118465,7 +118465,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "09:20",
@@ -118473,7 +118473,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 24,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b389f",
@@ -118533,7 +118533,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977576429fd64c0d66c4828",
     "patientName": "Franco Sandrini",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "08:15",
@@ -118541,7 +118541,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche, soins, pommade, boissons"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38a3",
@@ -118618,7 +118618,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "18:10",
@@ -118626,7 +118626,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "validated",
     "kilometers": 0.3,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38a8",
@@ -118635,7 +118635,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "17:30",
@@ -118643,7 +118643,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 18,
-    "notes": "médics, coller Nitroder + douche, changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38a9",
@@ -118669,7 +118669,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "08:25",
@@ -118677,7 +118677,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 59,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38ab",
@@ -118686,7 +118686,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "09:30",
@@ -118694,7 +118694,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38ac",
@@ -118737,7 +118737,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-25",
     "dayNumber": 25,
     "startTime": "09:40",
@@ -118745,7 +118745,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38af",
@@ -119060,7 +119060,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "11:00",
@@ -119068,7 +119068,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69e6124e8c634f617717aa78",
@@ -119077,7 +119077,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "17:30",
@@ -119085,7 +119085,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins + soins trachéo"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38e9",
@@ -119162,7 +119162,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "09:35",
@@ -119170,7 +119170,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "validated",
     "kilometers": 18,
-    "notes": "Soins, médics repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38f0",
@@ -119264,7 +119264,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697737000e320a322615b763",
     "patientName": "Janine Houmard",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "16:50",
@@ -119272,7 +119272,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 22,
     "status": "validated",
     "kilometers": 5,
-    "notes": "médics, repas + toilette si besoin "
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38f7",
@@ -119332,7 +119332,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69544a70efb208310d3aed78",
     "patientName": "Marguerite HOUMARD",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "16:00",
@@ -119340,7 +119340,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "médics + bas de contention, installer au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38fb",
@@ -119604,7 +119604,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "08:45",
@@ -119612,7 +119612,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 34,
     "status": "validated",
     "kilometers": 6.8,
-    "notes": "Soins, médics, rapas"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38df",
@@ -119672,7 +119672,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d3982ca80987ac4e587",
     "patientName": "Michèle Nicolet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "08:00",
@@ -119680,7 +119680,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38e3",
@@ -119706,7 +119706,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e913079ee95c5927803",
     "patientName": "Walter Rindlisbacher",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "17:30",
@@ -119714,7 +119714,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 53,
     "status": "validated",
     "kilometers": 18,
-    "notes": "médics, coller Nitroder + douche, changt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38e5",
@@ -119723,7 +119723,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977da86e1ad76b41cf30123",
     "patientName": "Denis Linder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-26",
     "dayNumber": 26,
     "startTime": "18:10",
@@ -119731,7 +119731,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 16,
     "status": "validated",
     "kilometers": 0.3,
-    "notes": "lui donner médics, aide toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b38e6",
@@ -119825,7 +119825,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "rapport",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "19:20",
@@ -119833,7 +119833,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "validated",
     "kilometers": 35,
-    "notes": "Rapporter clés et journalier a l Oase "
+    "notes": "Statut: C"
   },
   {
     "id": "69ef6f90724da49d4b4106d4",
@@ -119842,7 +119842,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "semainier",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "15:55",
@@ -119850,7 +119850,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Semainiers"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefd5a18f58e5224f355ca",
@@ -119859,7 +119859,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "08:00",
@@ -119867,7 +119867,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 8,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Semainier Oase"
+    "notes": "Statut: C"
   },
   {
     "id": "69ee74f104a937e68f51d5fc",
@@ -119944,7 +119944,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "08:48",
@@ -119952,7 +119952,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, + Médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb4257759e9871c501ca6",
@@ -119978,7 +119978,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772b5388a0e997442c3671",
     "patientName": "Jean-Pierre Broquet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "11:23",
@@ -119986,7 +119986,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 53,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69edb4248eee30b08a01761d",
@@ -119995,7 +119995,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "17:15",
@@ -120003,7 +120003,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 47,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins sNG, aliments + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb42395044574e4729f7c",
@@ -120114,7 +120114,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "18:30",
@@ -120122,7 +120122,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 17,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins+ médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb41da8d4d14abfcd96e9",
@@ -120199,7 +120199,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "08:20",
@@ -120207,7 +120207,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 47,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, SNG, stop + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb419c1de33f7a3ecb36c",
@@ -120216,7 +120216,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "18:10",
@@ -120224,7 +120224,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 42,
     "status": "validated",
     "kilometers": 0,
-    "notes": "SOins + entretien"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb4189d1a333b9e860b30",
@@ -120250,7 +120250,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "10:19",
@@ -120258,7 +120258,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics hygiène"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb417e33011d204d68fcb",
@@ -120267,7 +120267,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "19:00",
@@ -120275,7 +120275,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, insulines + médicaments"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb416603f0bc458fe43f9",
@@ -120284,7 +120284,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "12:13",
@@ -120292,7 +120292,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 39,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Soins, insuline"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb415c0598d5f8d0c8d8e",
@@ -120301,7 +120301,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "16:45",
@@ -120309,7 +120309,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + transport à domicile"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb4142782e28c9fa72031",
@@ -120471,7 +120471,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "09:44",
@@ -120479,7 +120479,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médics, insuline"
+    "notes": "Statut: C"
   },
   {
     "id": "69edb408c74ac1470d921a3f",
@@ -120709,7 +120709,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "12:03",
@@ -120717,7 +120717,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69edb3fe631214318a465689",
@@ -120794,7 +120794,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-27",
     "dayNumber": 27,
     "startTime": "10:48",
@@ -120802,7 +120802,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69edb3f9e1bed51b5254d63b",
@@ -122188,7 +122188,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "09:00",
@@ -122196,7 +122196,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 50,
     "status": "validated",
     "kilometers": 3.9,
-    "notes": "Douche, pansements, médics, aide repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb7fe956c392966f3752",
@@ -122375,7 +122375,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "17:30",
@@ -122383,7 +122383,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "validated",
     "kilometers": 4,
-    "notes": "sécu + surveil prise médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb76dcdf084ad89eef32",
@@ -122426,7 +122426,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773e5a9cdf39047748446a",
     "patientName": "Alain Rémy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "16:45",
@@ -122434,7 +122434,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 26,
     "status": "validated",
     "kilometers": 3.8,
-    "notes": "glycémie + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb7337bea84542fc826f",
@@ -122562,7 +122562,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "16:15",
@@ -122570,7 +122570,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics + surveillance"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb6b658f433560c72a29",
@@ -122613,7 +122613,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977b2bca7561a4c4726f990",
     "patientName": "Françoise Gerber",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "17:45",
@@ -122621,7 +122621,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 19,
     "status": "validated",
     "kilometers": 1.4,
-    "notes": "médics + soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb679d9e6b31ec49791f",
@@ -122715,7 +122715,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "09:45",
@@ -122723,7 +122723,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche, pansements, médics, aide repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb60544f83186eeb79bd",
@@ -122766,7 +122766,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "18:15",
@@ -122774,7 +122774,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 28,
     "status": "validated",
     "kilometers": 3.5,
-    "notes": "Soins, médicaments +hydratation/repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb5ef245480f82fa6bf2",
@@ -122783,7 +122783,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "18:45",
@@ -122791,7 +122791,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, médicaments +hydratation/repas"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb5dab2f95614a8a629b",
@@ -122851,7 +122851,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773b68bad689df2dd3980b",
     "patientName": "Leila Marti Chbani",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "07:45",
@@ -122859,7 +122859,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, glycémie, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb57b4d2df4a251b26a9",
@@ -122902,7 +122902,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "19:15",
@@ -122910,7 +122910,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 42,
     "status": "validated",
     "kilometers": 4.4,
-    "notes": "Soins + hygiène + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb55604ba3292b317f3a",
@@ -122919,7 +122919,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "08:15",
@@ -122927,7 +122927,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, toilette, + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb5476de92a52c3207c1",
@@ -122970,7 +122970,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-04-29",
     "dayNumber": 29,
     "startTime": "11:00",
@@ -122978,7 +122978,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 70,
     "status": "validated",
     "kilometers": 3.9,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69eefb522d9128a56e9cafd5",
@@ -123140,7 +123140,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "autre_activite",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "19:09",
@@ -123148,7 +123148,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Tel dans la journée de Mme DM, NM, Tess, et envoie des différentes ordonnances. "
+    "notes": "Statut: C"
   },
   {
     "id": "69f2ed6d61230d85c3c04268",
@@ -123157,7 +123157,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "N/A",
     "type": "rapport",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "07:55",
@@ -123165,7 +123165,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Rapport de Cécile hier soir "
+    "notes": "Statut: C"
   },
   {
     "id": "69ef098d13098d47540079b4",
@@ -123174,7 +123174,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "09:45",
@@ -123182,7 +123182,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 29,
     "status": "validated",
     "kilometers": 6.6,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69ef098c14e4418e48284088",
@@ -123276,7 +123276,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "16:28",
@@ -123284,7 +123284,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 38,
     "status": "validated",
     "kilometers": 0,
-    "notes": "soins + médics + transport CAT"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef0984a240a88685d35b7c",
@@ -123344,7 +123344,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "17:59",
@@ -123352,7 +123352,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 48,
     "status": "validated",
     "kilometers": 1.4,
-    "notes": "Soins, médics + tel"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef097e0bcd8ab316af6258",
@@ -123378,7 +123378,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "08:15",
@@ -123386,7 +123386,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 41,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + Stop aliment SNG + rinçage"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef097cc184dbc2a436849e",
@@ -123463,7 +123463,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f7451104101fddec36f",
     "patientName": "Nadia Schweizer",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "10:45",
@@ -123471,7 +123471,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 11,
     "status": "cancelled",
     "kilometers": 0,
-    "notes": "Soins, médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef09766d15f66aacff301f",
@@ -123531,7 +123531,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "09:00",
@@ -123539,7 +123539,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 23,
     "status": "validated",
     "kilometers": 6.4,
-    "notes": "glycémie + médics + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef09708f394fa83a1f2284",
@@ -123633,7 +123633,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "17:28",
@@ -123641,7 +123641,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 2.5,
-    "notes": "Soins médics + Pose aliment SNG + rinçage"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef096a6f993886be381d50",
@@ -123667,7 +123667,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "11:30",
@@ -123675,7 +123675,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 51,
     "status": "validated",
     "kilometers": 7.3,
-    "notes": "médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef09673523ed794e77d753",
@@ -123939,7 +123939,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "18:30",
@@ -123947,7 +123947,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 46,
     "status": "validated",
     "kilometers": 5.3,
-    "notes": "médics + insulines + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef09541bcc7b92940fabb2",
@@ -123990,7 +123990,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "17:03",
@@ -123998,7 +123998,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 21,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins+ médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef095110cc6d01ee167898",
@@ -124126,7 +124126,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "transport",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "10:21",
@@ -124134,7 +124134,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 41,
     "status": "validated",
     "kilometers": 18.1,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69e649f148e01be0ca6d07ac",
@@ -124177,7 +124177,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "11:15",
@@ -124185,7 +124185,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 24,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69c03e52110dbb8971254645",
@@ -124194,7 +124194,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-04-30",
     "dayNumber": 30,
     "startTime": "08:50",
@@ -124202,7 +124202,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 14,
     "status": "validated",
     "kilometers": 2.6,
-    "notes": "Soins, + Médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69f4abd02ad9afdd6cdd5922",
@@ -124296,7 +124296,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771c27455ba525b8921c22",
     "patientName": "Wanda Arnoux",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "10:45",
@@ -124304,7 +124304,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 47,
     "status": "validated",
     "kilometers": 5.3,
-    "notes": "TA/P + poids + hydratation peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef159b4fc105882797c0ad",
@@ -124398,7 +124398,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697728abb38b55a914ab6e23",
     "patientName": "Gregorio Bondi",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "09:00",
@@ -124406,7 +124406,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "validated",
     "kilometers": 2.4,
-    "notes": "aide réveil + médic + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1596c3ea4a5b818037ed",
@@ -124432,7 +124432,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773fa82f819fe79252d2a9",
     "patientName": "Madeleine Seiler Duc",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "08:15",
@@ -124440,7 +124440,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1595868d749f211adc17",
@@ -124551,7 +124551,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "698081df58ab070f3db25089",
     "patientName": "Patrick Suter",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "14:00",
@@ -124559,7 +124559,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 44,
     "status": "validated",
     "kilometers": 5,
-    "notes": "soins, médics, massages"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef158f90db1e0afc731097",
@@ -124585,7 +124585,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697790964c5bf13d8ba4c562",
     "patientName": "Liliane Lapaire",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "08:30",
@@ -124593,7 +124593,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 33,
     "status": "validated",
     "kilometers": 5.7,
-    "notes": "soins + surveil pris médic"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef158e976ef84a7f745e49",
@@ -124602,7 +124602,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6980a15523ced50ab3c17098",
     "patientName": "Marthe Moser",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "09:30",
@@ -124610,7 +124610,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 98,
     "status": "validated",
     "kilometers": 2.5,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef158df1e996e8bfade3d6",
@@ -124704,7 +124704,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a1b43385e8ae3b1c739",
     "patientName": "Teresa LISTA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "12:15",
@@ -124712,7 +124712,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 20,
     "status": "validated",
     "kilometers": 5.1,
-    "notes": "Piqure Ozempic"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1589eea8e26a213c0991",
@@ -124772,7 +124772,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "11:15",
@@ -124780,7 +124780,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "validated",
     "kilometers": 1.8,
-    "notes": "soins +chagt protection"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1586f88e849d6d913aab",
@@ -124823,7 +124823,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69a87894032473f0d8441d0a",
     "patientName": "Regula Faivet",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "10:13",
@@ -124831,7 +124831,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1583297a5c060cd57715",
@@ -124840,7 +124840,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977f050dc5063910503040e",
     "patientName": "Hassin Romdhani",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "10:00",
@@ -124848,7 +124848,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 120,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1583d5f70ea5053e2596",
@@ -124874,7 +124874,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6981fb5e35bccd62758b05e4",
     "patientName": "Horst WICHE",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "13:00",
@@ -124882,7 +124882,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 18,
-    "notes": "Médics + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1581b4a8960bc55e58c4",
@@ -124925,7 +124925,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "698a587c1787ed6db0581e4a",
     "patientName": "Lilly Wiche",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "13:30",
@@ -124933,7 +124933,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Médics + contrôle santé"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef157f94a170b2576bbd7e",
@@ -125231,7 +125231,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "17:30",
@@ -125239,7 +125239,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + soins trachéo"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef15702aa7a1e02490b310",
@@ -125248,7 +125248,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "11:20",
@@ -125256,7 +125256,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 41,
     "status": "validated",
     "kilometers": 5.1,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef156f47fc262d1febd787",
@@ -125282,7 +125282,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "07:45",
@@ -125290,7 +125290,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "toilette, médics, bas"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef156d025fe033313f2ce4",
@@ -125299,7 +125299,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697f4e397363dfbbd73af2ca",
     "patientName": "Elvira Hardy",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "11:45",
@@ -125307,7 +125307,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 25,
     "status": "validated",
     "kilometers": 1.9,
-    "notes": "Soins + toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef156cf54917581ae6a4ba",
@@ -125333,7 +125333,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697724f745ece1af235ca02a",
     "patientName": "Claude Boder",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-01",
     "dayNumber": 1,
     "startTime": "13:30",
@@ -125341,7 +125341,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 135,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58d6d8877c91c7faee0",
@@ -125384,7 +125384,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-02",
     "dayNumber": 2,
     "startTime": "18:40",
@@ -125392,7 +125392,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "pending",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69f5b89edf4f7e24610c8777",
@@ -125401,7 +125401,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-02",
     "dayNumber": 2,
     "startTime": "15:15",
@@ -125409,7 +125409,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 35,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69f5b87296bdf5a7fa11de6b",
@@ -125418,7 +125418,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773a804c5cdb088d8ee223",
     "patientName": "Nicole Mäder",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-02",
     "dayNumber": 2,
     "startTime": "10:45",
@@ -125426,7 +125426,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 32,
     "status": "validated",
     "kilometers": 1,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69f5b847a7a231961ee1b211",
@@ -125435,7 +125435,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697725ee9ed7bb94e9abec1f",
     "patientName": "Ariane Boillat",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-02",
     "dayNumber": 2,
     "startTime": "09:30",
@@ -125443,7 +125443,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69f5b81c928d2a87d41f42eb",
@@ -125452,7 +125452,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69771dbcdc101828fc7f86f8",
     "patientName": "Micheline Baume",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-02",
     "dayNumber": 2,
     "startTime": "09:00",
@@ -125460,7 +125460,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1d0a9d75ac9ff41cf821",
@@ -125860,7 +125860,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977576429fd64c0d66c4828",
     "patientName": "Franco Sandrini",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-02",
     "dayNumber": 2,
     "startTime": "08:45",
@@ -125868,7 +125868,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Douche, soins, pommade, boissons"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1cf8430687bc0dc28531",
@@ -126234,7 +126234,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-02",
     "dayNumber": 2,
     "startTime": "09:30",
@@ -126242,7 +126242,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "validated",
     "kilometers": 3,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1ce5305ef773a2093e5a",
@@ -126319,7 +126319,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-02",
     "dayNumber": 2,
     "startTime": "17:30",
@@ -126327,7 +126327,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins + soins trachéo"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58e198c85e756e33b60",
@@ -127118,7 +127118,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-03",
     "dayNumber": 3,
     "startTime": "17:45",
@@ -127126,7 +127126,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins + soins trachéo"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1d4177f49bf33fadaefc",
@@ -127135,7 +127135,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-03",
     "dayNumber": 3,
     "startTime": "10:45",
@@ -127143,7 +127143,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "validated",
     "kilometers": 0,
-    "notes": "Soins, trachéo, toilette"
+    "notes": "Statut: C"
   },
   {
     "id": "69ef1d4029d5ce45cf4a7a2c",
@@ -129175,7 +129175,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6973c10bda200214fef2cd35",
     "patientName": "Jacinthe Frauenknecht",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-05-05",
     "dayNumber": 5,
     "startTime": "08:00",
@@ -129183,7 +129183,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 27,
     "status": "planned",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69f7baa18271ead3c0356a4b",
@@ -129192,7 +129192,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-05-05",
     "dayNumber": 5,
     "startTime": "09:45",
@@ -129200,7 +129200,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 36,
     "status": "planned",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69f7baa168dfb43f278ad10c",
@@ -129209,7 +129209,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773f3f0c8aea284b89e6c5",
     "patientName": "Henriette Savaris",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-05-05",
     "dayNumber": 5,
     "startTime": "09:00",
@@ -129217,7 +129217,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 37,
     "status": "planned",
     "kilometers": 0,
-    "notes": "soins, médics +transport CAT"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69f7baa0d0cb7e0b0012c5fb",
@@ -129226,7 +129226,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d08c96e20a23d2ca8a77",
     "patientName": "Gisèle Favre",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-05-05",
     "dayNumber": 5,
     "startTime": "11:45",
@@ -129234,7 +129234,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: T/C"
   },
   {
     "id": "69f7ba9f40fd50e07b1e0a2f",
@@ -129277,7 +129277,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-05-05",
     "dayNumber": 5,
     "startTime": "11:15",
@@ -129285,7 +129285,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69f7ba9d68aa9dd3619d2708",
@@ -129294,7 +129294,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69bad73fec5306aeb320724f",
     "patientName": "Vérène RAMSEYER",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-05-05",
     "dayNumber": 5,
     "startTime": "08:30",
@@ -129302,7 +129302,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 13,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, + Médics"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69dfe58dd19a8566cc99e179",
@@ -129345,7 +129345,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "T/C",
     "date": "2026-05-05",
     "dayNumber": 5,
     "startTime": "10:30",
@@ -129353,7 +129353,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: T/C"
   },
   {
     "id": "69d797d4a746bdd1199f2bcc",
@@ -130467,7 +130467,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-07",
     "dayNumber": 7,
     "startTime": "18:45",
@@ -130475,7 +130475,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: I"
   },
   {
     "id": "69dfe58df6090e104a9c4898",
@@ -130484,7 +130484,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-07",
     "dayNumber": 7,
     "startTime": "15:30",
@@ -130492,7 +130492,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: I"
   },
   {
     "id": "69dfe4d628ebe05d116dd556",
@@ -130501,7 +130501,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-07",
     "dayNumber": 7,
     "startTime": "19:20",
@@ -130509,7 +130509,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: I"
   },
   {
     "id": "69dfe48413017e08fab587f1",
@@ -130518,7 +130518,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-07",
     "dayNumber": 7,
     "startTime": "10:35",
@@ -130526,7 +130526,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: I"
   },
   {
     "id": "69dfe415caefbb6a34afff5e",
@@ -130552,7 +130552,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-07",
     "dayNumber": 7,
     "startTime": "09:30",
@@ -130560,7 +130560,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: I"
   },
   {
     "id": "69c1255381c7c3e629c85701",
@@ -130603,7 +130603,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-08",
     "dayNumber": 8,
     "startTime": "11:00",
@@ -130611,7 +130611,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69e25a0dcc6adc69903b3893",
@@ -130654,7 +130654,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-08",
     "dayNumber": 8,
     "startTime": "18:45",
@@ -130662,7 +130662,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58d830a7e069d93a8ca",
@@ -130671,7 +130671,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-08",
     "dayNumber": 8,
     "startTime": "15:30",
@@ -130679,7 +130679,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d6f0475116198b4c4d",
@@ -130688,7 +130688,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-08",
     "dayNumber": 8,
     "startTime": "19:20",
@@ -130696,7 +130696,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe48426417e9230510fd1",
@@ -130705,7 +130705,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-08",
     "dayNumber": 8,
     "startTime": "10:35",
@@ -130713,7 +130713,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe41597b9d1887e5dbe80",
@@ -130739,7 +130739,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-08",
     "dayNumber": 8,
     "startTime": "09:30",
@@ -130747,7 +130747,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69cc0d7443d874005434cba3",
@@ -130756,7 +130756,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-08",
     "dayNumber": 8,
     "startTime": "17:30",
@@ -130764,7 +130764,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics + changt protections"
+    "notes": "Statut: C"
   },
   {
     "id": "69c1255312e06c54ea969c52",
@@ -130790,7 +130790,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "11:00",
@@ -130798,7 +130798,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfeb9acbaff002897a3676",
@@ -130807,7 +130807,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "07:15",
@@ -130815,7 +130815,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "toilette complète au lit, levers, hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe69612f34194396c309b",
@@ -130824,7 +130824,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "18:45",
@@ -130832,7 +130832,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58efe1317ae2c6a36ef",
@@ -130841,7 +130841,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "15:30",
@@ -130849,7 +130849,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d69587c2237a6fd67e",
@@ -130858,7 +130858,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "19:20",
@@ -130866,7 +130866,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe48447b733b20d0ab744",
@@ -130875,7 +130875,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "10:35",
@@ -130883,7 +130883,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4152eb73bdeb520984e",
@@ -130892,7 +130892,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "14:00",
@@ -130900,7 +130900,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, + changement protection, hydration peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe2b2a689e52edbb1d256",
@@ -130909,7 +130909,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "09:30",
@@ -130917,7 +130917,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c12553182b5d26e32682ba",
@@ -130926,7 +130926,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "11:45",
@@ -130934,7 +130934,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: I"
   },
   {
     "id": "69c11cad080ffd8de5f52265",
@@ -130943,7 +130943,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69b80a13f25ccc85ef44bd67",
     "patientName": "Frédéric HIRSCHI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-09",
     "dayNumber": 9,
     "startTime": "18:00",
@@ -130951,7 +130951,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins. semainier + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69e4ccac524d04a5ae55f246",
@@ -130960,7 +130960,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "11:00",
@@ -130968,7 +130968,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfeb9bb6adb12c3a941239",
@@ -130977,7 +130977,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "07:15",
@@ -130985,7 +130985,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "toilette complète au lit, levers, hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe6965fb8af8f65fa4616",
@@ -130994,7 +130994,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "18:45",
@@ -131002,7 +131002,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58d0ceff1c2956f6a13",
@@ -131011,7 +131011,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "15:30",
@@ -131019,7 +131019,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d627ee694211c22731",
@@ -131028,7 +131028,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "19:20",
@@ -131036,7 +131036,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe48456676ed075b3b3dc",
@@ -131045,7 +131045,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "10:35",
@@ -131053,7 +131053,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4154640140b4c154384",
@@ -131062,7 +131062,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "14:00",
@@ -131070,7 +131070,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, + changement protection, hydration peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe2b2d19a8566cc99df2c",
@@ -131079,7 +131079,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "09:30",
@@ -131087,7 +131087,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c12553ab6e91424e860ead",
@@ -131096,7 +131096,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-10",
     "dayNumber": 10,
     "startTime": "11:45",
@@ -131104,7 +131104,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: I"
   },
   {
     "id": "69f78aca93839633c386ac97",
@@ -131130,7 +131130,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69edbdde51ffdcfb70a1d930",
     "patientName": "Hans Schürch",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-11",
     "dayNumber": 11,
     "startTime": "14:00",
@@ -131138,7 +131138,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "planned",
     "kilometers": 0,
-    "notes": "ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69edbf2193efe7da9a08f3f4",
@@ -131147,7 +131147,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69edbdde51ffdcfb70a1d930",
     "patientName": "Hans Schürch",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-11",
     "dayNumber": 11,
     "startTime": "15:35",
@@ -131155,7 +131155,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 90,
     "status": "planned",
     "kilometers": 0,
-    "notes": "ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69e4ccac3efe999d76db3500",
@@ -131181,7 +131181,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-11",
     "dayNumber": 11,
     "startTime": "07:15",
@@ -131189,7 +131189,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "toilette complète au lit, levers, hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe696c72aadb36ce2886b",
@@ -131266,7 +131266,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-11",
     "dayNumber": 11,
     "startTime": "14:00",
@@ -131274,7 +131274,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, + changement protection, hydration peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe2b1871451db1598b605",
@@ -131606,7 +131606,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6972481fdb69619562d8e566",
     "patientName": "Chaignant-Gisiger Mariette",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-13",
     "dayNumber": 13,
     "startTime": "13:00",
@@ -131614,7 +131614,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69e4ccacf8817191de69ed13",
@@ -131759,7 +131759,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773d7c7091705880f43c30",
     "patientName": "Fiona Philaphandeth",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-13",
     "dayNumber": 13,
     "startTime": "14:15",
@@ -131767,7 +131767,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Menages sommaire "
+    "notes": "Statut: C"
   },
   {
     "id": "69c125537f4596a7c82e426a",
@@ -131776,7 +131776,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-13",
     "dayNumber": 13,
     "startTime": "11:45",
@@ -131784,7 +131784,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: C"
   },
   {
     "id": "695b7e1ed3e55cc20c3d43f3",
@@ -131810,7 +131810,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-14",
     "dayNumber": 14,
     "startTime": "11:00",
@@ -131818,7 +131818,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfeb9cf416739f7202cc65",
@@ -131844,7 +131844,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-14",
     "dayNumber": 14,
     "startTime": "18:45",
@@ -131852,7 +131852,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58ebea5612f8bfe19a3",
@@ -131861,7 +131861,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-14",
     "dayNumber": 14,
     "startTime": "15:30",
@@ -131869,7 +131869,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d6c933634cb2428807",
@@ -131878,7 +131878,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-14",
     "dayNumber": 14,
     "startTime": "19:20",
@@ -131886,7 +131886,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe484d5704ab1fae377dc",
@@ -131895,7 +131895,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-14",
     "dayNumber": 14,
     "startTime": "10:35",
@@ -131903,7 +131903,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe41667b1f152a21f4397",
@@ -131929,7 +131929,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-14",
     "dayNumber": 14,
     "startTime": "09:30",
@@ -131937,7 +131937,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69cc0d749645c21e0be54c85",
@@ -131946,7 +131946,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69773afb427e67d6cb6b1d19",
     "patientName": "René Marti",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-14",
     "dayNumber": 14,
     "startTime": "17:30",
@@ -131954,7 +131954,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics + changt protections"
+    "notes": "Statut: C"
   },
   {
     "id": "69c125539eb9c5c9097dec72",
@@ -131980,7 +131980,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-15",
     "dayNumber": 15,
     "startTime": "11:00",
@@ -131988,7 +131988,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfeb9a4e5346ef8c00dc67",
@@ -132014,7 +132014,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-15",
     "dayNumber": 15,
     "startTime": "18:45",
@@ -132022,7 +132022,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58e9763b0c7d6c7f878",
@@ -132031,7 +132031,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-15",
     "dayNumber": 15,
     "startTime": "15:30",
@@ -132039,7 +132039,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d640e1ed979582763a",
@@ -132048,7 +132048,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-15",
     "dayNumber": 15,
     "startTime": "19:20",
@@ -132056,7 +132056,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4846ebe9d571b119ade",
@@ -132065,7 +132065,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-15",
     "dayNumber": 15,
     "startTime": "10:35",
@@ -132073,7 +132073,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe415830a7e069d93a72c",
@@ -132099,7 +132099,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-15",
     "dayNumber": 15,
     "startTime": "09:30",
@@ -132107,7 +132107,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c12553cb8cbbbb6a9ab842",
@@ -132133,7 +132133,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-16",
     "dayNumber": 16,
     "startTime": "11:00",
@@ -132141,7 +132141,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfeb9a7d7fa678dd0f0d76",
@@ -132167,7 +132167,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-16",
     "dayNumber": 16,
     "startTime": "18:45",
@@ -132175,7 +132175,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58d473ca1a94532bdce",
@@ -132184,7 +132184,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-16",
     "dayNumber": 16,
     "startTime": "15:30",
@@ -132192,7 +132192,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d6950dd7f7ea2e69bd",
@@ -132201,7 +132201,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-16",
     "dayNumber": 16,
     "startTime": "19:20",
@@ -132209,7 +132209,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe484910e90443d9bcf4d",
@@ -132218,7 +132218,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-16",
     "dayNumber": 16,
     "startTime": "10:35",
@@ -132226,7 +132226,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4160921560717b12389",
@@ -132252,7 +132252,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-16",
     "dayNumber": 16,
     "startTime": "09:30",
@@ -132260,7 +132260,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c125531de9038b79c7fffc",
@@ -132269,7 +132269,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-16",
     "dayNumber": 16,
     "startTime": "11:45",
@@ -132277,7 +132277,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: I"
   },
   {
     "id": "69c11cad059a6ae585febcdd",
@@ -132286,7 +132286,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69b80a13f25ccc85ef44bd67",
     "patientName": "Frédéric HIRSCHI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-16",
     "dayNumber": 16,
     "startTime": "18:00",
@@ -132294,7 +132294,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins. semainier + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69e4ccacbc32d1b0ca45511a",
@@ -132303,7 +132303,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-17",
     "dayNumber": 17,
     "startTime": "11:00",
@@ -132311,7 +132311,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfeb9b922ce466083db1b4",
@@ -132337,7 +132337,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-17",
     "dayNumber": 17,
     "startTime": "18:45",
@@ -132345,7 +132345,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58d9f53980af5ebcbd6",
@@ -132354,7 +132354,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-17",
     "dayNumber": 17,
     "startTime": "15:30",
@@ -132362,7 +132362,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d6bbf0c9dcdb881db1",
@@ -132371,7 +132371,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-17",
     "dayNumber": 17,
     "startTime": "19:20",
@@ -132379,7 +132379,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe484ae63932fd19d3c9d",
@@ -132388,7 +132388,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-17",
     "dayNumber": 17,
     "startTime": "10:35",
@@ -132396,7 +132396,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe415604e1791d5b28cf6",
@@ -132422,7 +132422,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-17",
     "dayNumber": 17,
     "startTime": "09:30",
@@ -132430,7 +132430,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c12553810e7bfd2dba01e2",
@@ -132439,7 +132439,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-17",
     "dayNumber": 17,
     "startTime": "11:45",
@@ -132447,7 +132447,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: I"
   },
   {
     "id": "69f78acad6dfb76fff4da221",
@@ -132490,7 +132490,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-18",
     "dayNumber": 18,
     "startTime": "07:15",
@@ -132498,7 +132498,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "toilette complète au lit, levers, hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe6964d49f56efc6b2a1b",
@@ -132575,7 +132575,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-18",
     "dayNumber": 18,
     "startTime": "14:00",
@@ -132583,7 +132583,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, + changement protection, hydration peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe2b1afd85728405a868d",
@@ -132609,7 +132609,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-18",
     "dayNumber": 18,
     "startTime": "11:45",
@@ -132617,7 +132617,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: C"
   },
   {
     "id": "695b7d86f34c1292d0f0a1bc",
@@ -132660,7 +132660,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-19",
     "dayNumber": 19,
     "startTime": "07:15",
@@ -132668,7 +132668,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "toilette complète au lit, levers, hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe69695c19627d4dad470",
@@ -132745,7 +132745,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-19",
     "dayNumber": 19,
     "startTime": "14:00",
@@ -132753,7 +132753,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, + changement protection, hydration peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe2b19178c2a1d3308a98",
@@ -132847,7 +132847,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-19",
     "dayNumber": 19,
     "startTime": "11:45",
@@ -132855,7 +132855,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: C"
   },
   {
     "id": "69c11cad69d33c8c7a1628d0",
@@ -133119,7 +133119,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69772dfa3b4f3d463e285737",
     "patientName": "Charlotte Burnier",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-20",
     "dayNumber": 20,
     "startTime": "11:00",
@@ -133127,7 +133127,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 120,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "695b7e1ed3e55cc20c3d43f4",
@@ -133136,7 +133136,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977354d0a36b04f3a8a89f9",
     "patientName": "Dominique Güder",
     "type": "menages",
-    "code": "",
+    "code": "C",
     "date": "2026-05-20",
     "dayNumber": 20,
     "startTime": "14:00",
@@ -133144,7 +133144,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 180,
     "status": "pending",
     "kilometers": 0,
-    "notes": "Ménages"
+    "notes": "Statut: C"
   },
   {
     "id": "69e4ccac4124361452041c73",
@@ -133153,7 +133153,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-21",
     "dayNumber": 21,
     "startTime": "11:00",
@@ -133161,7 +133161,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfeb9b2d101531fb05d534",
@@ -133306,7 +133306,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-22",
     "dayNumber": 22,
     "startTime": "11:00",
@@ -133314,7 +133314,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfeb9b8bb0c18756406749",
@@ -133340,7 +133340,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-22",
     "dayNumber": 22,
     "startTime": "18:45",
@@ -133348,7 +133348,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58d1cb55bd08e48a4e7",
@@ -133357,7 +133357,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-22",
     "dayNumber": 22,
     "startTime": "15:30",
@@ -133365,7 +133365,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d6e1cc3645192da475",
@@ -133374,7 +133374,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-22",
     "dayNumber": 22,
     "startTime": "19:20",
@@ -133382,7 +133382,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4848a5dc76791b31ef6",
@@ -133391,7 +133391,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-22",
     "dayNumber": 22,
     "startTime": "10:35",
@@ -133399,7 +133399,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe415a40184e0fb9d050f",
@@ -133425,7 +133425,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-22",
     "dayNumber": 22,
     "startTime": "09:30",
@@ -133433,7 +133433,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c12553a3d5f31f6ddd4b83",
@@ -133459,7 +133459,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-23",
     "dayNumber": 23,
     "startTime": "11:00",
@@ -133467,7 +133467,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: I"
   },
   {
     "id": "69dfeb9a42b140d5847df6e4",
@@ -133493,7 +133493,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-23",
     "dayNumber": 23,
     "startTime": "18:45",
@@ -133501,7 +133501,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58dbe2ded168ed2b91c",
@@ -133510,7 +133510,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-23",
     "dayNumber": 23,
     "startTime": "15:30",
@@ -133518,7 +133518,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d6d64a0d25f8603333",
@@ -133527,7 +133527,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-23",
     "dayNumber": 23,
     "startTime": "19:20",
@@ -133535,7 +133535,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe484a78d5aedaf1f1ca7",
@@ -133544,7 +133544,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-23",
     "dayNumber": 23,
     "startTime": "10:35",
@@ -133552,7 +133552,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4164114d7e05c2e8dc8",
@@ -133578,7 +133578,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-23",
     "dayNumber": 23,
     "startTime": "09:30",
@@ -133586,7 +133586,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c12553bf7087d3d9c69103",
@@ -133612,7 +133612,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69b80a13f25ccc85ef44bd67",
     "patientName": "Frédéric HIRSCHI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-23",
     "dayNumber": 23,
     "startTime": "18:00",
@@ -133620,7 +133620,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins. semainier + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69e4ccac59836e68e4e566f8",
@@ -133629,7 +133629,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-24",
     "dayNumber": 24,
     "startTime": "11:00",
@@ -133637,7 +133637,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: I"
   },
   {
     "id": "69dfeb9a6342369b747350b5",
@@ -133663,7 +133663,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-24",
     "dayNumber": 24,
     "startTime": "18:45",
@@ -133671,7 +133671,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58ee09113a704a7a95f",
@@ -133680,7 +133680,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-24",
     "dayNumber": 24,
     "startTime": "15:30",
@@ -133688,7 +133688,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d656d77130a796f269",
@@ -133697,7 +133697,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-24",
     "dayNumber": 24,
     "startTime": "19:20",
@@ -133705,7 +133705,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe484f9846bcd158eb7e3",
@@ -133714,7 +133714,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-24",
     "dayNumber": 24,
     "startTime": "10:35",
@@ -133722,7 +133722,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe415cefd5e1ebe1910da",
@@ -133748,7 +133748,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-24",
     "dayNumber": 24,
     "startTime": "09:30",
@@ -133756,7 +133756,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c1255381f9c6e2110ed585",
@@ -133782,7 +133782,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977c5091930bf3f4fb7faa4",
     "patientName": "Chijioke Jerry Ugwu",
     "type": "soins",
-    "code": "",
+    "code": "V",
     "date": "2026-05-25",
     "dayNumber": 25,
     "startTime": "07:50",
@@ -133790,7 +133790,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 15,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins + insuline + Ozempic + TA/P et poids"
+    "notes": "Statut: V"
   },
   {
     "id": "69edbf21d8ad29ac329a0369",
@@ -133816,7 +133816,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "V",
     "date": "2026-05-25",
     "dayNumber": 25,
     "startTime": "11:00",
@@ -133824,7 +133824,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: V"
   },
   {
     "id": "69dfeb9aec0b3e0347adc0c2",
@@ -134003,7 +134003,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "V",
     "date": "2026-05-26",
     "dayNumber": 26,
     "startTime": "11:00",
@@ -134011,7 +134011,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: V"
   },
   {
     "id": "69dfeb9a27155d52f0ba056d",
@@ -134173,7 +134173,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "",
     "patientName": "Antonella Cardinali",
     "type": "menages",
-    "code": "",
+    "code": "V",
     "date": "2026-05-26",
     "dayNumber": 26,
     "startTime": "13:30",
@@ -134181,7 +134181,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 80,
     "status": "planned",
     "kilometers": 0,
-    "notes": ""
+    "notes": "Statut: V"
   },
   {
     "id": "69c125534389162a902b0baf",
@@ -134275,7 +134275,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "V",
     "date": "2026-05-27",
     "dayNumber": 27,
     "startTime": "11:00",
@@ -134283,7 +134283,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: V"
   },
   {
     "id": "69dfeb9b807a13615c288a5b",
@@ -134479,7 +134479,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "V",
     "date": "2026-05-28",
     "dayNumber": 28,
     "startTime": "11:00",
@@ -134487,7 +134487,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: V"
   },
   {
     "id": "69dfeb9a5f144dfcf18eae7a",
@@ -134615,7 +134615,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-28",
     "dayNumber": 28,
     "startTime": "11:45",
@@ -134623,7 +134623,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: I"
   },
   {
     "id": "69ef15e463e60ace2a1776ee",
@@ -134649,7 +134649,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "V",
     "date": "2026-05-29",
     "dayNumber": 29,
     "startTime": "11:00",
@@ -134657,7 +134657,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: V"
   },
   {
     "id": "69dfeb9b6f0d9d81c198f8b7",
@@ -134802,7 +134802,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977d49fbd7a93ef74970c29",
     "patientName": "Clotilde Christe",
     "type": "soins",
-    "code": "",
+    "code": "I",
     "date": "2026-05-29",
     "dayNumber": 29,
     "startTime": "11:45",
@@ -134810,7 +134810,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 5,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Appel-soins"
+    "notes": "Statut: I"
   },
   {
     "id": "69e4ccace2b421dc56a4fec9",
@@ -134819,7 +134819,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "V",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "11:00",
@@ -134827,7 +134827,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: V"
   },
   {
     "id": "69dfeb9b285e8c043098bdae",
@@ -134836,7 +134836,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "07:15",
@@ -134844,7 +134844,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "toilette complète au lit, levers, hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe696cffad8abf7e26022",
@@ -134853,7 +134853,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "18:45",
@@ -134861,7 +134861,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58dbf7828cc372b4241",
@@ -134870,7 +134870,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "15:30",
@@ -134878,7 +134878,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d62d101531fb05d285",
@@ -134887,7 +134887,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "19:20",
@@ -134895,7 +134895,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4849fb640491d7d72da",
@@ -134904,7 +134904,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "10:35",
@@ -134912,7 +134912,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4152f832e2f6bbd9c3e",
@@ -134921,7 +134921,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "14:00",
@@ -134929,7 +134929,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, + changement protection, hydration peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe2b27fb98a67f0ee7dc8",
@@ -134938,7 +134938,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "09:30",
@@ -134946,7 +134946,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69cc0d749a32d8f8589e4691",
@@ -134989,7 +134989,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69b80a13f25ccc85ef44bd67",
     "patientName": "Frédéric HIRSCHI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-30",
     "dayNumber": 30,
     "startTime": "18:00",
@@ -134997,7 +134997,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 45,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins. semainier + douche"
+    "notes": "Statut: C"
   },
   {
     "id": "69e4ccacbe3eb9e9e039f15b",
@@ -135006,7 +135006,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "6977434d21ea462c5bd7147a",
     "patientName": "Bernard Verdan",
     "type": "soins",
-    "code": "",
+    "code": "V",
     "date": "2026-05-31",
     "dayNumber": 31,
     "startTime": "11:00",
@@ -135014,7 +135014,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, Trachéo + médics"
+    "notes": "Statut: V"
   },
   {
     "id": "69dfeb9aac192d44f6f1c03e",
@@ -135023,7 +135023,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-31",
     "dayNumber": 31,
     "startTime": "07:15",
@@ -135031,7 +135031,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "toilette complète au lit, levers, hygiènes"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe696bdd277f306fb6d22",
@@ -135040,7 +135040,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-31",
     "dayNumber": 31,
     "startTime": "18:45",
@@ -135048,7 +135048,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, toilettes, hydratation peau, O2, instal. au lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe58d33dfd28970e74528",
@@ -135057,7 +135057,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-31",
     "dayNumber": 31,
     "startTime": "15:30",
@@ -135065,7 +135065,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Changement position + changt protection + boire"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe4d6b7ebbeba22986e8c",
@@ -135074,7 +135074,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-31",
     "dayNumber": 31,
     "startTime": "19:20",
@@ -135082,7 +135082,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, médics, installation lit"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe484682c82ee8e3472bc",
@@ -135091,7 +135091,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "697520dd4bcea2d26c4acde1",
     "patientName": "Mireille DIEZI",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-31",
     "dayNumber": 31,
     "startTime": "10:35",
@@ -135099,7 +135099,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 40,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins hygiène, + médics, installation"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe415b6435a1200fc7aa9",
@@ -135108,7 +135108,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-31",
     "dayNumber": 31,
     "startTime": "14:00",
@@ -135116,7 +135116,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 30,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Soins, + changement protection, hydration peau"
+    "notes": "Statut: C"
   },
   {
     "id": "69dfe2b284230fd9e23dac81",
@@ -135125,7 +135125,7 @@ export const YEAR_2026_PRESTATIONS = [
     "patientId": "69dd03bfa63323c25ee4b7bc",
     "patientName": "Serafino COSTANZA",
     "type": "soins",
-    "code": "",
+    "code": "C",
     "date": "2026-05-31",
     "dayNumber": 31,
     "startTime": "09:30",
@@ -135133,7 +135133,7 @@ export const YEAR_2026_PRESTATIONS = [
     "durationMinutes": 60,
     "status": "planned",
     "kilometers": 0,
-    "notes": "Douche/Toilette complète au lit, hydratation, médics, O2"
+    "notes": "Statut: C"
   },
   {
     "id": "69c12553da0ff4ed4b96c9d5",
@@ -141645,5 +141645,11514 @@ export const YEAR_2026_PRESTATIONS = [
     "status": "pending",
     "kilometers": 0,
     "notes": "Ménages"
+  },
+  {
+    "id": "manual_2026-01-01_6954518a8bc7e8a7993ad994_T",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-01",
+    "dayNumber": 1,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-01_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-01",
+    "dayNumber": 1,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-01_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-03_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-04_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-11_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-12_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-12",
+    "dayNumber": 12,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-12_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-14_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-15_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-16_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-16",
+    "dayNumber": 16,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-16_695910b6b82a5dc31842fb92_T",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-16",
+    "dayNumber": 16,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-16_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-17_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-18_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-18_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-19_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-19",
+    "dayNumber": 19,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-19_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-19_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-20_695910b6b82a5dc31842fb92_T",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-21_6954518a8bc7e8a7993ad994_T",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-21_695910b6b82a5dc31842fb92_T",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-23_695910b6b82a5dc31842fb92_T",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-23",
+    "dayNumber": 23,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-23_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-23",
+    "dayNumber": 23,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-24_6954518a8bc7e8a7993ad994_T/C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "T/C",
+    "date": "2026-01-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: T/C"
+  },
+  {
+    "id": "manual_2026-01-24_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-24_695910b6b82a5dc31842fb92_T",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-25_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-25_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-25",
+    "dayNumber": 25,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-26_695910b6b82a5dc31842fb92_T",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-26_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-26_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-28_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-01-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-01-28_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-01-31_6954518a8bc7e8a7993ad996_T/C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "T/C",
+    "date": "2026-01-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: T/C"
+  },
+  {
+    "id": "manual_2026-01-31_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-01-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-01_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-01_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-01_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-01_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-01_695439049611f853eb38c1e6_C",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-02_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-02_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-02_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-03_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-03_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-03",
+    "dayNumber": 3,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-03_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-03_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-04_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-04_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-04_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-04_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-04_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-05_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-05_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-05",
+    "dayNumber": 5,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-05_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-05_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-05_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-06_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-06_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-06",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-06_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-06_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-06_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-07_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-07_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-07_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-07_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-07_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-08_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-08_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-08_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-08_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-08_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-09_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-09_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-09_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-10_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-10_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-10_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-10_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-10_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-11_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-11_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-12_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-12_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-12_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-12_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-13_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-13_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-13_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-13",
+    "dayNumber": 13,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-13_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-14_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-14_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-14_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-14_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-14_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-14_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-14_695439049611f853eb38c1e6_T/C",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "T/C",
+    "date": "2026-02-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: T/C"
+  },
+  {
+    "id": "manual_2026-02-15_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-15_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-15_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-15_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-15_695487a24ff46a7407f02a55_V",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-16_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-16_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-16_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-16_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-16",
+    "dayNumber": 16,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-17_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-17_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-17_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-17_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-18_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-18_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-18_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-19_6954518a8bc7e8a7993ad996_T/C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "T/C",
+    "date": "2026-02-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: T/C"
+  },
+  {
+    "id": "manual_2026-02-19_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-19_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-02-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-02-19_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-20_69591211211f3faa38fb2c78_V",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-02-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-02-20_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-02-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-02-20_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-21_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-21_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-02-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-02-21_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-02-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-02-21_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-22_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-22_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-22_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-02-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-02-22_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-02-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-02-22_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-23_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-23_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-23_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-02-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-02-23_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-24_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-24_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-24_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-02-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-02-25_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-25",
+    "dayNumber": 25,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-25_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-02-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-02-25_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-02-25",
+    "dayNumber": 25,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-02-25_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-25",
+    "dayNumber": 25,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-26_6954518a8bc7e8a7993ad996_T/C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "T/C",
+    "date": "2026-02-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: T/C"
+  },
+  {
+    "id": "manual_2026-02-26_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-02-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-02-26_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-27_6954518a8bc7e8a7993ad996_T/C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "T/C",
+    "date": "2026-02-27",
+    "dayNumber": 27,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: T/C"
+  },
+  {
+    "id": "manual_2026-02-27_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-02-27",
+    "dayNumber": 27,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-02-27_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-27",
+    "dayNumber": 27,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-28_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-28_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-28_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-28_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-02-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-02-28_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-02-28_695439049611f853eb38c1e6_C",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-02-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-02_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-02_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-02_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-03_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-03",
+    "dayNumber": 3,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-03_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-03_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-04_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-04_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-04_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-04_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-05_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-05_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-05_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-05_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-05",
+    "dayNumber": 5,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-06_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-06",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-06_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-06_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-07_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-07",
+    "dayNumber": 7,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-07_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-07_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-07_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-07_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-08_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-08",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-08_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-08_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-08_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-08",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-08_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-08_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-09_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-09_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-09_695910b6b82a5dc31842fb92_V",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-09_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-10_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-10_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-10_695910b6b82a5dc31842fb92_V",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-10_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-11_6954518a8bc7e8a7993ad994_T",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-11",
+    "dayNumber": 11,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-11_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-11_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-11_695910b6b82a5dc31842fb92_V",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-11_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-12_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-12_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-12_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-12_695910b6b82a5dc31842fb92_V",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-13_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-13_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-13_695910b6b82a5dc31842fb92_V",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-13_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-14_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-14_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-14_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-14_695910b6b82a5dc31842fb92_V",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-14_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-15_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-15_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-15_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-15_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-15_695910b6b82a5dc31842fb92_V",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-16_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-16_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-16_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-16_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-17_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-17_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-17_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-17_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-17",
+    "dayNumber": 17,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-18_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-18_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-18_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-18_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-19_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-19_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-19_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-19_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-19",
+    "dayNumber": 19,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-20_6954518a8bc7e8a7993ad994_T",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-20_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-20_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-20_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-20_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-21_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-21_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-21_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-21_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-21_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-22_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-03-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-03-22_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-22_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-22_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-22_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-22_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-23_6954518a8bc7e8a7993ad996_V",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-03-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-03-23_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-03-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-03-23_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-23",
+    "dayNumber": 23,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-23_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-23",
+    "dayNumber": 23,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-24_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-24_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-24_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-24_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-25_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-25_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-25",
+    "dayNumber": 25,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-25_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-26_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-26_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-27_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-27",
+    "dayNumber": 27,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-27_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-28_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-28_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-28_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-28_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-28_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-29_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-29_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-29",
+    "dayNumber": 29,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-29_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-03-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-03-29_695439049611f853eb38c1e6_C",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-29",
+    "dayNumber": 29,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-30_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-30_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-03-30_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "",
+    "date": "2026-03-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-03-30_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "",
+    "date": "2026-03-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-03-30_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-03-31_6954518a8bc7e8a7993ad994_V",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-31_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-03-31_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-03-31_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-03-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-03-31_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "",
+    "date": "2026-03-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-04-01_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-01_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-01_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-01_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-02_6954518a8bc7e8a7993ad994_T",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-02",
+    "dayNumber": 2,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-02_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-02_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-02_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-03_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-03",
+    "dayNumber": 3,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-03_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-03",
+    "dayNumber": 3,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-03_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-03_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-03",
+    "dayNumber": 3,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-04_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-04_695458698612bc42000039c6_V",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "V",
+    "date": "2026-04-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: V"
+  },
+  {
+    "id": "manual_2026-04-04_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-04_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-04-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-04-04_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-04_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-05_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-05_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-05_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-05_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-04-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-04-05_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-06_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-06_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-06_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-06_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-06",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-06_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-06",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-06_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-06",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-07_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-07_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-07_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-07",
+    "dayNumber": 7,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-07_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-08_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-08_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-08",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-08_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-08_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-08",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-08_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-09_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-09_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-09_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-09",
+    "dayNumber": 9,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-10_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-10_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-10",
+    "dayNumber": 10,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-10_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-10",
+    "dayNumber": 10,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-10_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-10",
+    "dayNumber": 10,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-11_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-11_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-11_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-11_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-11_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-11_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-12_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-12_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-12_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-12_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-12_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-13_695916eccde7aba036fcc63f_T/C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "T/C",
+    "date": "2026-04-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: T/C"
+  },
+  {
+    "id": "manual_2026-04-13_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-13",
+    "dayNumber": 13,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-13_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-13_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-13_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-14_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-14",
+    "dayNumber": 14,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-14_695916eccde7aba036fcc63f_D",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "D",
+    "date": "2026-04-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: D"
+  },
+  {
+    "id": "manual_2026-04-14_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-14_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-04-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-04-14_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-14_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-14",
+    "dayNumber": 14,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-15_6954518a8bc7e8a7993ad996_M",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-04-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-04-15_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-15_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-15_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-15_69550d54b0d33b799caeef6f_M",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-04-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-04-15_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-15_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-15_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-16_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-16_6954518a8bc7e8a7993ad996_M",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-04-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-04-16_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-16_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-16",
+    "dayNumber": 16,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-16_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-16_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-17_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-17_6954518a8bc7e8a7993ad996_M",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-04-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-04-17_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-17",
+    "dayNumber": 17,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-17_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-17",
+    "dayNumber": 17,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-17_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-17_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-18_6954518a8bc7e8a7993ad996_M",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-04-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-04-18_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-18_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-18_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-18_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-18_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-19_6954518a8bc7e8a7993ad996_M",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "M",
+    "date": "2026-04-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: M"
+  },
+  {
+    "id": "manual_2026-04-19_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-19_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-19_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-19",
+    "dayNumber": 19,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-19_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-19_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-19",
+    "dayNumber": 19,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-19_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-20_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-20_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-20_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-20_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-20_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-20_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-21_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-21_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-21_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-21_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-21_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-22_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-22_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-22_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-22_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-22_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-22_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-23_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-04-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-04-23_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-23",
+    "dayNumber": 23,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-23_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-23_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-23_695487a24ff46a7407f02a55_T",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-23",
+    "dayNumber": 23,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-24_6954518a8bc7e8a7993ad994_I",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-04-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-04-24_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-24_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-24_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-24_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-24_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-24_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-25_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-25",
+    "dayNumber": 25,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-25_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-25",
+    "dayNumber": 25,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-25_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-25_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-25",
+    "dayNumber": 25,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-25_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-25_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-26_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-26_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-26_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-26_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-26_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-26_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-26_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-27_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-27",
+    "dayNumber": 27,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-27_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-27_69591211211f3faa38fb2c78_T",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-27_695910b6b82a5dc31842fb92_T",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-27_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-27_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-27",
+    "dayNumber": 27,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-27_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-28_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-28_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-28_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-28_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-28_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-29_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-29",
+    "dayNumber": 29,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-29_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-29_695910b6b82a5dc31842fb92_C",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-29",
+    "dayNumber": 29,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-29_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-29_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-29",
+    "dayNumber": 29,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-29_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-30_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-30_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-30_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-04-30_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-30",
+    "dayNumber": 30,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-30_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-04-30",
+    "dayNumber": 30,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-04-30_695487a24ff46a7407f02a55_C",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-04-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-01_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-01_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-01_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-01",
+    "dayNumber": 1,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-01_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-01",
+    "dayNumber": 1,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-01_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-01",
+    "dayNumber": 1,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-01_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-01",
+    "dayNumber": 1,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-01_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-01",
+    "dayNumber": 1,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-02_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-02_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-02_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-02",
+    "dayNumber": 2,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-02_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-02_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-02_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-02_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-02",
+    "dayNumber": 2,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-03_6954518a8bc7e8a7993ad994_C",
+    "employeeId": "6954518a8bc7e8a7993ad994",
+    "employeeName": "Apolline Lussiez",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-03_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-03_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-03",
+    "dayNumber": 3,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-03_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-03_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-03_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-03_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-03_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-03",
+    "dayNumber": 3,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-04_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-04_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-04_69591211211f3faa38fb2c78_C",
+    "employeeId": "69591211211f3faa38fb2c78",
+    "employeeName": "Luam Mernigsteab",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-04_695910b6b82a5dc31842fb92_I",
+    "employeeId": "695910b6b82a5dc31842fb92",
+    "employeeName": "Ophélie Griselli",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-05-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-05-04_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-04_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-04",
+    "dayNumber": 4,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-04_695487a24ff46a7407f02a55_I",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-05-04",
+    "dayNumber": 4,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-05-05_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-05_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-05_manal_hamlaoui_id_T",
+    "employeeId": "manal_hamlaoui_id",
+    "employeeName": "Manal Hamlaoui",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-05",
+    "dayNumber": 5,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-05_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-05_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-05",
+    "dayNumber": 5,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-05_695487a24ff46a7407f02a55_I",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-05-05",
+    "dayNumber": 5,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-05-06_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-06_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-06",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-06_manal_hamlaoui_id_T",
+    "employeeId": "manal_hamlaoui_id",
+    "employeeName": "Manal Hamlaoui",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-06",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-06_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-06",
+    "dayNumber": 6,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-06_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-06_695487a24ff46a7407f02a55_I",
+    "employeeId": "695487a24ff46a7407f02a55",
+    "employeeName": "Valérie Ename",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "I",
+    "date": "2026-05-06",
+    "dayNumber": 6,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: I"
+  },
+  {
+    "id": "manual_2026-05-07_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-07_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-07_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-07_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-07_manal_hamlaoui_id_T",
+    "employeeId": "manal_hamlaoui_id",
+    "employeeName": "Manal Hamlaoui",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-07_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-07_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-07_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-07_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-07_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-07",
+    "dayNumber": 7,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-08_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-08_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-08_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-08",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-08_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-08",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-08_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-08",
+    "dayNumber": 8,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-08_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-08",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-08_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-08",
+    "dayNumber": 8,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-09_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-09_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-09_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-09_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-09_manal_hamlaoui_id_C",
+    "employeeId": "manal_hamlaoui_id",
+    "employeeName": "Manal Hamlaoui",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-09_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-09_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-09_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-09_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-09",
+    "dayNumber": 9,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-10_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-10_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-10_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-10_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-10_manal_hamlaoui_id_C",
+    "employeeId": "manal_hamlaoui_id",
+    "employeeName": "Manal Hamlaoui",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-10_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-10_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-10_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-10_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-10_695439049611f853eb38c1e6_C",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-10",
+    "dayNumber": 10,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-11_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-11_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-11",
+    "dayNumber": 11,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-11_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-11",
+    "dayNumber": 11,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-11_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-11",
+    "dayNumber": 11,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-11_manal_hamlaoui_id_T",
+    "employeeId": "manal_hamlaoui_id",
+    "employeeName": "Manal Hamlaoui",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-11",
+    "dayNumber": 11,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-11_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-11",
+    "dayNumber": 11,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-11_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-11",
+    "dayNumber": 11,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-11_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-11",
+    "dayNumber": 11,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-12_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-12_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-12_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-12",
+    "dayNumber": 12,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-12_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-12",
+    "dayNumber": 12,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-12_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-12",
+    "dayNumber": 12,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-13_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-13",
+    "dayNumber": 13,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-13_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-13_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-13_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-13",
+    "dayNumber": 13,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-13_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-13",
+    "dayNumber": 13,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-13_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-13",
+    "dayNumber": 13,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-13_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-13",
+    "dayNumber": 13,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-14_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-14",
+    "dayNumber": 14,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-14_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-14",
+    "dayNumber": 14,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-14_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-14",
+    "dayNumber": 14,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-14_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-14",
+    "dayNumber": 14,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-14_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-14_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-14",
+    "dayNumber": 14,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-14_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-14",
+    "dayNumber": 14,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-14_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-14",
+    "dayNumber": 14,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-15_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-15_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-15_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-15_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-15_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-15_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-15_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-15_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-15_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-15",
+    "dayNumber": 15,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-16_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-16_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-16_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-16",
+    "dayNumber": 16,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-16_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-16_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-16_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-16",
+    "dayNumber": 16,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-16_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-16",
+    "dayNumber": 16,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-16_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-16",
+    "dayNumber": 16,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-17_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-17_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-17_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-17_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-17_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-17_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-17_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-17_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-17_695439049611f853eb38c1e6_C",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-17",
+    "dayNumber": 17,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-18_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-18_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-18_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-18_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-18_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-18_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-18_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-18",
+    "dayNumber": 18,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-18_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-18",
+    "dayNumber": 18,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-19_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-19",
+    "dayNumber": 19,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-19_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-19_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-19",
+    "dayNumber": 19,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-19_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-19",
+    "dayNumber": 19,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-19_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-19",
+    "dayNumber": 19,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-19_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-19",
+    "dayNumber": 19,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-20_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-20_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-20_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-20",
+    "dayNumber": 20,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-20_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-20_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-20_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-20_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-20",
+    "dayNumber": 20,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-21_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-21_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-21_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-21_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-21_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-21_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-21_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-21_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-21_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-21",
+    "dayNumber": 21,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-22_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-22_6954518a8bc7e8a7993ad992_C",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-22_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-22_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-22_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-22_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-22_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-22_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-22_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-22",
+    "dayNumber": 22,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-23_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-23_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-23_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-23_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-23_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-23",
+    "dayNumber": 23,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-23_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-23",
+    "dayNumber": 23,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-24_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-24_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-24_69550d54b0d33b799caeef6f_C",
+    "employeeId": "69550d54b0d33b799caeef6f",
+    "employeeName": "Nadia Bessas",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-24_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-24_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-24_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-24",
+    "dayNumber": 24,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-24_695439049611f853eb38c1e6_C",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-24",
+    "dayNumber": 24,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-25_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-25_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-25_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-25_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-25_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-25_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-25_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-25",
+    "dayNumber": 25,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-26_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-26_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-26",
+    "dayNumber": 26,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-26_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-26_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-26_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-26_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-26",
+    "dayNumber": 26,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-27_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-27_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-27_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-27",
+    "dayNumber": 27,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-27_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-27_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-27_69526dfa18bb9599e4055a78_T",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-27_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-27",
+    "dayNumber": 27,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-28_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-28_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-28_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-28_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-28_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-28_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-28",
+    "dayNumber": 28,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-28_695911594d3ec9946564ce10_T",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-28_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-28",
+    "dayNumber": 28,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-29_6954518a8bc7e8a7993ad996_T",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-29_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-29_695916eccde7aba036fcc63f_T",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-29_695458698612bc42000039c6_T",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-29_6954575ff97f9440ac869d1f_T",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-29_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-29",
+    "dayNumber": 29,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut: C"
+  },
+  {
+    "id": "manual_2026-05-29_695439049611f853eb38c1e6_T",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-29",
+    "dayNumber": 29,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-12_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-12",
+    "dayNumber": 12,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-30_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-30_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-30",
+    "dayNumber": 30,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-30_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-30_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-30_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-30_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-30",
+    "dayNumber": 30,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-31_6954518a8bc7e8a7993ad996_C",
+    "employeeId": "6954518a8bc7e8a7993ad996",
+    "employeeName": "Cécile Cattin",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-31_6954518a8bc7e8a7993ad992_T",
+    "employeeId": "6954518a8bc7e8a7993ad992",
+    "employeeName": "Emmanuela Joyce",
+    "patientId": "dummy_patient",
+    "patientName": "Patient Divers",
+    "type": "soins",
+    "code": "",
+    "date": "2026-05-31",
+    "dayNumber": 31,
+    "startTime": "08:00",
+    "endTime": "08:30",
+    "durationMinutes": 30,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Travail planifié"
+  },
+  {
+    "id": "manual_2026-05-31_695916eccde7aba036fcc63f_C",
+    "employeeId": "695916eccde7aba036fcc63f",
+    "employeeName": "Hanaa Sadeir",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-31_695458698612bc42000039c6_C",
+    "employeeId": "695458698612bc42000039c6",
+    "employeeName": "Kim Doyon",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-31_6954575ff97f9440ac869d1f_C",
+    "employeeId": "6954575ff97f9440ac869d1f",
+    "employeeName": "Sabine Amombo",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-31_69526dfa18bb9599e4055a78_C",
+    "employeeId": "69526dfa18bb9599e4055a78",
+    "employeeName": "Zeljka Smiljkovic",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-31_695911594d3ec9946564ce10_C",
+    "employeeId": "695911594d3ec9946564ce10",
+    "employeeName": "Tesnim Khlaf",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
+  },
+  {
+    "id": "manual_2026-05-31_695439049611f853eb38c1e6_C",
+    "employeeId": "695439049611f853eb38c1e6",
+    "employeeName": "Van Hieu",
+    "patientId": "absent",
+    "patientName": "ABSENT",
+    "type": "admin",
+    "code": "C",
+    "date": "2026-05-31",
+    "dayNumber": 31,
+    "startTime": "00:00",
+    "endTime": "00:01",
+    "durationMinutes": 0,
+    "status": "pending",
+    "kilometers": 0,
+    "notes": "Statut C (généré)"
   }
 ];

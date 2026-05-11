@@ -109,28 +109,38 @@ function matchUserToCaregiver(userName: string | undefined, userEmail: string | 
   return null;
 }
 
+/* ── Static Data Indexing (Outside Hook for Performance) ── */
+const STATIC_ALL_PRESTATIONS = [...YEAR_2026_PRESTATIONS, ...PROD_PRESTATIONS];
+
+const STATIC_UNIQUE_DATES = Array.from(new Set(STATIC_ALL_PRESTATIONS.map(p => p.date))).sort();
+
+const STATIC_UNIQUE_CAREGIVERS = Array.from(
+  STATIC_ALL_PRESTATIONS.reduce((map, p) => {
+    if (p.employeeId && p.employeeName) {
+      map.set(p.employeeId, { id: p.employeeId, name: p.employeeName });
+    }
+    return map;
+  }, new Map<string, CaregiverRef>()).values()
+);
+
+// Map key: "employeeId_date" -> Prestation[]
+const PRESTATIONS_BY_CAREGIVER_DATE = new Map<string, any[]>();
+STATIC_ALL_PRESTATIONS.forEach(p => {
+  const key = `${p.employeeId}_${p.date}`;
+  if (!PRESTATIONS_BY_CAREGIVER_DATE.has(key)) {
+    PRESTATIONS_BY_CAREGIVER_DATE.set(key, []);
+  }
+  PRESTATIONS_BY_CAREGIVER_DATE.get(key)!.push(p);
+});
+
 export function usePrestationTracking() {
   const { user } = useAuthContext();
 
-  const ALL_PRESTATIONS = useMemo(() => [...YEAR_2026_PRESTATIONS, ...PROD_PRESTATIONS], []);
+  const ALL_PRESTATIONS = STATIC_ALL_PRESTATIONS;
+  const uniqueDates = STATIC_UNIQUE_DATES;
+  const uniqueCaregivers = STATIC_UNIQUE_CAREGIVERS;
 
   /* Pre-compute dates on init to avoid parseISO('') crash on first render */
-  const uniqueDates = useMemo(() => {
-    const set = new Set<string>();
-    ALL_PRESTATIONS.forEach(p => set.add(p.date));
-    return Array.from(set).sort();
-  }, [ALL_PRESTATIONS]);
-
-  const uniqueCaregivers = useMemo((): CaregiverRef[] => {
-    const set = new Map<string, CaregiverRef>();
-    ALL_PRESTATIONS.forEach(p => {
-      if (p.employeeId && p.employeeName) {
-        set.set(p.employeeId, { id: p.employeeId, name: p.employeeName });
-      }
-    });
-    return Array.from(set.values());
-  }, [ALL_PRESTATIONS]);
-
   const todayStr = format(new Date(), 'yyyy-MM-dd');
   const initialDate = uniqueDates.includes(todayStr) ? todayStr : (uniqueDates[uniqueDates.length - 1] || todayStr);
 
@@ -153,7 +163,7 @@ export function usePrestationTracking() {
       selectedDate,
       selectedCaregiverId
     });
-  }, [rawPrestations, prestationsWithTracking, filteredPrestations, selectedDate, selectedCaregiverId]);
+  }, [selectedDate, selectedCaregiverId]);
 
   // Synchronize selectedCaregiverId when matching succeeds or when uniqueCaregivers load
   useEffect(() => {
@@ -202,10 +212,10 @@ export function usePrestationTracking() {
 
   const rawPrestations = useMemo(() => {
     if (!selectedCaregiverId) return [];
-    return ALL_PRESTATIONS
-      .filter(p => p.employeeId === selectedCaregiverId && p.date === selectedDate)
-      .sort((a, b) => timeToMinutes(a.startTime) - timeToMinutes(b.startTime));
-  }, [selectedCaregiverId, selectedDate, ALL_PRESTATIONS]);
+    const key = `${selectedCaregiverId}_${selectedDate}`;
+    const list = PRESTATIONS_BY_CAREGIVER_DATE.get(key) || [];
+    return [...list].sort((a, b) => timeToMinutes(a.startTime) - timeToMinutes(b.startTime));
+  }, [selectedCaregiverId, selectedDate]);
 
   const prestationsWithTracking = useMemo((): PrestationWithTracking[] => {
     const result: PrestationWithTracking[] = [];
@@ -439,7 +449,7 @@ export function usePrestationTracking() {
 
   const matchedCaregiverName = matchedCaregiver?.name || uniqueCaregivers.find(c => c.id === selectedCaregiverId)?.name || user?.name || '';
 
-  return {
+  const value = useMemo(() => ({
     selectedDate, setSelectedDate,
     selectedCaregiverId, setSelectedCaregiverId,
     uniqueCaregivers, uniqueDates,
@@ -460,5 +470,28 @@ export function usePrestationTracking() {
     saveTransfer,
     minutesToTime,
     timeToMinutes,
-  };
+  }), [
+    selectedDate,
+    selectedCaregiverId,
+    uniqueCaregivers,
+    uniqueDates,
+    matchedCaregiverName,
+    carType,
+    searchQuery,
+    statusFilter,
+    prestationsWithTracking,
+    filteredPrestations,
+    rounds,
+    grandTotals,
+    isSaving,
+    toast,
+    showToast,
+    handleValidate,
+    handleToggleTimer,
+    saveTimeEdit,
+    saveObservation,
+    saveTransfer
+  ]);
+
+  return value;
 }

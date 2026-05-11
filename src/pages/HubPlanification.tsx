@@ -154,42 +154,61 @@ const HubPlanification = () => {
 
   return (
     <Layout title="" showBack>
-      <div className="hp-container-v7 cf-hub-root">
-        <header className="hp-header-v7">
-          <div className="hp-top-bar-v7">
-            <div className="hp-title-section">
-              <Calendar className="hp-icon-main" />
-              <div>
-                <h1>Planning Mensuel</h1>
-                <p>{format(currentDate, 'MMMM yyyy', { locale: fr })} • {user?.name || 'Collaborateur'}</p>
-              </div>
+      <div className="cf-container">
+        <header className="cf-page-header">
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '24px' }}>
+            <div>
+              <h1 className="cf-page-title">Planning Mensuel</h1>
+              <p className="cf-page-subtitle">
+                {format(currentDate, 'MMMM yyyy', { locale: fr })} • {user?.name || 'Administrateur'}
+              </p>
             </div>
-
-            <div className="hp-nav-pills">
-              <button className={`hp-pill ${activeTab === 'mensuel' ? 'active' : ''}`} onClick={() => setActiveTab('mensuel')}>Mensuel</button>
-              {!isStaff && <button className={`hp-pill ${activeTab === 'prestations' ? 'active' : ''}`} onClick={() => setActiveTab('prestations')}>Tâches</button>}
-              <button className={`hp-pill ${activeTab === 'quotidien' ? 'active' : ''}`} onClick={() => setActiveTab('quotidien')}>Quotidien</button>
-            </div>
-
-            <div className="hp-nav-pills months-nav">
-              {MONTHS_SHORT.map((m, i) => (
-                <button key={m} className={`hp-pill-month ${currentDate.getMonth() === i ? 'active' : ''}`} onClick={() => goToMonth(i)}>{m}</button>
-              ))}
-            </div>
-
-            <div className="hp-actions-right">
+            
+            <div className="hp-actions-right" style={{ display: 'flex', gap: '12px', alignItems: 'center' }}>
               <div className="hp-search-v7">
-                <Search size={14} />
-                <input type="text" placeholder="Filtrer..." value={searchQuery} onChange={e => setSearchQuery(e.target.value)} />
+                <Search size={16} />
+                <input type="text" placeholder="Rechercher collaborateur..." value={searchQuery} onChange={e => setSearchQuery(e.target.value)} />
               </div>
-              <button className="hp-btn-v7 outline" onClick={() => setShowAbsenceModal(true)}><Ban size={14}/> ABSENCE</button>
-              {!isStaff && <button className="hp-btn-v7 secondary" onClick={() => { setShowAutoToast(true); setTimeout(() => setShowAutoToast(false), 3000); }}><Zap size={14}/> AUTO</button>}
-              {!isStaff && <button className="hp-btn-v7 primary" onClick={() => { setShowSaved(true); setTimeout(() => setShowSaved(false), 3000); }}><CheckCircle size={14}/> VALIDER</button>}
-              <button className={`hp-zoom-btn ${isZoomed ? 'active' : ''}`} title={isZoomed ? "Réduire" : "Plein écran"} onClick={() => setIsZoomed(!isZoomed)}>
-                {isZoomed ? <Minimize2 size={16}/> : <Maximize2 size={16}/>}
+              <button className="hp-btn-v7 outline" onClick={() => setShowAbsenceModal(true)}><Ban size={16}/> ABSENCE</button>
+              {!isStaff && <button className="hp-btn-v7 primary" onClick={() => { setShowSaved(true); setTimeout(() => setShowSaved(false), 3000); }}><CheckCircle size={16}/> VALIDER</button>}
+              <button className={`hp-zoom-btn ${isZoomed ? 'active' : ''}`} onClick={() => setIsZoomed(!isZoomed)}>
+                {isZoomed ? <Minimize2 size={20}/> : <Maximize2 size={20}/>}
               </button>
             </div>
           </div>
+
+          <div style={{ display: 'flex', gap: '20px', alignItems: 'center', marginTop: '12px', flexWrap: 'wrap' }}>
+            <nav className="cf-pills-nav" style={{ marginBottom: 0, flex: 1 }}>
+              <button className={`cf-pill-btn ${activeTab === 'mensuel' ? 'active' : ''}`} onClick={() => setActiveTab('mensuel')}>
+                <Calendar size={20} />
+                Mensuel
+              </button>
+              {!isStaff && (
+                <button className={`cf-pill-btn ${activeTab === 'prestations' ? 'active' : ''}`} onClick={() => setActiveTab('prestations')}>
+                  <Briefcase size={20} />
+                  Tâches
+                </button>
+              )}
+              <button className={`cf-pill-btn ${activeTab === 'quotidien' ? 'active' : ''}`} onClick={() => setActiveTab('quotidien')}>
+                <Clock size={20} />
+                Quotidien
+              </button>
+            </nav>
+
+            <div className="cf-pills-nav months-nav" style={{ marginBottom: 0 }}>
+              {MONTHS_SHORT.map((m, i) => (
+                <button 
+                  key={m} 
+                  className={`cf-pill-btn ${currentDate.getMonth() === i ? 'active' : ''}`} 
+                  onClick={() => goToMonth(i)}
+                  style={{ padding: '10px 16px', fontSize: '0.85rem' }}
+                >
+                  {m}
+                </button>
+              ))}
+            </div>
+          </div>
+        </header>
 
           {activeTab === 'mensuel' && !isStaff && (
             <div className="hp-sub-bar-v7">
@@ -211,7 +230,6 @@ const HubPlanification = () => {
               </div>
             </div>
           )}
-        </header>
 
         <main className={`hp-content-v7 ${isZoomed ? 'is-zoomed' : ''}`}>
           {isZoomed && (
