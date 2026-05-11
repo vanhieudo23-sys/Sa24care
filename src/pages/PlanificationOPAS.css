@@ -1,14 +1,234 @@
 /* ================================================================
    PLANIFICATION OPAS – DomoCare OPAS Patient Module
-   Prefix: cf-opas-unified-*
+   Premium Workspace V7 - Pure White Edition
    ================================================================ */
 
-/* ---- Main Wrapper ---- */
-.cf-opas-unified-view {
+:root {
+  --opas-primary: #0ea5e9;
+  --opas-bg: #f8fafc;
+  --opas-card-bg: #ffffff;
+  --opas-border: #e2e8f0;
+  --opas-text: #1e293b;
+  --opas-text-muted: #64748b;
+  
+  --domaine-a: #8b5cf6;
+  --domaine-b: #0ea5e9;
+  --domaine-c: #10b981;
+  --domaine-psy: #ec4899;
+  --domaine-n: #f97316;
+}
+
+/* ---- Main Workspace Layout ---- */
+.opas-workspace-container {
+  display: flex;
+  gap: 1.5rem;
+  height: calc(100vh - 120px);
+  padding: 1rem;
+  background: var(--opas-bg);
+}
+
+.opas-side-catalog {
+  width: 320px;
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--opas-border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.opas-main-workstation {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  overflow: hidden;
+}
+
+/* ---- Sticky Summary Bar ---- */
+.opas-summary-bar-v7 {
+  background: white;
+  border-radius: 16px;
+  border: 1px solid var(--opas-border);
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+.opas-summary-stats {
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.opas-stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0.5rem 1rem;
+  border-radius: 12px;
+  min-width: 80px;
+}
+
+.opas-stat-domain {
+  font-size: 11px;
+  font-weight: 800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  text-transform: uppercase;
+}
+
+.opas-stat-value {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--opas-text);
+}
+
+/* ---- Table Grid Styles ---- */
+.opas-table-v7 {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--opas-border);
+}
+
+.opas-table-v7 th {
+  background: #fdfdfd;
+  padding: 12px 16px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--opas-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid var(--opas-border);
+}
+
+.opas-table-v7 td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  color: var(--opas-text);
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.opas-slot-input-group {
+  display: grid;
+  grid-template-columns: repeat(4, 45px);
+  gap: 4px;
+  justify-content: center;
+}
+
+.opas-slot-field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.opas-slot-label {
+  font-size: 9px;
+  font-weight: 700;
+  color: var(--opas-text-muted);
+  text-transform: uppercase;
+}
+
+.opas-mini-input {
+  width: 100%;
+  border: 1px solid var(--opas-border);
+  border-radius: 6px;
+  padding: 4px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: center;
+  outline: none;
+  transition: all 0.2s;
+  background: #fafafa;
+}
+
+.opas-mini-input:focus {
+  border-color: var(--opas-primary);
+  background: white;
+  box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.1);
+}
+
+.opas-mini-input.has-value {
+  background: #f0f9ff;
+  border-color: #bae6fd;
+  color: #0369a1;
+}
+
+/* ---- Domain Tags ---- */
+.domain-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+/* ---- Catalog Styles ---- */
+.catalog-search-area {
+  padding: 1rem;
+  border-bottom: 1px solid var(--opas-border);
+  background: #fcfcfc;
+}
+
+.catalog-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0.5rem;
+}
+
+.catalog-item-v7 {
+  padding: 10px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid transparent;
+}
+
+.catalog-item-v7:hover {
   background: #f8fafc;
-  min-height: calc(100vh - 60px);
-  padding: 1.25rem 1.5rem;
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  border-color: #e2e8f0;
+}
+
+.catalog-code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--opas-primary);
+  background: #f0f9ff;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.catalog-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.catalog-label {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--opas-text);
+  line-height: 1.3;
+}
+
+.catalog-meta {
+  font-size: 10px;
+  color: var(--opas-text-muted);
 }
 
 /* ================================================================
@@ -1281,15 +1501,13 @@
 
 /* ── Patient List ────────────────────────────── */
 .popas-patient-list {
-  background: var(--white);
-  border: 1.5px solid var(--glass-border);
-  border-radius: var(--radius-2xl);
+  background: white;
+  border: 1px solid var(--opas-border);
+  border-radius: 16px;
   overflow: hidden;
-  flex: 1;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   display: flex;
   flex-direction: column;
-  box-shadow: var(--shadow-md);
-  min-height: 400px;
 }
 
 .popas-patient-list-header {
@@ -1313,31 +1531,39 @@
 .popas-patient-row {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 1rem;
   width: 100%;
-  padding: 12px 16px;
-  background: none;
+  padding: 14px 20px;
+  background: white;
   border: none;
-  border-bottom: 1px solid var(--cf-border);
+  border-bottom: 1px solid #f1f5f9;
   text-align: left;
   cursor: pointer;
-  transition: background 0.15s;
+  transition: all 0.2s;
   font-family: inherit;
 }
 .popas-patient-row:last-child { border-bottom: none; }
-.popas-patient-row:hover { background: var(--cf-primary-light); }
+.popas-patient-row:hover { 
+  background: #f8fafc;
+  padding-left: 24px;
+}
 
 .popas-patient-avatar-sm {
-  width: 38px; height: 38px;
-  border-radius: var(--cf-radius-md);
-  background: var(--cf-bg-hover);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--cf-text-muted);
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
   flex-shrink: 0;
+  transition: all 0.2s;
 }
 .popas-patient-row:hover .popas-patient-avatar-sm {
-  background: #dbeafe;
-  color: var(--cf-primary);
+  background: #0ea5e9;
+  color: white;
+  transform: scale(1.05);
 }
 
 .popas-patient-row-info {
@@ -1345,13 +1571,14 @@
   display: flex; flex-direction: column; gap: 2px;
 }
 .popas-patient-row-info strong {
-  font-size: 0.85rem;
-  color: var(--cf-text-main);
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 .popas-patient-row-info span {
-  font-size: 0.72rem;
-  color: var(--cf-text-muted);
+  font-size: 12px;
+  color: #94a3b8;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
 }
 
