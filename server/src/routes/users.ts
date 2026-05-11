@@ -14,12 +14,12 @@ router.get('/', async (req: AuthRequest, res: Response) => {
     const where: any = {};
     if (search) {
       where.OR = [
-        { name: { contains: search as string } },
-        { email: { contains: search as string } },
+        { name: { contains: String(search) } },
+        { email: { contains: String(search) } },
       ];
     }
     if (role && role !== 'all') {
-      where.role = role as string;
+      where.role = String(role);
     }
     const users = await prisma.user.findMany({
       where,
@@ -68,11 +68,11 @@ router.put('/:id', async (req: AuthRequest, res: Response) => {
     const { id } = req.params;
     const { email, name, role, password } = req.body;
     const data: any = {};
-    if (email !== undefined) data.email = email;
-    if (name !== undefined) data.name = name;
-    if (role !== undefined) data.role = role;
-    if (password) data.password = await bcrypt.hash(password, 10);
-    const user = await prisma.user.update({ where: { id }, data, select: { id: true, email: true, name: true, role: true, createdAt: true, updatedAt: true } });
+    if (email !== undefined) data.email = String(email);
+    if (name !== undefined) data.name = String(name);
+    if (role !== undefined) data.role = String(role);
+    if (password) data.password = await bcrypt.hash(String(password), 10);
+    const user = await prisma.user.update({ where: { id: String(id) }, data, select: { id: true, email: true, name: true, role: true, createdAt: true, updatedAt: true } });
     res.json(user);
   } catch (error) {
     res.status(500).json({ error: 'Failed to update user' });
@@ -82,7 +82,7 @@ router.put('/:id', async (req: AuthRequest, res: Response) => {
 router.delete('/:id', async (req: AuthRequest, res: Response) => {
   try {
     const { id } = req.params;
-    await prisma.user.delete({ where: { id } });
+    await prisma.user.delete({ where: { id: String(id) } });
     res.json({ success: true });
   } catch (error) {
     res.status(500).json({ error: 'Failed to delete user' });
@@ -94,8 +94,8 @@ router.post('/:id/reset-password', async (req: AuthRequest, res: Response) => {
     const { id } = req.params;
     const { password } = req.body;
     if (!password) return res.status(400).json({ error: 'Password required' });
-    const hashed = await bcrypt.hash(password, 10);
-    await prisma.user.update({ where: { id }, data: { password: hashed } });
+    const hashed = await bcrypt.hash(String(password), 10);
+    await prisma.user.update({ where: { id: String(id) }, data: { password: hashed } });
     res.json({ success: true });
   } catch (error) {
     res.status(500).json({ error: 'Failed to reset password' });

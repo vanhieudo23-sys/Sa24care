@@ -21,7 +21,7 @@ router.get('/', authenticateJWT, async (req: Request, res: Response) => {
 router.get('/:id', authenticateJWT, async (req: Request, res: Response) => {
   try {
     const patient = await prisma.patient.findUnique({
-      where: { id: req.params.id },
+      where: { id: String(req.params.id) },
       include: { medications: true, observations: true, vitalSigns: true }
     });
     if (!patient) return res.status(404).json({ error: 'Patient not found' });
@@ -58,7 +58,7 @@ router.post('/', authenticateJWT, async (req: Request, res: Response) => {
 router.delete('/:id', authenticateJWT, async (req: Request, res: Response) => {
   try {
     await prisma.patient.delete({
-      where: { id: req.params.id }
+      where: { id: String(req.params.id) }
     });
     res.status(204).send();
   } catch (error) {
@@ -74,7 +74,7 @@ router.post('/:id/observations', authenticateJWT, async (req: Request, res: Resp
       data: {
         content,
         author: author || 'Anonyme',
-        patientId: req.params.id,
+        patientId: String(req.params.id),
         date: new Date()
       }
     });

@@ -8,9 +8,9 @@ const bcryptjs_1 = __importDefault(require("bcryptjs"));
 const prisma = new client_1.PrismaClient();
 async function main() {
     console.log('Seeding database...');
-    // 1. Create Admin User
+    // 1. Create Users
     const adminPassword = await bcryptjs_1.default.hash('admin123', 10);
-    const admin = await prisma.user.upsert({
+    await prisma.user.upsert({
         where: { email: 'admin@sa24care.ch' },
         update: {},
         create: {
@@ -20,7 +20,18 @@ async function main() {
             role: 'ADMIN',
         },
     });
-    console.log('Created admin user:', admin.email);
+    const staffPassword = await bcryptjs_1.default.hash('soignant123', 10);
+    await prisma.user.upsert({
+        where: { email: 'soignant@sa24care.ch' },
+        update: {},
+        create: {
+            email: 'soignant@sa24care.ch',
+            password: staffPassword,
+            name: 'Sophie Martin',
+            role: 'NURSE',
+        },
+    });
+    console.log('Users seeded: Admin and Soignant');
     // 2. Create Patients
     const patient1 = await prisma.patient.create({
         data: {

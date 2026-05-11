@@ -41,7 +41,7 @@ router.post('/', authenticateJWT, async (req: Request, res: Response) => {
 router.delete('/:id', authenticateJWT, async (req: Request, res: Response) => {
   try {
     await prisma.staff.delete({
-      where: { id: req.params.id }
+      where: { id: String(req.params.id) }
     });
     res.status(204).send();
   } catch (error) {

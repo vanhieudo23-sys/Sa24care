@@ -83,11 +83,10 @@ const server = app.listen(port, '0.0.0.0', () => {
 server.on('error', (err) => {
   if (err.code === 'EADDRINUSE') {
     if (port === 8080 || port === process.env.PORT) {
-      console.error(`❌ Port ${port} occupé. Tentative sur 3000...`);
-      app.listen(3000, '0.0.0.0');
-    } else if (port === 3000) {
-      console.error(`❌ Port 3000 occupé. Tentative sur 7979...`);
+      console.error(`❌ Port ${port} occupé. Tentative sur 7979...`);
       app.listen(7979, '0.0.0.0');
+    } else {
+      console.error(`❌ Port ${port} occupé. Veuillez tuer le processus avec 'pkill -f node'.`);
     }
   } else {
     console.error('❌ Erreur Serveur:', err);

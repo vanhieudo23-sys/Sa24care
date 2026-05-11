@@ -54,6 +54,8 @@ model Patient {
   updatedAt           DateTime              @updatedAt
   ClinicalObservation ClinicalObservation[]
   Dette               Dette[]
+  painAssessments     PainAssessment[]
+  nursingDiagnostics  PatientNursingDiagnostic[]
 }
 
 model Staff {
@@ -64,6 +66,8 @@ model Staff {
   contractType String? // CDI, CDD
   entryDate    DateTime? @default(now())
   status       String   @default("ACTIVE")
+  email        String?
+  phone        String?
   bankInfo     String?
 
   shifts               Shift[]
@@ -1173,3 +1177,66 @@ model WoundCare {
   notes               String?
 }
 
+
+model PainAssessment {
+  id        String   @id @default(uuid())
+  patientId String
+  patient   Patient  @relation(fields: [patientId], references: [id])
+  date             DateTime @default(now())
+  score            Int?
+  location         String?
+  characteristics  String?
+  painType         String?
+  visualScale      Int?
+  verbalScale      String?
+  relievingFactors String?
+  aggravatingFactors String?
+  notes            String?
+  recordedBy       String?
+  recordedByName   String?
+  pallia10Scale    Int?
+  createdAt        DateTime @default(now())
+}
+
+model QualityAudit {
+  id          String   @id @default(uuid())
+  date        DateTime @default(now())
+  title       String
+  type        String?
+  status      String?
+  category    String?
+  description String?
+  score       Float?
+  findings    String?
+  actions     String? // JSON
+  staffId     String?
+  auditorId   String?
+  auditorName String?
+  createdAt   DateTime @default(now())
+}
+
+model NursingDiagnostic {
+  id          String   @id @default(uuid())
+  code        String   @unique
+  title       String
+  description String?
+  domain      String?
+  domainName  String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  patients    PatientNursingDiagnostic[]
+}
+
+model PatientNursingDiagnostic {
+  patientId    String
+  patient      Patient           @relation(fields: [patientId], references: [id])
+  diagnosticId String
+  diagnostic   NursingDiagnostic @relation(fields: [diagnosticId], references: [id])
+  diagnosedAt  DateTime          @default(now())
+  resolvedAt   DateTime?
+  status       String            @default("ACTIVE") // ACTIVE, RESOLVED, INACTIVE
+  notes        String?
+
+  @@id([patientId, diagnosticId])
+}

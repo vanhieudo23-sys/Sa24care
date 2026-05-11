@@ -21,7 +21,7 @@ router.get('/catalog', authenticateJWT, async (req: Request, res: Response) => {
 router.get('/plans/:patientId', authenticateJWT, async (req: Request, res: Response) => {
   try {
     const plans = await prisma.planOPASPatient.findMany({
-      where: { patientId: req.params.patientId },
+      where: { patientId: String(req.params.patientId) },
       orderBy: { dateDebut: 'desc' }
     });
     res.json(plans);
