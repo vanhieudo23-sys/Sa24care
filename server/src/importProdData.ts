@@ -153,8 +153,30 @@ async function main() {
           pharmacyEmail: pat.pharmacy?.email !== 'null' ? pat.pharmacy?.email : null,
           insuranceName,
           insuranceNumber: pat.insurance_info?.lamal?.assurance_number !== 'null' ? pat.insurance_info?.lamal?.assurance_number : null,
-          allergies: pat.allergies?.map((a: any) => a.name).join(', ') || null,
-          diagnostics: pat.medical_opinions?.map((o: any) => o.opinion).join('\n') || null,
+          allergies: {
+            create: pat.allergies?.map((a: any) => ({
+              name: a.name || 'Allergie',
+              severity: a.severity || null,
+              reaction: a.reaction || null
+            })) || []
+          },
+          medicalOpinions: {
+            create: pat.medical_opinions?.map((o: any) => ({
+              date: o.date ? new Date(o.date) : new Date(),
+              doctorName: o.doctor_name || null,
+              opinion: o.opinion || null
+            })) || []
+          },
+          doctors: {
+            create: pat.doctors?.map((d: any) => ({
+              name: d.name || 'Médecin',
+              phone: d.phone !== 'null' ? d.phone : null,
+              email: d.email !== 'null' ? d.email : null,
+              specialty: d.specialty || null,
+              address: d.address || null,
+              gln: d.gln || null
+            })) || []
+          }
         },
       });
       // ============ IMPORT MEDICATIONS ============
