@@ -2325,3 +2325,213 @@
   flex-direction: column;
   min-height: 0;
 }
+
+/* -- MANDATE METADATA (DOMO STYLE) -- */
+.opas-mandate-metadata {
+  background: white;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--opas-border);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.opas-meta-row {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+.opas-meta-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.opas-meta-group.full-width {
+  flex: 1;
+}
+.opas-meta-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+.opas-date-inputs {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.opas-date-inputs input {
+  border: 1px solid var(--opas-border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1e293b;
+  outline: none;
+  transition: all 0.2s;
+}
+.opas-date-inputs input:focus {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+}
+.opas-date-presets {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+.opas-date-presets button {
+  background: #f1f5f9;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.opas-date-presets button:hover {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+.opas-radio-group {
+  display: flex;
+  background: #f1f5f9;
+  padding: 4px;
+  border-radius: 10px;
+  gap: 4px;
+}
+.opas-radio-group label {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.opas-radio-group label.active {
+  background: white;
+  color: #0ea5e9;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.opas-radio-group input {
+  display: none;
+}
+.opas-mandate-metadata textarea {
+  width: 100%;
+  min-height: 80px;
+  border: 1px solid var(--opas-border);
+  border-radius: 12px;
+  padding: 12px;
+  font-size: 14px;
+  color: #1e293b;
+  resize: vertical;
+  outline: none;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+.opas-mandate-metadata textarea:focus {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
+}
+
+/* -- PLANNING MODAL & GRID ELEMENTS -- */
+.opas-planning-modal {
+  max-width: 500px !important;
+}
+.opas-planning-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.opas-planning-type {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.opas-planning-type:hover {
+  background: #f1f5f9;
+}
+.opas-planning-custom-area {
+  padding: 1rem;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+.opas-days-selector {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+.opas-day-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #e2e8f0;
+  background: white;
+  font-weight: 600;
+  color: #64748b;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.opas-day-btn.active {
+  background: #0ea5e9;
+  border-color: #0ea5e9;
+  color: white;
+  box-shadow: 0 4px 6px -1px rgba(14, 165, 233, 0.2);
+}
+.opas-recurrence-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #64748b;
+}
+.opas-mini-select {
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #1e293b;
+  background: white;
+  cursor: pointer;
+  outline: none;
+}
+.opas-planning-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin: 0 auto;
+}
+.opas-planning-btn:hover {
+  background: #f1f5f9;
+  color: #0ea5e9;
+  border-color: #0ea5e9;
+}
+.opas-planning-btn.active {
+  background: #0ea5e9;
+  color: white;
+  border-color: #0ea5e9;
+}
+

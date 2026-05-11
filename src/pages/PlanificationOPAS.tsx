@@ -44,9 +44,10 @@ interface PrestationItem {
   midi: number;
   soir: number;
   nuit: number;
-  role: string;
-  jours: string[];
-  heureDebut: string;
+  qualification: string;
+  isCustomPlanning: boolean;
+  customDays: number[]; // 0-6 for Sun-Sat
+  recurrenceDays: number; // every X days
   commentaire: string;
 }
 
@@ -68,13 +69,35 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
 
   const [selectedPatient, setSelectedPatient] = useState<any>(null);
   const [activeTab, setActiveTab] = useState('prestations');
+  const [showToast, setShowToast] = useState<string | null>(null);
+  
+  // ── MANDATE METADATA (Domo-Safety Clone) ──
+  const [startDate, setStartDate] = useState<string>('2026-05-01');
+  const [endDate, setEndDate] = useState<string>('2026-07-31');
+  const [evalType, setEvalType] = useState<'NONE' | 'FIRST' | 'RE_EVAL'>('RE_EVAL');
+  const [diagNotes, setDiagNotes] = useState<string>('');
+  
+  const [searchTerm, setSearchTerm] = useState('');
+  const [prestationsList, setPrestationsList] = useState<PrestationItem[]>([]);
   const [showCatalogModal, setShowCatalogModal] = useState(false);
   const [catalogSearch, setCatalogSearch] = useState('');
-  const [prestationsList, setPrestationsList] = useState<PrestationItem[]>([]);
   const [showDropdown, setShowDropdown] = useState(false);
   const [selectedPrestation, setSelectedPrestation] = useState<PrestationItem | null>(null);
   const [showDetailModal, setShowDetailModal] = useState(false);
   const [showPrintPreview, setShowPrintPreview] = useState(false);
+
+  function freqMultiplier(f: string) {
+    if (f === '7j') return 7;
+    if (f === '6j') return 6;
+    if (f === '5j') return 5;
+    if (f === '4j') return 4;
+    if (f === '3j') return 3;
+    if (f === '2j') return 2;
+    if (f === '1j') return 1;
+    if (f === '2s') return 0.5;
+    if (f === '1m') return 1 / 4.33; // Average weeks in month
+    return 7;
+  }
 
   const calculatedTotals = useMemo(() => {
     const domains = ['A', 'B', 'C', 'N', 'PSY'];
@@ -83,17 +106,11 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
         .filter(p => p.domaine === dom)
         .reduce((sum, p) => {
           const slotTotal = (p.matin || 0) + (p.midi || 0) + (p.soir || 0) + (p.nuit || 0);
-          const dailyVal = slotTotal > 0 ? slotTotal : (p.dureeMin || 0) * (p.nb || 0);
-          return sum + Math.round(dailyVal * freqMultiplier(p.freq));
+          return sum + Math.round(slotTotal * freqMultiplier(p.freq));
         }, 0);
       const h = Math.floor(minutes / 60);
       const m = minutes % 60;
-      return { 
-        domain: dom, 
-        minutes, 
-        hours: h > 0 || m > 0 ? `${h}h${m.toString().padStart(2, '0')}` : '—', 
-        color: dColor(dom) 
-      };
+      return { domain: dom, hours: `${h}h${m.toString().padStart(2, '0')}`, color: dColor(dom) };
     });
   }, [prestationsList]);
 
@@ -107,19 +124,22 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
         domaine: item.domaine, 
         groupe: item.groupe, 
         nb: 1, 
-        freq: '7s', 
+        freq: '7j', 
         dureeMin: item.dureeMin, 
-        matin: item.domaine === 'A' ? 0 : item.dureeMin, // Default first slot for non-A
+        qualification: item.role === 'Infirmier/ère' ? 'INF' : item.role === 'ASSC' ? 'ASSC' : item.role === 'ASOI' ? 'ASOI' : 'AF',
+        isCustomPlanning: false,
+        customDays: [1, 2, 3, 4, 5, 6, 0],
+        recurrenceDays: 1,
+        matin: item.domaine === 'A' ? 0 : item.dureeMin,
         midi: 0, 
         soir: 0, 
         nuit: 0,
-        role: item.role, 
-        jours: ['lu', 'ma', 'me', 'je', 've', 'sa', 'di'], 
-        heureDebut: '08:00', 
         commentaire: '' 
       }];
     });
   }
+
+  const [showPlanningModal, setShowPlanningModal] = useState(false);
 
   function removePrestation(code: string) {
     setPrestationsList(prev => prev.filter(p => p.code !== code));
@@ -136,25 +156,7 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
     setShowDetailModal(false);
   }
 
-  function freqMultiplier(freq: string): number {
-    const m: Record<string, number> = { '1j':7, '2j':7, '3j':7, '4j':7, '5j':7,
-      '1s':1, '2s':2, '3s':3, '4s':4, '5s':5, '6s':6, '7s':7,
-      'm':0.25, 'u':1 };
-    return m[freq] || 1;
-  }
-
-  function freqLabel(f: string): string {
-    const map: Record<string, string> = {
-      '1j': '1× / jour', '2j': '2× / jour', '3j': '3× / jour', '4j': '4× / jour', '5j': '5× / jour',
-      '1s': '1× / semaine', '2s': '2× / semaine', '3s': '3× / semaine', '4s': '4× / semaine',
-      '5s': '5× / semaine', '6s': '6× / semaine', '7s': '7× / semaine',
-      'm': '1× / mois', 'u': 'Unique',
-    };
-    return map[f] || f;
-  }
-
   const [opasStatus, setOpasStatus] = useState<'brouillon' | 'publie'>('brouillon');
-  const [showToast, setShowToast] = useState('');
 
   // Diagnostic nursing catalog
   const [diagCatalog, setDiagCatalog] = useState<NursingDiagnostic[]>([]);
@@ -328,72 +330,70 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
   /* ── PATIENT SEARCH + LIST ────────── */
   function renderPatientSearch() {
     return (
-      <div className="popas-search-area">
-        <div className="popas-search-bar">
-          <Search size={18} />
-          <input
-            type="text"
-            placeholder="Rechercher un patient par nom, AVS, ville, adresse, téléphone ou ID..."
-            value={searchQuery}
-            onChange={e => setSearchQuery(e.target.value)}
-          />
-          {searchQuery && (
-            <button className="popas-search-clear" onClick={() => { setSearchQuery(''); setSelectedPatient(null); }}>
-              <X size={16} />
-            </button>
+      <div className="popas-hub">
+        <div className="popas-hub-header">
+          <div className="popas-search-bar">
+            <Search size={18} />
+            <input 
+              type="text" 
+              placeholder="Rechercher un patient (nom, AVS...)" 
+              value={searchQuery}
+              onChange={e => setSearchQuery(e.target.value)}
+              onFocus={() => setShowDropdown(true)}
+            />
+            {searchQuery && (
+              <button className="popas-search-clear" onClick={() => { setSearchQuery(''); setSelectedPatient(null); }}>
+                <X size={16} />
+              </button>
+            )}
+          </div>
+
+          {!selectedPatient && (
+            <div className="popas-patient-list">
+              <div className="popas-patient-list-header">
+                <span>{searchQuery ? `${filteredPatients.length} patient${filteredPatients.length !== 1 ? 's' : ''} trouvé${filteredPatients.length !== 1 ? 's' : ''}` : `Tous les patients (${filteredPatients.length})`}</span>
+                <button 
+                  className={`popas-refresh-btn ${loading ? 'spinning' : ''}`} 
+                  onClick={refreshPatients}
+                  disabled={loading}
+                  title="Actualiser la liste"
+                >
+                  <RefreshCw size={14} />
+                </button>
+              </div>
+              <div className="popas-patient-list-body">
+                {loading ? (
+                  <div className="popas-list-loading">
+                    <RefreshCw size={32} className="spinning" />
+                    <p>Chargement des patients...</p>
+                  </div>
+                ) : filteredPatients.length > 0 ? (
+                  filteredPatients.map(p => (
+                    <button
+                      key={p.id}
+                      className="popas-patient-row"
+                      onClick={() => { setSelectedPatient(p); setSearchQuery(''); }}
+                    >
+                      <div className="popas-patient-avatar-sm"><User size={18} /></div>
+                      <div className="popas-patient-row-info">
+                        <strong>{p.name}</strong>
+                        <span>{p.dob && `Né(e) ${p.dob}`}{p.city && ` · ${p.city}`}{p.zone && ` · ${p.zone}`}</span>
+                      </div>
+                      <div className="popas-patient-row-meta">
+                        {p.avs && <span className="popas-badge-avs">AVS {p.avs.slice(0, 10)}...</span>}
+                      </div>
+                    </button>
+                  ))
+                ) : (
+                  <div className="popas-list-empty">
+                    <Search size={32} strokeWidth={1} />
+                    <p>{searchQuery ? `Aucun patient trouvé pour "${searchQuery}"` : "La liste des patients est vide."}</p>
+                  </div>
+                )}
+              </div>
+            </div>
           )}
         </div>
-
-        {!selectedPatient && (
-          <div className="popas-patient-list">
-            <div className="popas-patient-list-header">
-              <span>{searchQuery ? `${filteredPatients.length} patient${filteredPatients.length !== 1 ? 's' : ''} trouvé${filteredPatients.length !== 1 ? 's' : ''}` : `Tous les patients (${filteredPatients.length})`}</span>
-              <button 
-                className={`popas-refresh-btn ${loading ? 'spinning' : ''}`} 
-                onClick={refreshPatients}
-                disabled={loading}
-                title="Actualiser la liste"
-              >
-                <RefreshCw size={14} />
-              </button>
-            </div>
-            <div className="popas-patient-list-body">
-              {loading ? (
-                <div className="popas-list-loading">
-                  <RefreshCw size={32} className="spinning" />
-                  <p>Chargement des patients...</p>
-                </div>
-              ) : filteredPatients.length > 0 ? (
-                filteredPatients.map(p => (
-                  <button
-                    key={p.id}
-                    className="popas-patient-row"
-                    onClick={() => { setSelectedPatient(p); setSearchQuery(''); }}
-                  >
-                    <div className="popas-patient-avatar-sm"><User size={18} /></div>
-                    <div className="popas-patient-row-info">
-                      <strong>{p.name}</strong>
-                      <span>{p.dob && `Né(e) ${p.dob}`}{p.city && ` · ${p.city}`}{p.zone && ` · ${p.zone}`}</span>
-                    </div>
-                    <div className="popas-patient-row-meta">
-                      {p.avs && <span className="popas-badge-avs">AVS {p.avs.slice(0, 10)}...</span>}
-                    </div>
-                  </button>
-                ))
-              ) : (
-                <div className="popas-list-empty">
-                  <Search size={32} strokeWidth={1} />
-                  <p>{searchQuery ? `Aucun patient trouvé pour "${searchQuery}"` : "La liste des patients est vide."}</p>
-                  {searchQuery && (
-                    <button className="popas-btn-reset" onClick={() => setSearchQuery('')}>
-                      Voir tous les patients
-                    </button>
-                  )}
-                </div>
-              )}
-            </div>
-          </div>
-        )}
       </div>
     );
   }
@@ -417,7 +417,74 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
     );
   }
 
-  /* ── WORKSPACE COMPONENTS ──────────────── */
+  function renderPlanningModal() {
+    if (!selectedPrestation) return null;
+    const days = ['Di', 'Lu', 'Ma', 'Me', 'Je', 'Ve', 'Sa'];
+    
+    return (
+      <AnimatePresence>
+        {showPlanningModal && (
+          <motion.div className="popas-modal-overlay" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setShowPlanningModal(false)}>
+            <motion.div className="popas-modal opas-planning-modal" initial={{ scale: 0.95, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.95, opacity: 0 }} onClick={e => e.stopPropagation()}>
+              <div className="popas-modal-header">
+                <h3>Planification détaillée : {selectedPrestation.code}</h3>
+                <button onClick={() => setShowPlanningModal(false)}><X size={20} /></button>
+              </div>
+              <div className="popas-detail-body">
+                <div className="opas-planning-options">
+                  <label className="opas-planning-type">
+                    <input type="radio" checked={!selectedPrestation.isCustomPlanning} onChange={() => setSelectedPrestation({...selectedPrestation, isCustomPlanning: false})} />
+                    <span>Tous les jours (par défaut)</span>
+                  </label>
+                  <label className="opas-planning-type">
+                    <input type="radio" checked={selectedPrestation.isCustomPlanning} onChange={() => setSelectedPrestation({...selectedPrestation, isCustomPlanning: true})} />
+                    <span>Jours spécifiques ou récurrence</span>
+                  </label>
+                </div>
+
+                {selectedPrestation.isCustomPlanning && (
+                  <div className="opas-planning-custom-area">
+                    <div className="opas-days-selector">
+                      {days.map((d, i) => (
+                        <button 
+                          key={d} 
+                          className={`opas-day-btn ${selectedPrestation.customDays.includes(i) ? 'active' : ''}`}
+                          onClick={() => {
+                            const newDays = selectedPrestation.customDays.includes(i) 
+                              ? selectedPrestation.customDays.filter(day => day !== i)
+                              : [...selectedPrestation.customDays, i];
+                            setSelectedPrestation({...selectedPrestation, customDays: newDays});
+                          }}
+                        >
+                          {d}
+                        </button>
+                      ))}
+                    </div>
+                    <div className="opas-recurrence-row">
+                      <span>Ou tous les</span>
+                      <input 
+                        type="number" 
+                        value={selectedPrestation.recurrenceDays} 
+                        onChange={e => setSelectedPrestation({...selectedPrestation, recurrenceDays: parseInt(e.target.value) || 1})}
+                        className="opas-mini-input"
+                      />
+                      <span>jours</span>
+                    </div>
+                  </div>
+                )}
+              </div>
+              <div className="popas-modal-footer">
+                <button className="popas-btn-primary" onClick={() => {
+                  setPrestationsList(prev => prev.map(p => p.code === selectedPrestation.code ? selectedPrestation : p));
+                  setShowPlanningModal(false);
+                }}>Appliquer</button>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    );
+  }
   function renderSlotInput(p: PrestationItem, slot: 'matin' | 'midi' | 'soir' | 'nuit', label: string) {
     return (
       <div className="opas-slot-field">
@@ -506,7 +573,11 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
 
           {/* TABS NAVIGATION */}
           <div className="opas-summary-bar-v7" style={{ padding: '0 1.5rem', background: '#fdfdfd', height: 48, gap: 4 }}>
-            {TABS.map(tab => {
+            {[
+              { key: 'mandat-soins', label: 'Mandat de soins', icon: FileText },
+              { key: 'prestations', label: 'Prestations', icon: BookOpen },
+              ...TABS.filter(t => t.key !== 'mandat-soins')
+            ].map(tab => {
               const Icon = tab.icon;
               return (
                 <button 
@@ -521,41 +592,24 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
             })}
           </div>
 
-          {activeTab === 'mandat-soins' || activeTab === 'prestations' ? (
-            <>
-              {/* Mandate Details Header */}
-              <div className="opas-summary-bar-v7" style={{ padding: '8px 1.5rem', gap: '2rem', justifyContent: 'flex-start', borderTop: 'none', borderRadius: '0 0 16px 16px' }}>
-            <div className="popas-summary-item">
-              <span className="popas-summary-label">Législation</span>
-              <select className="popas-input-sm" style={{ border: 'none', fontWeight: 700, padding: 0 }}>
-                <option>LAMal-SLD</option>
-                <option>LAA</option>
-                <option>AI</option>
-              </select>
-            </div>
-            <div className="popas-summary-item">
-              <span className="popas-summary-label">Période</span>
-              <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                <input type="date" defaultValue="2026-05-01" className="popas-input-sm" />
-                <span>au</span>
-                <input type="date" defaultValue="2026-07-31" className="popas-input-sm" />
-              </div>
-            </div>
-            <div className="popas-summary-item" style={{ marginLeft: 'auto' }}>
-              <button className="popas-btn-outline" onClick={handleApercu}><Printer size={14} /> Imprimer</button>
-            </div>
-          </div>
-
-          {/* Table */}
-          <div className="popas-table-wrap" style={{ flex: 1, border: 'none', borderRadius: 16, overflow: 'auto' }}>
+          <div className="opas-workstation-content">
+            {activeTab === 'prestations' || activeTab === 'mandat-soins' ? (
+              <>
+                <div className="opas-summary-bar-v7" style={{ padding: '8px 1.5rem', gap: '2rem', justifyContent: 'flex-start', borderTop: 'none', borderBottom: '1px solid #e2e8f0' }}>
+                  <button className="popas-btn-outline" onClick={handleApercu}><Printer size={14} /> Imprimer</button>
+                </div>
+                
+                {/* Table */}
+                <div className="popas-table-wrap" style={{ flex: 1, border: 'none', borderRadius: 0, overflow: 'auto' }}>
             <table className="opas-table-v7">
               <thead>
                 <tr>
                   <th style={{ width: 80 }}>Code</th>
-                  <th>Désignation de la prestation</th>
-                  <th style={{ width: 60, textAlign: 'center' }}>Dom.</th>
+                  <th>Désignation</th>
+                  <th style={{ width: 80, textAlign: 'center' }}>Qualif.</th>
                   <th style={{ width: 100, textAlign: 'center' }}>Fréquence</th>
                   <th style={{ width: 220, textAlign: 'center' }}>Grille horaire (M | Mi | S | N)</th>
+                  <th style={{ width: 60, textAlign: 'center' }}>Planning</th>
                   <th style={{ width: 80, textAlign: 'center' }}>Total Sem.</th>
                   <th style={{ width: 40 }}></th>
                 </tr>
@@ -563,7 +617,7 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
               <tbody>
                 {prestationsList.length === 0 ? (
                   <tr>
-                    <td colSpan={7} style={{ height: 300 }}>
+                    <td colSpan={8} style={{ height: 300 }}>
                       <div className="popas-empty">
                         <Plus size={40} strokeWidth={1} />
                         <p>Sélectionnez des prestations dans le catalogue à gauche</p>
@@ -580,26 +634,37 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
                         <td className="cf-opas-unified-cell-code">{p.code}</td>
                         <td>
                           <div style={{ display: 'flex', flexDirection: 'column' }}>
-                            <strong>{p.label}</strong>
-                            <span style={{ fontSize: 11, color: '#94a3b8' }}>{p.role}</span>
+                            <strong style={{ fontSize: 13 }}>{p.label}</strong>
+                            <span className="opas-domain-tag" style={{ background: dColor(p.domaine), width: 'fit-content', marginTop: 4, fontSize: 10 }}>{p.domaine}</span>
                           </div>
                         </td>
                         <td style={{ textAlign: 'center' }}>
-                          <span className="popas-domain-tag" style={{ background: dColor(p.domaine) }}>{p.domaine}</span>
+                          <select 
+                            className="opas-mini-select"
+                            value={p.qualification}
+                            onChange={e => setPrestationsList(prev => prev.map(item => item.code === p.code ? { ...item, qualification: e.target.value } : item))}
+                          >
+                            <option value="INF">INF</option>
+                            <option value="ASSC">ASSC</option>
+                            <option value="ASOI">ASOI</option>
+                            <option value="AF">AF</option>
+                          </select>
                         </td>
                         <td>
                           <select 
-                            className="popas-input-sm" 
-                            style={{ width: '100%' }}
+                            className="opas-mini-select"
                             value={p.freq}
                             onChange={e => setPrestationsList(prev => prev.map(item => item.code === p.code ? { ...item, freq: e.target.value } : item))}
                           >
-                            <option value="7s">7/7 jours</option>
-                            <option value="5s">5/7 jours</option>
-                            <option value="3s">3/7 jours</option>
-                            <option value="2s">2/7 jours</option>
-                            <option value="1s">1/7 jour</option>
-                            <option value="m">1/mois</option>
+                            <option value="7j">7/7 jours</option>
+                            <option value="6j">6/7 jours</option>
+                            <option value="5j">5/7 jours</option>
+                            <option value="4j">4/7 jours</option>
+                            <option value="3j">3/7 jours</option>
+                            <option value="2j">2/7 jours</option>
+                            <option value="1j">1/7 jour</option>
+                            <option value="2s">1x / 2 sem.</option>
+                            <option value="1m">1x / mois</option>
                           </select>
                         </td>
                         <td>
@@ -610,11 +675,20 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
                             {renderSlotInput(p, 'nuit', 'N')}
                           </div>
                         </td>
-                        <td style={{ textAlign: 'center', fontWeight: 800, color: dColor(p.domaine) }}>
+                        <td style={{ textAlign: 'center' }}>
+                          <button 
+                            className={`opas-planning-btn ${p.isCustomPlanning ? 'active' : ''}`}
+                            onClick={() => { setSelectedPrestation(p); setShowPlanningModal(true); }}
+                            title="Planification détaillée"
+                          >
+                            <Calendar size={16} />
+                          </button>
+                        </td>
+                        <td style={{ textAlign: 'center', fontWeight: 800, color: dColor(p.domaine), fontSize: 14 }}>
                           {h}h{m.toString().padStart(2, '0')}
                         </td>
                         <td>
-                          <button className="popas-btn-icon" onClick={() => removePrestation(p.code)}>
+                          <button className="popas-btn-icon remove" onClick={() => removePrestation(p.code)}>
                             <Trash2 size={14} />
                           </button>
                         </td>
@@ -631,44 +705,13 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
                {activeTab === 'diagnostic' ? renderCatalogView() : renderPlaceholder(activeTab)}
             </div>
           )}
+          </div>
         </main>
       </div>
     );
   }
 
-  /* ── RENDER MAIN ────────────────── */
-  return (
-    <div className="cf-opas-unified-view" style={{ padding: 0 }}>
-      {renderWorkspace()}
-      
-      {/* Detail Modal (still kept for specific notes) */}
-      <AnimatePresence>
-        {showDetailModal && selectedPrestation && (
-          <motion.div className="popas-modal-overlay" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setShowDetailModal(false)}>
-            <motion.div className="popas-modal" initial={{ scale: 0.95, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: 0.95, opacity: 0 }} onClick={e => e.stopPropagation()}>
-               {/* Modal content... simplified for brevity, mostly same as before but adapted to new slots */}
-               <div className="popas-modal-header">
-                 <h3>Détails {selectedPrestation.code}</h3>
-                 <button onClick={() => setShowDetailModal(false)}><X size={20} /></button>
-               </div>
-               <div className="popas-detail-body">
-                 <textarea 
-                    className="popas-textarea" 
-                    placeholder="Commentaires pour cette prestation..."
-                    value={selectedPrestation.commentaire}
-                    onChange={e => setSelectedPrestation({...selectedPrestation, commentaire: e.target.value})}
-                  />
-               </div>
-               <div className="popas-modal-footer">
-                 <button className="popas-btn-primary" onClick={saveDetail}>Enregistrer</button>
-               </div>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
-    </div>
-  );
-}
+  /* ── RENDER MAIN (Helper deleted, using final return instead) ── */
 
   /* ── DIAGNOSTIC INFIRMIER ─────────── */
   const DOMAIN_OPTIONS = [...new Set(diagCatalog.map(d => d.domain).filter(Boolean))].sort();
@@ -1017,6 +1060,7 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
       )}
 
       {renderWorkspace()}
+      {renderPlanningModal()}
       
       {/* Detail Modal (Specific notes) */}
       <AnimatePresence>
