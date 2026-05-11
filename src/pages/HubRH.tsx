@@ -210,11 +210,18 @@ const tabIcons: Record<string, React.ElementType> = {
 
   const handleQuickAction = (id: string) => {
     const map: Record<string, string> = {
-      'new-employee': 'collaborateurs', 'new-absence': 'absences',
-      'new-formation': 'formations', 'salary-report': 'salaires',
-      'catalogue-rh': 'catalogue', 'plan-conge': 'absences',
-      'gestion-employes': 'collaborateurs', 'gestion-salaires': 'salaires',
-      'formations': 'formations', 'gestion-logins': 'logins'
+      'new-employee': 'collaborateurs', 
+      'new-absence': 'absences',
+      'new-formation': 'formations', 
+      'salary-report': 'salaires',
+      'catalogue-rh': 'catalogue', 
+      'plan-conge': 'absences',
+      'gestion-employes': 'collaborateurs', 
+      'gestion-salaires': 'salaires',
+      'formations': 'formations', 
+      'gestion-logins': 'logins',
+      'employees': 'collaborateurs',
+      'salaires': 'salaires'
     };
     setActiveTab(map[id] || 'dashboard');
   };

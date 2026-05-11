@@ -318,9 +318,19 @@ button {
   border-radius: var(--radius-2xl);
   border: 1.5px solid var(--glass-border);
   box-shadow: var(--shadow-sm);
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-color) transparent;
 }
 
-.cf-pills-nav::-webkit-scrollbar { display: none; }
+.cf-pills-nav::-webkit-scrollbar { 
+  height: 4px;
+  display: block; 
+}
+
+.cf-pills-nav::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 10px;
+}
 
 .cf-pill-btn {
   display: flex;

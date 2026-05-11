@@ -1281,13 +1281,15 @@
 
 /* ── Patient List ────────────────────────────── */
 .popas-patient-list {
-  background: var(--cf-bg);
-  border: 1px solid var(--cf-border);
-  border-radius: var(--cf-radius-lg);
+  background: var(--white);
+  border: 1.5px solid var(--glass-border);
+  border-radius: var(--radius-2xl);
   overflow: hidden;
   flex: 1;
   display: flex;
   flex-direction: column;
+  box-shadow: var(--shadow-md);
+  min-height: 400px;
 }
 
 .popas-patient-list-header {
@@ -1304,7 +1306,8 @@
 .popas-patient-list-body {
   flex: 1;
   overflow-y: auto;
-  max-height: calc(100vh - 320px);
+  min-height: 300px;
+  max-height: 70vh;
 }
 
 .popas-patient-row {
@@ -1462,12 +1465,49 @@
 
 .popas-detail-modal { max-width:600px; }
 .popas-detail-body { padding:20px; overflow-y:auto; max-height:60vh; }
-.popas-detail-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px; }
-.popas-detail-field { display:flex; flex-direction:column; gap:5px; }
-.popas-detail-full { grid-column:1/-1; }
-.popas-detail-field label { font-size:0.7rem; font-weight:700; text-transform:uppercase; color:var(--cf-text-muted); }
-.popas-detail-field input, .popas-detail-field select, .popas-detail-field textarea { padding:9px 12px; border:1.5px solid var(--cf-border-strong); border-radius:var(--cf-radius-sm); font-family:inherit; font-size:0.85rem; outline:none; background:var(--cf-bg); color:var(--cf-text-main); }
-.popas-detail-field input:focus, .popas-detail-field select:focus, .popas-detail-field textarea:focus { border-color:var(--cf-primary); }
+.popas-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.popas-detail-field { 
+  display: flex; 
+  flex-direction: column; 
+  gap: 0.5rem; 
+}
+.popas-detail-full { grid-column: 1 / -1; }
+
+.popas-detail-field label { 
+  font-size: 0.75rem; 
+  font-weight: 800; 
+  text-transform: uppercase; 
+  color: var(--text-muted); 
+  letter-spacing: 0.05em;
+}
+
+.popas-detail-field input, 
+.popas-detail-field select, 
+.popas-detail-field textarea { 
+  padding: 0.75rem 1rem; 
+  border: 1.5px solid var(--glass-border); 
+  border-radius: var(--radius-xl); 
+  font-family: inherit; 
+  font-size: 0.95rem; 
+  outline: none; 
+  background: var(--white); 
+  color: var(--text-main); 
+  transition: all 0.2s ease;
+  box-shadow: var(--shadow-sm);
+}
+
+.popas-detail-field input:focus, 
+.popas-detail-field select:focus, 
+.popas-detail-field textarea:focus { 
+  border-color: var(--primary-color); 
+  box-shadow: 0 0 0 4px var(--primary-light);
+}
+
 .popas-detail-field textarea { resize:vertical; min-height:60px; }
 .popas-jours-grid { display:flex; gap:6px; }
 .popas-jour-btn { flex:1; padding:8px 4px; border:1.5px solid var(--cf-border-strong); border-radius:var(--cf-radius-sm); background:var(--cf-bg); font-size:0.72rem; font-weight:600; cursor:pointer; color:var(--cf-text-sub); }
@@ -1610,13 +1650,26 @@
 
 .popas-tabs-bar {
   display: flex;
-  gap: 6px;
-  background: var(--cf-bg);
-  padding: 6px;
-  border-radius: var(--cf-radius-lg);
-  border: 1px solid var(--cf-border);
+  gap: 8px;
+  background: var(--white);
+  padding: 8px;
+  border-radius: var(--radius-2xl);
+  border: 1.5px solid var(--glass-border);
   overflow-x: auto;
   margin-top: 1rem;
+  box-shadow: var(--shadow-sm);
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-color) transparent;
+}
+
+.popas-tabs-bar::-webkit-scrollbar {
+  height: 4px;
+  display: block;
+}
+
+.popas-tabs-bar::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 10px;
 }
 
 .popas-tab {

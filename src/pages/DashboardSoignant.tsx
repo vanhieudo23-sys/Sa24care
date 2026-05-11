@@ -24,6 +24,10 @@ const DashboardSoignant: React.FC<{ noLayout?: boolean; excludedEmployeeIds?: st
   const p = useStaffPlanning();
   const { user, logout } = useAuthContext();
 
+  if (!p) {
+    return <div className="ds-empty-v8"><h2>Erreur</h2><p>Contexte absent.</p></div>;
+  }
+
   const handleLogout = () => { logout(); navigate('/login'); };
 
   const [activeTab, setActiveTab] = useState<'tournee' | 'equipe'>('tournee');
@@ -49,8 +53,22 @@ const DashboardSoignant: React.FC<{ noLayout?: boolean; excludedEmployeeIds?: st
       p.setSelectedCaregiverId(visibleCaregivers[0].id);
   }, [excludedEmployeeIds, p.selectedCaregiverId, visibleCaregivers]);
 
-  const caregiverDisplay = visibleCaregivers.find(c => c.id === p.selectedCaregiverId)?.name ?? p.matchedCaregiverName ?? user?.name ?? 'Soignant';
+  const caregiverDisplay = useMemo(() => {
+    return visibleCaregivers.find(c => c.id === p.selectedCaregiverId)?.name ?? p.matchedCaregiverName ?? user?.name ?? 'Soignant';
+  }, [visibleCaregivers, p.selectedCaregiverId, p.matchedCaregiverName, user]);
+
   const progressPct = p.grandTotals.count > 0 ? Math.round((p.grandTotals.validated / p.grandTotals.count) * 100) : 0;
+
+  const formatDateSafe = (dateStr: string, formatStr: string) => {
+    if (!dateStr) return '';
+    try {
+      const parsed = parseISO(dateStr);
+      if (isNaN(parsed.getTime())) return dateStr; // fallback to raw string if possible
+      return format(parsed, formatStr, { locale: fr });
+    } catch {
+      return dateStr;
+    }
+  };
 
   /* ── Modals state ── */
   const [showTime, setShowTime] = useState(false);
@@ -120,14 +138,14 @@ const DashboardSoignant: React.FC<{ noLayout?: boolean; excludedEmployeeIds?: st
           </div>
           <div>
             <h1 className="ds-greeting">{caregiverDisplay.split(' ')[0] || 'Soignant'}</h1>
-            <p className="ds-subtitle">{user?.role || 'Soignant'} · {p.selectedDate ? format(parseISO(p.selectedDate), 'EEEE d MMMM', { locale: fr }) : ''}</p>
+            <p className="ds-subtitle">{user?.role || 'Soignant'} · {formatDateSafe(p.selectedDate, 'EEEE d MMMM')}</p>
           </div>
         </div>
         <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
           {activeTab === 'tournee' && (
             <div className="ds-date-pager">
               <button className="ds-pager-btn" onClick={prevDate}><ChevronLeft size={20} /></button>
-              <span className="ds-pager-label">{p.selectedDate ? format(parseISO(p.selectedDate), 'dd/MM', { locale: fr }) : '...'}</span>
+              <span className="ds-pager-label">{p.selectedDate ? formatDateSafe(p.selectedDate, 'dd/MM') : '...'}</span>
               <button className="ds-pager-btn" onClick={nextDate}><ChevronRight size={20} /></button>
             </div>
           )}

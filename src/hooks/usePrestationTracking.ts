@@ -139,9 +139,21 @@ export function usePrestationTracking() {
   [user, uniqueCaregivers]);
 
   const [selectedDate, setSelectedDate] = useState(initialDate);
-  const [selectedCaregiverId, setSelectedCaregiverId] = useState(
-    user?.caregiverId || matchedCaregiver?.id || ''
-  );
+  const [selectedCaregiverId, setSelectedCaregiverId] = useState(() => {
+    const id = user?.caregiverId || matchedCaregiver?.id || '';
+    console.log('[usePrestationTracking] Init selectedCaregiverId:', id, { userRole: user?.role, matched: matchedCaregiver?.name });
+    return id;
+  });
+
+  useEffect(() => {
+    console.log('[usePrestationTracking] Prestations state:', {
+      totalRaw: rawPrestations.length,
+      totalWithTracking: prestationsWithTracking.length,
+      filtered: filteredPrestations.length,
+      selectedDate,
+      selectedCaregiverId
+    });
+  }, [rawPrestations, prestationsWithTracking, filteredPrestations, selectedDate, selectedCaregiverId]);
 
   // Synchronize selectedCaregiverId when matching succeeds or when uniqueCaregivers load
   useEffect(() => {

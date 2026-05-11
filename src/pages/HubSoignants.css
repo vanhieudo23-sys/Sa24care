@@ -3,10 +3,18 @@
    ================================================================ */
 
 .hub-pills-scroll {
-  scrollbar-width: none;
-  -ms-overflow-style: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--primary-color) transparent;
+  overflow-x: auto;
 }
-.hub-pills-scroll::-webkit-scrollbar { display: none; }
+.hub-pills-scroll::-webkit-scrollbar { 
+  height: 4px;
+  display: block; 
+}
+.hub-pills-scroll::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 10px;
+}
 
 /* Mobile: show only icons, reduce padding */
 @media (max-width: 1024px) {

@@ -329,26 +329,37 @@ export default function PlanificationOPAS({ noLayout = false }: { noLayout?: boo
               </button>
             </div>
             <div className="popas-patient-list-body">
-              {filteredPatients.map(p => (
-                <button
-                  key={p.id}
-                  className="popas-patient-row"
-                  onClick={() => { setSelectedPatient(p); setSearchQuery(''); }}
-                >
-                  <div className="popas-patient-avatar-sm"><User size={18} /></div>
-                  <div className="popas-patient-row-info">
-                    <strong>{p.name}</strong>
-                    <span>{p.dob && `Né(e) ${p.dob}`}{p.city && ` · ${p.city}`}{p.zone && ` · ${p.zone}`}</span>
-                  </div>
-                  <div className="popas-patient-row-meta">
-                    {p.avs && <span className="popas-badge-avs">AVS {p.avs.slice(0, 10)}...</span>}
-                  </div>
-                </button>
-              ))}
-              {filteredPatients.length === 0 && (
+              {loading ? (
+                <div className="popas-list-loading">
+                  <RefreshCw size={32} className="spinning" />
+                  <p>Chargement des patients...</p>
+                </div>
+              ) : filteredPatients.length > 0 ? (
+                filteredPatients.map(p => (
+                  <button
+                    key={p.id}
+                    className="popas-patient-row"
+                    onClick={() => { setSelectedPatient(p); setSearchQuery(''); }}
+                  >
+                    <div className="popas-patient-avatar-sm"><User size={18} /></div>
+                    <div className="popas-patient-row-info">
+                      <strong>{p.name}</strong>
+                      <span>{p.dob && `Né(e) ${p.dob}`}{p.city && ` · ${p.city}`}{p.zone && ` · ${p.zone}`}</span>
+                    </div>
+                    <div className="popas-patient-row-meta">
+                      {p.avs && <span className="popas-badge-avs">AVS {p.avs.slice(0, 10)}...</span>}
+                    </div>
+                  </button>
+                ))
+              ) : (
                 <div className="popas-list-empty">
                   <Search size={32} strokeWidth={1} />
-                  <p>Aucun patient trouvé pour "{searchQuery}"</p>
+                  <p>{searchQuery ? `Aucun patient trouvé pour "${searchQuery}"` : "La liste des patients est vide."}</p>
+                  {searchQuery && (
+                    <button className="popas-btn-reset" onClick={() => setSearchQuery('')}>
+                      Voir tous les patients
+                    </button>
+                  )}
                 </div>
               )}
             </div>
