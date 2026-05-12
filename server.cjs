@@ -6,7 +6,7 @@ const app = express();
 app.get('/ping', (req, res) => res.status(200).send('PONG'));
 app.get('/health', (req, res) => res.json({ status: 'ALIVE', time: new Date() }));
 
-const port = 7979; // Forcé car c'est le seul port autorisé dans votre pare-feu Infomaniak
+const port = 8080; // Port standard Jelastic pour le Load Balancer Infomaniak
 
 console.log('=== SYSTÈME CAREFLOW DÉMARRAGE ===');
 console.log('Date:', new Date().toISOString());
