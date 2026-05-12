@@ -1,92 +1,107 @@
 const express = require('express');
 const path = require('path');
+const fs = require('fs');
 const app = express();
 
-// Diagnostic immédiat (AVANT tout chargement lourd)
-app.get('/ping', (req, res) => res.status(200).send('PONG'));
-app.get('/health', (req, res) => res.json({ status: 'ALIVE', time: new Date() }));
-
-const port = 8080; // Retour au port standard 8080 (le plus sûr)
+// Configuration du Port (Priorité à l'environnement Jelastic)
+const port = process.env.PORT || 8080;
 
 console.log('=== SYSTÈME CAREFLOW DÉMARRAGE ===');
 console.log('Date:', new Date().toISOString());
 console.log('PID:', process.pid);
-console.log('Port Autorisé:', port);
-console.log('Node:', process.version);
-console.log('Env:', JSON.stringify({
-  PORT: process.env.PORT,
-  SERVER_PORT: process.env.SERVER_PORT,
-  NODE_ENV: process.env.NODE_ENV
-}));
+console.log('Port Cible:', port);
+console.log('Node Version:', process.version);
+console.log('Platform:', process.platform);
 
-// Configuration Environnement
-process.env.INTEGRATED = 'true';
-if (process.platform === 'linux') {
-  const dbPath = path.join(__dirname, 'server', 'prisma', 'dev.db');
-  process.env.DATABASE_URL = `file:${dbPath}`;
-  console.log('🐧 Mode Linux - DB:', dbPath);
-}
-
-// 1. Servir le Frontend
-const distPath = path.join(__dirname, 'dist');
-console.log('📂 Dossier Frontend (dist):', distPath);
-app.use(express.static(distPath));
-
-// Chargement du Backend (Version Ultra-Compatible)
-try {
-  console.log('⏳ Chargement du Backend...');
-  const backendPath = path.resolve(__dirname, 'server/dist/index.js');
-  const backendModule = require(backendPath);
-  
-  // On cherche l'app Express (soit direct, soit dans .default)
-  const backend = backendModule.default || (typeof backendModule === 'function' ? backendModule : null);
-  
-  if (backend && typeof backend === 'function') {
-    app.use(backend);
-    console.log('✅ Moteur Backend prêt (Express App chargée)');
-  } else {
-    console.error('❌ Erreur: Le backend chargé n\'est pas une fonction Express valide.');
-    console.log('Contenu du module:', typeof backendModule);
-  }
-} catch (err) {
-  console.error('❌ Erreur critique chargement backend:', err.message);
-  console.log('Assurez-vous d\'avoir fait: cd server && npx tsc');
-}
-
-// 3. Routes de base
-app.get('/debug', (req, res) => {
+// Diagnostic immédiat
+app.get('/ping', (req, res) => res.status(200).send('PONG'));
+app.get('/health', (req, res) => {
   res.json({ 
-    status: 'DEBUG', 
-    port, 
-    platform: process.platform, 
-    env: process.env.NODE_ENV,
-    dir: __dirname 
+    status: 'ALIVE', 
+    time: new Date(),
+    uptime: process.uptime(),
+    memory: process.memoryUsage()
   });
 });
 
-// 4. Redirection SPA
+// 1. Configuration Environnement & Base de données
+process.env.INTEGRATED = 'true';
+
+// Définition robuste du DATABASE_URL (Compatible Windows/Linux)
+const dbPath = path.resolve(__dirname, 'server/prisma/dev.db');
+if (!fs.existsSync(dbPath)) {
+  console.warn('⚠️ ATTENTION: Fichier DB non trouvé à:', dbPath);
+}
+
+// Sur SQLite, DATABASE_URL doit être un chemin absolu préfixé par file:
+process.env.DATABASE_URL = `file:${dbPath}`;
+console.log('📂 Base de données configurée à:', process.env.DATABASE_URL);
+
+// 2. Servir le Frontend
+const distPath = path.resolve(__dirname, 'dist');
+console.log('📂 Dossier Frontend (dist):', distPath);
+
+if (fs.existsSync(distPath)) {
+  app.use(express.static(distPath));
+} else {
+  console.error('❌ ERREUR: Dossier dist/ introuvable. Avez-vous lancé npm run build ?');
+}
+
+// 3. Chargement du Backend
+try {
+  console.log('⏳ Chargement du Backend...');
+  const backendPath = path.resolve(__dirname, 'server/dist/index.js');
+  
+  if (fs.existsSync(backendPath)) {
+    const backendModule = require(backendPath);
+    const backend = backendModule.default || (typeof backendModule === 'function' ? backendModule : null);
+    
+    if (backend && typeof backend === 'function') {
+      app.use(backend);
+      console.log('✅ Moteur Backend chargé avec succès');
+    } else {
+      console.error('❌ ERREUR: Le backend chargé n\'est pas une fonction Express valide.');
+    }
+  } else {
+    console.error('❌ ERREUR: Backend compilé introuvable à:', backendPath);
+    console.log('Action requise: cd server && npm install && npx tsc');
+  }
+} catch (err) {
+  console.error('❌ ERREUR CRITIQUE chargement backend:', err.message);
+  console.error(err.stack);
+}
+
+// 4. Redirection SPA (Doit être en dernier)
 app.get('*', (req, res) => {
-  res.sendFile(path.join(__dirname, 'dist', 'index.html'));
+  const indexPath = path.join(distPath, 'index.html');
+  if (fs.existsSync(indexPath)) {
+    res.sendFile(indexPath);
+  } else {
+    res.status(404).send('Frontend non disponible (dist/index.html manquant)');
+  }
 });
 
 // 5. Gestion des erreurs globales
 process.on('uncaughtException', (err) => {
-  console.error('💥 CRASH ÉVITÉ (Exception):', err);
+  console.error('💥 EXCEPTION NON GÉRÉE:', err);
 });
 
 process.on('unhandledRejection', (reason) => {
-  console.error('💥 CRASH ÉVITÉ (Rejection):', reason);
+  console.error('💥 REJECTION NON GÉRÉE:', reason);
 });
 
-// 6. Lancement
+// 6. Lancement du Serveur
 const server = app.listen(port, '0.0.0.0', () => {
   console.log(`🚀 SERVEUR ACTIF SUR LE PORT ${port}`);
+  console.log(`🔗 URL Locale: http://localhost:${port}`);
 });
 
 server.on('error', (err) => {
   if (err.code === 'EADDRINUSE') {
-    console.error(`❌ Port ${port} occupé. Tuez le processus avec 'pkill -f node'.`);
+    console.error(`❌ Port ${port} déjà utilisé. Tentative de récupération...`);
+    console.log(`Action conseillée: pkill -f node`);
   } else {
-    console.error('❌ Erreur Serveur:', err);
+    console.error('❌ Erreur Serveur Fatale:', err);
   }
 });
+

@@ -8,11 +8,14 @@ module.exports = {
       watch: false,
       max_memory_restart: '1G',
       env: {
-        NODE_ENV: 'production'
+        NODE_ENV: 'production',
+        PORT: 8080
       },
-      error_file: './logs/err.log',
-      out_file: './logs/out.log',
+      error_file: './logs/sa24care-error.log',
+      out_file: './logs/sa24care-out.log',
+      merge_logs: true,
       log_date_format: 'YYYY-MM-DD HH:mm:ss'
     }
   ]
 };
+
