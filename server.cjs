@@ -6,7 +6,7 @@ const app = express();
 app.get('/ping', (req, res) => res.status(200).send('PONG'));
 app.get('/health', (req, res) => res.json({ status: 'ALIVE', time: new Date() }));
 
-const port = 80; // Tentative sur le port 80 pour accès public direct
+const port = 8080; // Retour au port standard 8080 (le plus sûr)
 
 console.log('=== SYSTÈME CAREFLOW DÉMARRAGE ===');
 console.log('Date:', new Date().toISOString());
