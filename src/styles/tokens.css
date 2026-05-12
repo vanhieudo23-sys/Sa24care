@@ -15,7 +15,9 @@
   --cf-bg: #ffffff;
   --cf-bg-page: #f8fafc;
   --cf-bg-hover: #f1f5f9;
+  --cf-bg-soft: #f8fafc;
   --cf-border: #f1f5f9;
+  --cf-border-light: #f1f5f9;
   --cf-border-strong: #e2e8f0;
   --cf-border-input: #cbd5e1;
 
@@ -84,7 +86,9 @@
   --cf-bg: #1a1b1e;
   --cf-bg-page: #131416;
   --cf-bg-hover: #25262b;
+  --cf-bg-soft: #131416;
   --cf-border: #2c2e33;
+  --cf-border-light: #2c2e33;
   --cf-border-strong: #373a40;
   --cf-border-input: #373a40;
   --cf-text-main: #e4e4e7;

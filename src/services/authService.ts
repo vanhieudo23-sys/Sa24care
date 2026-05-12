@@ -10,8 +10,8 @@ export const login = async (email: string, password: string) => {
   const data = await response.json();
   if (!response.ok) throw new Error(data.error || 'Identifiants invalides');
   if (data.token) {
-    localStorage.setItem('sa24care_token', data.token);
-    localStorage.setItem('sa24care_user', JSON.stringify(data.user));
+    localStorage.setItem('token', data.token);
+    localStorage.setItem('user', JSON.stringify(data.user));
   }
   return data;
 };
@@ -25,19 +25,19 @@ export const verifySMS = async (tempToken: string, code: string) => {
   });
   const data = await response.json();
   if (!response.ok) throw new Error(data.error || 'Code invalide');
-  localStorage.setItem('sa24care_token', data.token);
-  localStorage.setItem('sa24care_user', JSON.stringify(data.user));
+  localStorage.setItem('token', data.token);
+  localStorage.setItem('user', JSON.stringify(data.user));
   return data;
 };
 
 export const logout = () => {
-  localStorage.removeItem('sa24care_token');
-  localStorage.removeItem('sa24care_user');
+  localStorage.removeItem('token');
+  localStorage.removeItem('user');
 };
 
 export const getCurrentUser = (): User | null => {
   try {
-    const user = localStorage.getItem('sa24care_user');
+    const user = localStorage.getItem('user');
     return user ? JSON.parse(user) : null;
   } catch {
     return null;
@@ -46,7 +46,7 @@ export const getCurrentUser = (): User | null => {
 
 export const getCurrentToken = (): string | null => {
   try {
-    return localStorage.getItem('sa24care_token');
+    return localStorage.getItem('token');
   } catch {
     return null;
   }

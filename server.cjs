@@ -27,15 +27,18 @@ app.get('/health', (req, res) => {
 // 1. Configuration Environnement & Base de données
 process.env.INTEGRATED = 'true';
 
-// Définition robuste du DATABASE_URL (Compatible Windows/Linux)
-const dbPath = path.resolve(__dirname, 'server/prisma/dev.db');
-if (!fs.existsSync(dbPath)) {
-  console.warn('⚠️ ATTENTION: Fichier DB non trouvé à:', dbPath);
+// Si DATABASE_URL n'est pas défini dans l'environnement, fallback SQLite pour dev local
+if (!process.env.DATABASE_URL) {
+  const dbPath = path.resolve(__dirname, 'server/prisma/dev.db');
+  if (fs.existsSync(dbPath)) {
+    process.env.DATABASE_URL = `file:${dbPath}`;
+    console.log('📂 Base de données SQLite (dev):', process.env.DATABASE_URL);
+  } else {
+    console.warn('⚠️ ATTENTION: Aucun DATABASE_URL défini et dev.db introuvable');
+  }
+} else {
+  console.log('📂 Base de données configurée depuis DATABASE_URL');
 }
-
-// Sur SQLite, DATABASE_URL doit être un chemin absolu préfixé par file:
-process.env.DATABASE_URL = `file:${dbPath}`;
-console.log('📂 Base de données configurée à:', process.env.DATABASE_URL);
 
 // 2. Servir le Frontend
 const distPath = path.resolve(__dirname, 'dist');
@@ -50,9 +53,17 @@ if (fs.existsSync(distPath)) {
 // 3. Chargement du Backend
 try {
   console.log('⏳ Chargement du Backend...');
-  const backendPath = path.resolve(__dirname, 'server/dist/index.js');
+  const backendBase = path.resolve(__dirname, 'server/dist/index');
+  let backendPath = '';
   
-  if (fs.existsSync(backendPath)) {
+  if (fs.existsSync(backendBase + '.js')) {
+    backendPath = backendBase + '.js';
+  } else if (fs.existsSync(backendBase + '.cjs')) {
+    backendPath = backendBase + '.cjs';
+  }
+
+  if (backendPath) {
+    console.log('📦 Fichier backend trouvé:', backendPath);
     const backendModule = require(backendPath);
     const backend = backendModule.default || (typeof backendModule === 'function' ? backendModule : null);
     
@@ -63,10 +74,11 @@ try {
       console.error('❌ ERREUR: Le backend chargé n\'est pas une fonction Express valide.');
     }
   } else {
-    console.error('❌ ERREUR: Backend compilé introuvable à:', backendPath);
+    console.error('❌ ERREUR: Backend compilé (index.js ou index.cjs) introuvable dans server/dist/');
     console.log('Action requise: cd server && npm install && npx tsc');
   }
 } catch (err) {
+
   console.error('❌ ERREUR CRITIQUE chargement backend:', err.message);
   console.error(err.stack);
 }
