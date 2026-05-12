@@ -41,6 +41,7 @@ const ADMIN_TABS: TabItem[] = [
 const STAFF_TABS: TabItem[] = [
   { label: 'Ma Tournée', path: '/dashboard-soignant', icon: MapPin },
   { label: 'Planning', path: '/mon-planning', icon: CalendarIcon },
+  { label: 'OPAS', path: '/opas', icon: Stethoscope },
   { label: 'Enregistrer', path: '/enregistrer-actions', icon: PlusCircle },
   { label: 'Patients', path: '/patients', icon: Heart },
   { label: 'Messages', path: '/messages', icon: Mail },

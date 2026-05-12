@@ -8,7 +8,7 @@ import PlanningQuotidien from './PlanningQuotidien';
 import { useAuthContext } from '../context/AuthContext';
 import {
   Search, Zap, X, Upload,
-  Ban, Calendar, CheckCircle,
+  Ban, Calendar, CheckCircle, Clock,
   Briefcase, Umbrella, Plane, Heart, AlertTriangle, Baby, Shield,
   GraduationCap, Truck, Maximize2, Minimize2
 } from 'lucide-react';

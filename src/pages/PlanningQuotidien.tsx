@@ -80,6 +80,15 @@ const PlanningQuotidien = ({ noLayout = false, externalDate, excludedEmployeeIds
   useEffect(() => {
     if (externalDate) setCurrentDate(externalDate);
   }, [externalDate]);
+
+  const navigateDay = (amount: number) => {
+    setCurrentDate(prev => {
+      const d = new Date(prev);
+      d.setDate(d.getDate() + amount);
+      return d;
+    });
+  };
+
   const [searchQuery, setSearchQuery] = useState('');
 
   const todayStr = format(currentDate, 'yyyy-MM-dd');

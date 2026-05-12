@@ -3,7 +3,7 @@ import {
   Calendar, ChevronLeft, ChevronRight, Copy, Trash2, 
   MoreHorizontal, Plus, Search, Filter, RefreshCw,
   Clock, CheckCircle2, UserCheck, AlertCircle,
-  Download, FileText, Zap, Settings
+  Download, FileText, Zap, Settings, Printer
 } from 'lucide-react';
 import { format, addDays, subDays } from 'date-fns';
 import { fr } from 'date-fns/locale';
@@ -30,6 +30,7 @@ const PlanningPrestations = ({ noLayout = false, externalDate, excludedEmployeeI
   useEffect(() => {
     if (externalDate) setCurrentDate(externalDate);
   }, [externalDate]);
+
   const [missions, setMissions] = useState<any[]>(() => {
     return (YEAR_2026_PRESTATIONS as any[]).map(p => ({
       ...p,

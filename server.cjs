@@ -28,7 +28,9 @@ if (process.platform === 'linux') {
 }
 
 // 1. Servir le Frontend
-app.use(express.static(path.join(__dirname, 'dist')));
+const distPath = path.join(__dirname, 'dist');
+console.log('📂 Dossier Frontend (dist):', distPath);
+app.use(express.static(distPath));
 
 // Chargement du Backend (Version Ultra-Compatible)
 try {
