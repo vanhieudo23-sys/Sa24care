@@ -4,7 +4,7 @@ const fs = require('fs');
 const app = express();
 
 // Configuration du Port (Priorité à l'environnement Jelastic)
-const port = process.env.PORT || 8080;
+const port = process.env.PORT || 3000;
 
 console.log('=== SYSTÈME CAREFLOW DÉMARRAGE ===');
 console.log('Date:', new Date().toISOString());

@@ -9,7 +9,7 @@ module.exports = {
       max_memory_restart: '1G',
       env: {
         NODE_ENV: 'production',
-        PORT: 8080
+        PORT: 3000
       },
       error_file: './logs/sa24care-error.log',
       out_file: './logs/sa24care-out.log',
