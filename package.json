@@ -13,7 +13,7 @@
     "logs:prod": "pm2 logs sa24care-prod",
     "lint": "eslint .",
     "preview": "vite preview",
-    "postinstall": "npm install --prefix server && npx prisma generate --schema=./server/prisma/schema.prisma && npm run build && npm run build:server"
+    "postinstall": "npm install --prefix server && npx prisma generate --schema=./server/prisma/schema.prisma"
   },
   "dependencies": {
     "axios": "^1.15.0",
