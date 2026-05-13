@@ -7,7 +7,7 @@ import {
   LayoutDashboard, Heart, Users2, Calendar,
   Stethoscope, Package, Building2, CreditCard,
   MapPin, Mail, Clock, LogOut,
-  Menu, X, Home, PlusCircle, Calendar as CalendarIcon,
+  Menu, Home, PlusCircle, Calendar as CalendarIcon,
   ChevronUp, Palette, Settings, User as UserIcon
 } from 'lucide-react';
 import './Layout.css';
@@ -86,11 +86,6 @@ const Layout: React.FC<LayoutProps> = ({ children, title, showBack, extraHeaderC
       )}
 
       <nav className={`cf-sidebar ${sidebarOpen ? 'open' : ''}`}>
-        <div className="cf-sidebar-mobile-header">
-          <button className="cf-sidebar-close" onClick={() => setSidebarOpen(false)} aria-label="Fermer">
-            <X size={22} />
-          </button>
-        </div>
         <div className="cf-logo-container" onClick={() => handleNavClick(logoDestination)}>
           <Logo size={40} />
           <div className="cf-logo-text">

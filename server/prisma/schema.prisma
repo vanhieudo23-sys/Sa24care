@@ -100,6 +100,8 @@ model Staff {
   email        String?
   phone        String?
   bankInfo     String?
+  rate         Float?   @default(45)
+  baseSalary   Float?   @default(6500)
 
   shifts               Shift[]
   absences             AbsenceRequest[]
@@ -344,6 +346,8 @@ model Availability {
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+
+  @@unique([employeeId, date])
 }
 
 model AvanceArgentPatient {
@@ -572,7 +576,11 @@ model PrestationOPAS {
   id                  String  @id @default(uuid())
   code                String
   intitule            String
-  typeLamalCategorie  String // A, B, C, N
+  typeLamalCategorie  String // A, B, C, N, PSY, NON_OPAS
+  groupeLabel         String? // e.g. "Mesures diagnostiques", "Hygiène et confort"
+  rolesRequis         String? // JSON array of role codes: ["ASSC","INF"]
+  dureeEstimeeMinMin  Int?
+  dureeEstimeeMinMax  Int?
   quantiteParPeriode  Float?
   typePeriode         String? // jour, semaine, mois
   dureeMinutesEstimee Int?

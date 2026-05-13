@@ -1,22 +1,26 @@
 import React, { useState } from 'react';
 import Layout from '../components/Layout';
-import { Sparkles, Box, Users, MessageSquare, Home } from 'lucide-react';
+import { Sparkles, Package, Users, MessageSquare, Home, Boxes, BookOpen } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import AmeliorationContinue from './AmeliorationContinue';
-import GestionStocksAvancee from './GestionStocksAvancee';
+import MaterielManager from './MaterielManager';
 import Partners from './Partners';
 import Messages from './Messages';
 import PlanMenage from './PlanMenage';
+import GestionStock from './GestionStock';
+import ProtocolesSoins from '../components/ProtocolesSoins';
 
 const HubDivers = () => {
   const [activeTab, setActiveTab] = useState('amelioration');
 
   const tabs = [
     { id: 'amelioration', label: 'Amélioration', icon: Sparkles },
-    { id: 'stocks', label: 'Gestion Stock', icon: Box },
+    { id: 'materiel', label: 'Matériel', icon: Package },
     { id: 'partenaires', label: 'Partenaire', icon: Users },
     { id: 'messages', label: 'Message', icon: MessageSquare },
     { id: 'menage', label: 'Plan Ménage', icon: Home },
+    { id: 'stock', label: 'Gestion Stock', icon: Boxes },
+    { id: 'protocoles', label: 'Protocoles', icon: BookOpen },
   ];
 
   return (
@@ -47,10 +51,12 @@ const HubDivers = () => {
               transition={{ duration: 0.2 }}
             >
               {activeTab === 'amelioration' && <AmeliorationContinue noLayout />}
-              {activeTab === 'stocks' && <GestionStocksAvancee noLayout />}
+              {activeTab === 'materiel' && <MaterielManager noLayout />}
               {activeTab === 'partenaires' && <Partners noLayout />}
               {activeTab === 'messages' && <Messages noLayout />}
               {activeTab === 'menage' && <PlanMenage noLayout />}
+              {activeTab === 'stock' && <GestionStock noLayout />}
+              {activeTab === 'protocoles' && <ProtocolesSoins />}
             </motion.div>
           </AnimatePresence>
         </div>

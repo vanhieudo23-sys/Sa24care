@@ -10,9 +10,8 @@ const getPlanningData = async (req, res) => {
             return res.status(400).json({ error: 'month requis (format YYYY-MM)' });
         }
         const [year, monthNum] = month.split('-').map(Number);
-        const startDate = new Date(`${year}-${String(monthNum).padStart(2, '0')}-01`);
-        const lastDay = new Date(year, monthNum, 0).getDate();
-        const endDate = new Date(`${year}-${String(monthNum).padStart(2, '0')}-${lastDay}`);
+        const startDate = new Date(year, monthNum - 1, 1);
+        const endDate = new Date(year, monthNum, 0, 23, 59, 59, 999);
         const employees = await prisma.staff.findMany({ where: { status: 'ACTIVE' } });
         const availabilities = await prisma.availability.findMany({
             where: {
@@ -82,18 +81,34 @@ const getScheduledPrestationsForEmployee = async (req, res) => {
 exports.getScheduledPrestationsForEmployee = getScheduledPrestationsForEmployee;
 const savePlanningChanges = async (req, res) => {
     try {
-        const { changes, absenceUpdate } = req.body;
-        if (absenceUpdate?.id) {
-            // handle absence update logic mapped to Prisma
-            return res.status(200).json({ success: true, saved: 1 });
-        }
+        const { changes } = req.body;
         if (!changes || !Array.isArray(changes)) {
             return res.status(400).json({ error: 'changes requis' });
         }
-        // Implementation of savePlanningChanges mapping to Prisma (Availability create/update/delete)
+        const operations = changes.map((c) => {
+            const date = new Date(c.date);
+            date.setHours(12, 0, 0, 0); // Normalize to midday to avoid TZ issues
+            return prisma.availability.upsert({
+                where: {
+                    employeeId_date: {
+                        employeeId: c.employeeId,
+                        date: date
+                    }
+                },
+                update: { type: c.type },
+                create: {
+                    employeeId: c.employeeId,
+                    date: date,
+                    type: c.type,
+                    isFullDay: true
+                }
+            });
+        });
+        await prisma.$transaction(operations);
         res.status(200).json({ success: true, saved: changes.length });
     }
     catch (error) {
+        console.error('savePlanningChanges error:', error);
         res.status(500).json({ error: 'Internal server error' });
     }
 };

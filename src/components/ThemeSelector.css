@@ -39,10 +39,38 @@
 }
 
 /* Specific icon colors if needed */
-.theme-swatch[title="Clair"] { background: #fff; color: #2563eb; border: 1px solid #e2e8f0; }
-.theme-swatch[title="Sombre"] { background: #1a1b1e; color: #fff; }
-.theme-swatch[title="Océan"] { background: #0078d4; color: #fff; }
-.theme-swatch[title="Forêt"] { background: #107c10; color: #fff; }
-.theme-swatch[title="Mystique"] { background: #5c2d91; color: #fff; }
-.theme-swatch[title="Feu"] { background: #d13438; color: #fff; }
-.theme-swatch[title="Orageux"] { background: #1b1a19; color: #fff; }
+.theme-swatch[title="Clair"] {
+  background: #fff;
+  color: #2563eb;
+  border: 1px solid #e2e8f0;
+}
+
+.theme-swatch[title="Sombre"] {
+  background: #1a1b1e;
+  color: #fff;
+}
+
+.theme-swatch[title="Océan"] {
+  background: #0078d4;
+  color: #fff;
+}
+
+.theme-swatch[title="Forêt"] {
+  background: #107c10;
+  color: #fff;
+}
+
+.theme-swatch[title="Mystique"] {
+  background: #5c2d91;
+  color: #fff;
+}
+
+.theme-swatch[title="Feu"] {
+  background: #d13438;
+  color: #fff;
+}
+
+.theme-swatch[title="Orageux"] {
+  background: #1b1a19;
+  color: #fff;
+}

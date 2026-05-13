@@ -1,11 +1,11 @@
 import React, { useState, useMemo, useRef } from 'react';
 import Layout from '../components/Layout';
 import {
-  FileText, Plus, Search, ChevronRight,
-  History, User, Home, ShieldCheck, CheckCircle2, Clock,
+  FileText, Plus, Search,
+  History, User, Home, ShieldCheck,
   Printer, X, Stethoscope, Download,
-  Users, Calendar, ClipboardList, FileCheck, FileSignature,
-  AlertCircle, ArrowRight, HelpCircle, Scale, Droplets, Heart
+  Users, ClipboardList, FileSignature,
+  ArrowRight, HelpCircle, Scale, Droplets, Heart
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { format } from 'date-fns';
@@ -39,7 +39,9 @@ const ACTES_AVS = [
   { id: 'toilettes', label: 'Aller aux toilettes' },
   { id: 'deplacer', label: 'Se déplacer / contacts sociaux' },
 ];
-const AIDES_NECESSAIRES = ['Aide au lever/coucher', 'Aide à l\'habillage', 'Aide à l\'alimentation', 'Aide à la toilette', 'Aide aux déplacements', 'Surveillance constante'];
+/* eslint-disable @typescript-eslint/no-unused-vars */
+const AIDES_NECESSAIRES = ['Aide au lever/coucher', "Aide à l'habillage", "Aide à l'alimentation", 'Aide à la toilette', 'Aide aux déplacements', 'Surveillance constante'];
+/* eslint-enable @typescript-eslint/no-unused-vars */
 
 interface ContratsPatientsProps { noLayout?: boolean; }
 
@@ -61,7 +63,7 @@ const ContratsPatients: React.FC<ContratsPatientsProps> = ({ noLayout = false })
           dob: p.dob ? format(new Date(p.dob), 'dd.MM.yyyy') : (p.dob || '-')
         }));
         setPatients(mapped);
-      } catch (error) {
+      } catch {
         setPatients(MOCK_PATIENTS);
       }
     };
@@ -73,7 +75,7 @@ const ContratsPatients: React.FC<ContratsPatientsProps> = ({ noLayout = false })
   const [evalOccasionnelles, setEvalOccasionnelles] = useState<Record<string, boolean>>({});
   const [evalFreq, setEvalFreq] = useState('1'); const [evalDuree, setEvalDuree] = useState('2'); const [evalHeures, setEvalHeures] = useState('1.5');
   const [evalPropositions, setEvalPropositions] = useState(''); const [evalEvaluateur, setEvalEvaluateur] = useState('Van Hieu Do, Infirmier'); const [evalDate, setEvalDate] = useState(format(new Date(), 'yyyy-MM-dd'));
-  const [certifMotif, setCertifMotif] = useState(''); const [certifDuree, setCertifDuree] = useState(''); const [certifDateDebut, setCertifDateDebut] = useState(format(new Date(), 'yyyy-MM-dd')); const [certifHeures, setCertifHeures] = useState('10');
+  const [certifMotif, setCertifMotif] = useState(''); const [certifDateDebut, setCertifDateDebut] = useState(format(new Date(), 'yyyy-MM-dd')); const [certifHeures, setCertifHeures] = useState('10');
   const [avsActes, setAvsActes] = useState<Record<string, { oui: boolean; desc: string; depuis: string; freq: string }>>({});
   const [avsSurveillance, setAvsSurveillance] = useState({ jour: false, nuit: false, seul: 'non', motif: '', qui: '' });
   const [avsCuratelle, setAvsCuratelle] = useState(false);
@@ -96,13 +98,34 @@ const ContratsPatients: React.FC<ContratsPatientsProps> = ({ noLayout = false })
   const handlePrint = () => {
     const printContent = printRef.current;
     if (!printContent) { window.print(); setShowPdfPreview(false); return; }
-    const original = document.body.innerHTML;
     const styles = Array.from(document.querySelectorAll('link[rel="stylesheet"], style'))
       .map(s => s.outerHTML).join('\n');
-    document.body.innerHTML = `<html><head>${styles}<style>body{background:#fff;padding:0;margin:0}@page{size:A4;margin:15mm}</style></head><body>${printContent.outerHTML}</body></html>`;
-    window.print();
-    document.body.innerHTML = original;
-    window.location.reload();
+    const printWindow = window.open('', '_blank', 'width=900,height=700');
+    if (!printWindow) { window.print(); setShowPdfPreview(false); return; }
+    const refNumber = `SA24-${activeForm}-${format(new Date(), 'yyyyMMdd')}-${selectedPatient?.id || '001'}`;
+    printWindow.document.write(`
+      <!DOCTYPE html><html><head><meta charset="utf-8"><title>${refNumber}</title>
+      ${styles}
+      <style>
+        body { background: #fff; padding: 0; margin: 0; font-family: 'Inter', sans-serif; }
+        @page { size: A4; margin: 18mm 15mm 22mm 15mm; }
+        @media print {
+          .cp-print-actions { display: none !important; }
+          body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+        .cp-print-actions { position: fixed; bottom: 20px; right: 20px; z-index: 9999; display: flex; gap: 8px; }
+        .cp-print-actions button { padding: 10px 20px; border-radius: 8px; border: none; font-weight: 700; cursor: pointer; font-size: 14px; }
+        .cp-print-btn { background: #2563eb; color: #fff; }
+        .cp-print-close { background: #e2e8f0; color: #475569; }
+      </style></head><body>
+      <div class="cp-print-actions">
+        <button class="cp-print-close" onclick="window.close()">Fermer</button>
+        <button class="cp-print-btn" onclick="window.print()">Imprimer / Enregistrer PDF</button>
+      </div>
+      ${printContent.outerHTML}
+      </body></html>`);
+    printWindow.document.close();
+    printWindow.focus();
     setShowPdfPreview(false);
   };
 
@@ -132,13 +155,6 @@ const ContratsPatients: React.FC<ContratsPatientsProps> = ({ noLayout = false })
       doc.text("Rue de l'Envers 19, 2605 Sonceboz | +41 79 952 41 22 | infos@sa24.ch", 20, 15);
       doc.text(`Page ${pg} / ${tot}`, w - 25, 10, { align: 'right' });
       doc.setDrawColor(226, 232, 240); doc.setLineWidth(0.3); doc.line(20, 23, w - 20, 23);
-    };
-
-    const addLine = (label: string, value: string, x: number, y: number, labelW: number = 50) => {
-      doc.setFontSize(8); doc.setFont('helvetica', 'bold'); doc.setTextColor(30, 58, 95);
-      doc.text(label, x, y);
-      doc.setFont('helvetica', 'normal'); doc.setTextColor(71, 85, 105);
-      doc.text(value || '\u2014', x + labelW, y);
     };
 
     const addSection = (num: string, title: string, y: number): number => {
@@ -289,31 +305,146 @@ const ContratsPatients: React.FC<ContratsPatientsProps> = ({ noLayout = false })
       doc.setFontSize(6); doc.text('Soins & Accompagnement 24 S\u00e0rl \u2014 Contrat de prestation de service', 20, h - 12);
 
     } else {
-      // Official forms — neutral header
+      // Official forms — proper header with form number and institution info
       const formTitles: Record<string,string> = {
-        ALLOC_AVS: 'DEMANDE D\u2019ALLOCATION POUR IMPOTENT \u2014 AVS (form. 009.002)',
-        MOYENS_AVS: 'DEMANDE DE MOYENS AUXILIAIRES \u2014 AVS (form. 009.001)',
-        CERTIF_MED: 'CERTIFICAT M\u00c9DICAL \u2014 Aide et T\u00c2ches d\u2019Assistance au M\u00e9nage (Art. 17 Oi LPC)',
-        ORD_INCONT: 'ORDONNANCE M\u00c9DICALE \u2014 Produits d\u2019Incontinence',
-        LIMA_INCONT: 'FORMULAIRE LIMA \u2014 Produits d\u2019Incontinence (Bon de commande)',
-        SUIVI_INCONT: 'SUIVI & \u00c9VALUATION \u2014 Protection d\u2019Incontinence',
-        DOSSIER_TRANSFERT: 'DOSSIER DE TRANSFERT \u2014 Patient (Document confidentiel)',
+        ALLOC_AVS: "DEMANDE D\u2019ALLOCATION POUR IMPOTENT \u2014 AVS (form. 009.002)",
+        MOYENS_AVS: "DEMANDE DE MOYENS AUXILIAIRES \u2014 AVS (form. 009.001)",
+        CERTIF_MED: "CERTIFICAT M\u00c9DICAL \u2014 Aide et T\u00c2ches d\u2019Assistance au M\u00e9nage (Art. 17 Oi LPC)",
+        ORD_INCONT: "ORDONNANCE M\u00c9DICALE \u2014 Produits d\u2019Incontinence",
+        LIMA_INCONT: "FORMULAIRE LIMA \u2014 Produits d\u2019Incontinence (Bon de commande)",
+        SUIVI_INCONT: "SUIVI & \u00c9VALUATION \u2014 Protection d\u2019Incontinence",
+        DOSSIER_TRANSFERT: "DOSSIER DE TRANSFERT \u2014 Patient (Document confidentiel)",
         EVAL_MENAGE: "FORMULAIRE D\u2019\u00c9VALUATION \u2014 Aide au M\u00e9nage",
       };
-      doc.setFontSize(12); doc.setFont('helvetica', 'bold'); doc.setTextColor(30, 58, 95);
-      doc.text(formTitles[activeForm] || activeForm, w / 2, y, { align: 'center' }); y += 10;
+      const refNumber = `SA24-${activeForm}-${format(new Date(), 'yyyyMMdd')}`;
 
+      // Header with blue bar
+      doc.setFillColor(30, 58, 95);
+      doc.rect(0, 0, w, 8, 'F');
+      doc.setFontSize(6); doc.setFont('helvetica', 'normal'); doc.setTextColor(255, 255, 255);
+      doc.text(refNumber, 20, 5);
+
+      addSA24Header(1, 1);
+
+      doc.setFontSize(10); doc.setFont('helvetica', 'bold'); doc.setTextColor(30, 58, 95);
+      const lines = doc.splitTextToSize(formTitles[activeForm] || activeForm, w - 40);
+      doc.text(lines, w / 2, 30, { align: 'center' }); const titleH = lines.length * 5;
+
+      doc.setFontSize(7); doc.setFont('helvetica', 'normal'); doc.setTextColor(100, 116, 139);
+      doc.text(`R\u00e9f. : ${refNumber}`, 20, 30 + titleH + 6);
+      doc.text(`Date : ${format(new Date(), 'dd.MM.yyyy', { locale: fr })}`, 120, 30 + titleH + 6);
+      doc.text(`Lieu : Sonceboz, Suisse`, 20, 30 + titleH + 12);
+
+      y = 30 + titleH + 20;
+
+      // Patient info in a bordered box
+      doc.setDrawColor(30, 58, 95); doc.setLineWidth(0.6);
+      doc.rect(20, y, w - 40, 22);
+      doc.setFillColor(241, 245, 249); doc.rect(20, y, w - 40, 6, 'F');
+      doc.setFontSize(6); doc.setFont('helvetica', 'bold'); doc.setTextColor(30, 58, 95);
+      doc.text('B\u00c9N\u00c9FICIAIRE / PATIENT', 23, y + 4.5);
       doc.setFontSize(8); doc.setFont('helvetica', 'bold'); doc.setTextColor(30, 58, 95);
-      doc.text(`Patient : ${patient.firstName} ${patient.lastName}`, 20, y); y += 4;
+      doc.text(`${patient.firstName} ${patient.lastName}`, 23, y + 11);
       doc.setFont('helvetica', 'normal'); doc.setTextColor(71, 85, 105);
-      if (patient.address) { doc.text(patient.address, 20, y); y += 4; }
-      if (patient.dob) { doc.text(`N\u00e9(e) le ${patient.dob} | AVS ${patient.avs || '\u2014'}`, 20, y); y += 4; }
-      y += 6;
-      doc.text('Veuillez compl\u00e9ter les champs ci-dessous et signer avant impression.', 20, y); y += 8;
+      if (patient.address) { doc.text(patient.address, 23, y + 16); }
+      doc.setFontSize(6);
+      if (patient.dob) { doc.text(`N\u00e9(e) le ${patient.dob}`, 130, y + 11); }
+      if (patient.avs) { doc.text(`AVS : ${patient.avs}`, 130, y + 16); }
+      y += 30;
 
-      y = addSignatures(y, 'Patient / Repr\u00e9sentant', 'Professionnel de sant\u00e9');
-      doc.setFontSize(6); doc.setFont('helvetica','italic'); doc.setTextColor(148,163,184);
-      doc.text(`Document g\u00e9n\u00e9r\u00e9 le ${format(new Date(), 'dd.MM.yyyy', { locale: fr })}`, 20, h - 12);
+      // Body — professional template structure
+      doc.setFontSize(7); doc.setFont('helvetica', 'normal'); doc.setTextColor(71, 85, 105);
+      const bodyTexts: Record<string, string[]> = {
+        ALLOC_AVS: [
+          "Formulaire officiel de demande d\u2019allocation pour impotent aupr\u00e8s de l\u2019Assurance-Vieillesse et Survivants (AVS).",
+          "Ce document doit \u00eatre accompagn\u00e9 d\u2019un rapport m\u00e9dical d\u00e9taill\u00e9 attestant de l\u2019impotence du b\u00e9n\u00e9ficiaire.",
+          "Les sections suivantes doivent \u00eatre compl\u00e9t\u00e9es :",
+          "\u2022 Renseignements personnels (AVS, \u00e9tat civil, caisse de compensation)",
+          "\u2022 Donn\u00e9es sur l\u2019atteinte \u00e0 la sant\u00e9 (origine, m\u00e9decin traitant)",
+          "\u2022 Actes ordinaires de la vie (AOV) avec descriptions d\u00e9taill\u00e9es",
+          "\u2022 Surveillance et alitement",
+          "\u2022 Soins m\u00e9dicaux permanents",
+          "Les informations fournies doivent \u00eatre compl\u00e8tes et conformes \u00e0 la v\u00e9rit\u00e9 (art. 8 LPGA)."
+        ],
+        MOYENS_AVS: [
+          "Demande de prise en charge de moyens auxiliaires aupr\u00e8s de l\u2019AVS/AI (form. 009.001).",
+          "Annexes requises : pi\u00e8ces d\u2019identit\u00e9, certificats m\u00e9dicaux, devis d\u00e9taill\u00e9s et factures.",
+          "La demande doit \u00eatre accompagn\u00e9e d\u2019une prescription m\u00e9dicale r\u00e9cente."
+        ],
+        CERTIF_MED: [
+          "Certificat m\u00e9dical pour l\u2019aide et les t\u00e2ches d\u2019assistance au m\u00e9nage (Art. 17 Oi LPC).",
+          "P\u00e9riode de validit\u00e9 et volume d\u2019aide requis exprim\u00e9s en heures/mois.",
+          "Destinataire : Caisse de compensation du canton de Berne, Division prestations."
+        ],
+        ORD_INCONT: [
+          "Ordonnance m\u00e9dicale pour la fourniture de produits d\u2019incontinence.",
+          "Type d\u2019incontinence : moyenne (15.01.01), s\u00e9v\u00e8re (15.01.02) ou totale (15.01.03).",
+          "Justification m\u00e9dicale et p\u00e9riode de validit\u00e9 requises."
+        ],
+        LIMA_INCONT: [
+          "Bon de commande pour les produits d\u2019incontinence selon la Liste des Moyens et Appareils (LiMA).",
+          "Produits prescrits avec codes LiMA, d\u00e9signations et quantit\u00e9s mensuelles.",
+          "N\u00b0 de d\u00e9cision AI requis si applicable."
+        ],
+        SUIVI_INCONT: [
+          "Document de suivi et d\u2019\u00e9valuation de la protection d\u2019incontinence.",
+          "Comprend l\u2019\u00e9tat cutan\u00e9, la fr\u00e9quence des fuites et les recommandations.",
+          "Outil d\u2019am\u00e9lioration continue de la qualit\u00e9 des soins."
+        ],
+        DOSSIER_TRANSFERT: [
+          "Document confidentiel de transfert patient entre \u00e9tablissements ou prestataires.",
+          "Contient les coordonn\u00e9es du patient, le motif du transfert et les documents joints.",
+          "Doit \u00eatre accompagn\u00e9 du dossier de soins et des ordonnances en cours."
+        ],
+        EVAL_MENAGE: [
+          "Formulaire d\u2019\u00e9valuation pour la mise en place d\u2019une aide au m\u00e9nage.",
+          "R\u00e9partition des t\u00e2ches entre le client (C), l\u2019entourage (E) et le prestataire (SA24).",
+          "T\u00e2ches occasionnelles et propositions d\u2019am\u00e9lioration incluses."
+        ]
+      };
+      const texts = bodyTexts[activeForm] || ["Document officiel g\u00e9n\u00e9r\u00e9 par Soins & Accompagnement 24 S\u00e0rl."];
+      texts.forEach((txt, i) => {
+        doc.setFontSize(7);
+        if (i === 0) { doc.setFont('helvetica', 'bold'); doc.setTextColor(30, 58, 95); }
+        else { doc.setFont('helvetica', 'normal'); doc.setTextColor(71, 85, 105); }
+        doc.text(txt, 22, y); y += (i === 0 ? 6 : 5);
+      });
+      y += 6;
+
+      // Form fields (generic placeholder structure)
+      doc.setFontSize(8); doc.setFont('helvetica', 'bold'); doc.setTextColor(30, 58, 95);
+      doc.text('Champs \u00e0 compl\u00e9ter :', 20, y); y += 6;
+      doc.setDrawColor(200, 210, 220); doc.setLineWidth(0.3);
+      const fields = [
+        ['M\u00e9decin traitant :', ''],
+        ['Assurance maladie / Caisse :', ''],
+        ['N\u00b0 carte d\u2019assurance :', ''],
+        ['P\u00e9riode de validit\u00e9 :', `Du ________  Au ________`],
+        ['Observations compl\u00e9mentaires :', ''],
+      ];
+      fields.forEach(([l, v]) => {
+        doc.setFontSize(7); doc.setFont('helvetica', 'bold'); doc.setTextColor(30, 58, 95);
+        doc.text(l, 22, y);
+        if (v) { doc.setFont('helvetica', 'normal'); doc.setTextColor(148, 163, 184); doc.text(v, 80, y); }
+        doc.line(22, y + 3, w - 22, y + 3);
+        y += 9;
+      });
+      y += 4;
+
+      y = addSignatures(y, 'Patient / Repr\u00e9sentant l\u00e9gal', 'M\u00e9decin traitant / Professionnel de sant\u00e9');
+
+      // Confidentiality notice
+      doc.setFontSize(5.5); doc.setFont('helvetica', 'italic'); doc.setTextColor(148, 163, 184);
+      const confLines = doc.splitTextToSize(
+        'CONFIDENTIEL — Document contenant des donn\u00e9es personnelles et m\u00e9dicales prot\u00e9g\u00e9es par la LPD (RS 235.1). Toute reproduction ou diffusion non autoris\u00e9e est strictement interdite.',
+        w - 40
+      );
+      doc.text(confLines, 20, y + 4);
+
+      // Footer
+      doc.setFontSize(6); doc.setFont('helvetica', 'normal'); doc.setTextColor(148, 163, 184);
+      doc.text(`R\u00e9f. : ${refNumber}  |  G\u00e9n\u00e9r\u00e9 le ${format(new Date(), 'dd.MM.yyyy \u00e0 HH:mm', { locale: fr })}  |  Soins & Accompagnement 24 S\u00e0rl`, 20, h - 14);
+      doc.text('Rue de l\'Envers 19, 2605 Sonceboz  |  +41 79 952 41 22  |  infos@sa24.ch', 20, h - 9);
     }
 
     doc.save(`SA24_${activeForm}_${p.name?.replace(/\s+/g,'_') || 'patient'}.pdf`);
@@ -725,7 +856,8 @@ const ContratsPatients: React.FC<ContratsPatientsProps> = ({ noLayout = false })
                     {activeForm==='DOSSIER_TRANSFERT'&&renderDossierTransfert()}
                     <div className="form-footer">
                       <button className="cf-btn cf-btn-secondary" onClick={()=>setActiveForm(null)}>Annuler</button>
-                      <button className="cf-btn cf-btn-primary" onClick={()=>setShowPdfPreview(true)}><Printer size={16}/> Imprimer / PDF</button>
+                      <button className="cf-btn cf-btn-secondary" onClick={handleDownloadPDF}><Download size={16}/> Télécharger PDF</button>
+                      <button className="cf-btn cf-btn-primary" onClick={()=>setShowPdfPreview(true)}><Printer size={16}/> Aperçu / Imprimer</button>
                     </div>
                   </motion.div>
                 ):(<div className="form-placeholder"><FileText size={48} strokeWidth={1}/><p>{selectedPatient?'Choisissez un type de document':'Sélectionnez un patient puis un document'}</p></div>)}
@@ -734,7 +866,171 @@ const ContratsPatients: React.FC<ContratsPatientsProps> = ({ noLayout = false })
           </div>
         ):(<div className="history-view"><div className="history-view-inner" style={{padding:40,textAlign:'center',color:'var(--cf-text-muted)'}}>Aucun document généré</div></div>)}
       </div>
-      <AnimatePresence>{showPdfPreview&&activeForm&&selectedPatient&&(<motion.div className="pdf-overlay" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setShowPdfPreview(false)}><motion.div className="pdf-modal" initial={{scale:0.95}} animate={{scale:1}} exit={{scale:0.95}} onClick={e=>e.stopPropagation()}><div className="pdf-modal-header"><h3>Aperçu avant impression</h3><div style={{display:'flex',gap:8}}><button className="cf-btn cf-btn-primary" onClick={handlePrint}><Printer size={16}/> Imprimer</button><button className="cf-btn-circle" onClick={()=>setShowPdfPreview(false)}><X size={20}/></button></div></div><div className="pdf-modal-body"><div className="pdf-document"><div className="pdf-doc-header"><div><strong>Soins & Accompagnement 24 Sàrl</strong><br/>Rue de l'Envers 19, 2605 Sonceboz<br/>+41 79 952 41 22 · infos@sa24.ch</div><div className="pdf-doc-logo">SA24</div></div><h2 className="pdf-doc-title">{activeForm==='CONTRAT_SOINS'?'CONTRAT DE COLLABORATION':activeForm==='CONTRAT_MENAGE'?'CONTRAT DE PRESTATION MÉNAGÈRE':activeForm==='ALLOC_AVS'?'DEMANDE ALLOCATION IMPOTENCE AVS':activeForm==='MOYENS_AVS'?'DEMANDE MOYENS AUXILIAIRES AVS':activeForm==='CERTIF_MED'?'CERTIFICAT MÉDICAL AIDE MÉNAGE':activeForm==='ORD_INCONT'?'ORDONNANCE INCONTINENCE':'DOSSIER DE TRANSFERT'}</h2><div className="pdf-doc-patient"><strong>Patient: {selectedPatient.name}</strong><br/>{selectedPatient.address||''}<br/>Né(e) le {selectedPatient.dob||'—'} · AVS {selectedPatient.avs||'—'}<br/>Fait à Sonceboz, le {format(new Date(),'dd MMMM yyyy',{locale:fr})}</div><div className="pdf-doc-signatures"><div>Patient: {selectedPatient.name}<div className="pdf-sig-line"></div>Date et signature</div><div>Pour SA24 Sàrl<div className="pdf-sig-line"></div>Le Directeur</div></div><div className="pdf-doc-footer">Soins & Accompagnement 24 Sàrl · Rue de l'Envers 19, 2605 Sonceboz · www.soins-accompagnement24.ch</div></div></div></motion.div></motion.div>)}</AnimatePresence>
+      <AnimatePresence>{showPdfPreview&&activeForm&&selectedPatient&&(()=>{
+        const refNumber = `SA24-${activeForm}-${format(new Date(), 'yyyyMMdd')}-${selectedPatient?.id || '001'}`;
+        const formTitleMap: Record<string,string> = {
+          CONTRAT_SOINS: 'CONTRAT DE COLLABORATION — Soins et Accompagnement à Domicile',
+          CONTRAT_MENAGE: 'CONTRAT DE PRESTATION DE SERVICE — Services Ménagers',
+          EVAL_MENAGE: "FORMULAIRE D'ÉVALUATION — Aide au Ménage",
+          ALLOC_AVS: "DEMANDE D'ALLOCATION POUR IMPOTENT — AVS (form. 009.002)",
+          MOYENS_AVS: 'DEMANDE DE MOYENS AUXILIAIRES — AVS (form. 009.001)',
+          CERTIF_MED: "CERTIFICAT MÉDICAL — Aide et Tâches d'Assistance au Ménage (Art. 17 Oi LPC)",
+          ORD_INCONT: 'ORDONNANCE MÉDICALE — Produits d\'Incontinence',
+          LIMA_INCONT: 'FORMULAIRE LIMA — Produits d\'Incontinence (Bon de commande)',
+          SUIVI_INCONT: 'SUIVI & ÉVALUATION — Protection d\'Incontinence',
+          DOSSIER_TRANSFERT: 'DOSSIER DE TRANSFERT — Patient (Document confidentiel)',
+        };
+        const formTitle = formTitleMap[activeForm] || activeForm;
+        return (<motion.div className="pdf-overlay" initial={{opacity:0}} animate={{opacity:1}} exit={{opacity:0}} onClick={()=>setShowPdfPreview(false)}>
+          <motion.div className="pdf-modal" initial={{scale:0.95}} animate={{scale:1}} exit={{scale:0.95}} onClick={e=>e.stopPropagation()}>
+            <div className="pdf-modal-header">
+              <div>
+                <h3>Aperçu avant impression</h3>
+                <span className="pdf-modal-subtitle">Format A4 — Document officiel</span>
+              </div>
+              <div style={{display:'flex',gap:8}}>
+                <button className="cf-btn cf-btn-secondary" onClick={()=>setShowPdfPreview(false)}>Annuler</button>
+                <button className="cf-btn cf-btn-secondary" onClick={()=>{handleDownloadPDF();setShowPdfPreview(false);}}><Download size={16}/> Télécharger PDF</button>
+                <button className="cf-btn cf-btn-primary" onClick={handlePrint}><Printer size={16}/> Imprimer</button>
+              </div>
+            </div>
+            <div className="pdf-modal-body">
+              <div className="pdf-document" ref={printRef}>
+                {/* ── Watermark ── */}
+                <div className="pdf-watermark">SA24</div>
+
+                {/* ── Official Header ── */}
+                <div className="pdf-official-header">
+                  <div className="pdf-official-logo">
+                    <div className="pdf-logo-icon">SA24</div>
+                    <div className="pdf-logo-text">
+                      <strong>Soins & Accompagnement 24 Sàrl</strong>
+                      <span>Soins infirmiers, aide et accompagnement à domicile</span>
+                    </div>
+                  </div>
+                  <div className="pdf-official-contact">
+                    <div>Rue de l'Envers 19, 2605 Sonceboz</div>
+                    <div>Tél : +41 79 952 41 22</div>
+                    <div>Email : infos@sa24.ch</div>
+                    <div>IDE : www.soins-accompagnement24.ch</div>
+                  </div>
+                </div>
+
+                {/* ── Separator ── */}
+                <div className="pdf-header-separator"></div>
+
+                {/* ── Document Meta ── */}
+                <div className="pdf-meta-row">
+                  <div className="pdf-meta-item">
+                    <span className="pdf-meta-label">Référence</span>
+                    <span className="pdf-meta-value">{refNumber}</span>
+                  </div>
+                  <div className="pdf-meta-item">
+                    <span className="pdf-meta-label">Date</span>
+                    <span className="pdf-meta-value">{format(new Date(), 'dd MMMM yyyy', { locale: fr })}</span>
+                  </div>
+                  <div className="pdf-meta-item">
+                    <span className="pdf-meta-label">Lieu</span>
+                    <span className="pdf-meta-value">Sonceboz, Suisse</span>
+                  </div>
+                  <div className="pdf-meta-item">
+                    <span className="pdf-meta-label">Statut</span>
+                    <span className="pdf-meta-value pdf-meta-draft">BROUILLON</span>
+                  </div>
+                </div>
+
+                {/* ── Document Title ── */}
+                <h2 className="pdf-doc-title">{formTitle}</h2>
+
+                {/* ── Patient Block ── */}
+                <div className="pdf-patient-block">
+                  <div className="pdf-patient-block-header">Bénéficiaire / Patient</div>
+                  <div className="pdf-patient-block-body">
+                    <div className="pdf-patient-row">
+                      <div className="pdf-patient-field">
+                        <label>Nom complet</label>
+                        <strong>{selectedPatient.name}</strong>
+                      </div>
+                      <div className="pdf-patient-field">
+                        <label>N° AVS</label>
+                        <strong>{selectedPatient.avs || '—'}</strong>
+                      </div>
+                    </div>
+                    <div className="pdf-patient-row">
+                      <div className="pdf-patient-field">
+                        <label>Adresse</label>
+                        <span>{selectedPatient.address || '—'}</span>
+                      </div>
+                      <div className="pdf-patient-field">
+                        <label>Date de naissance</label>
+                        <span>{selectedPatient.dob || '—'}</span>
+                      </div>
+                    </div>
+                    {selectedPatient.phone && (
+                      <div className="pdf-patient-row">
+                        <div className="pdf-patient-field">
+                          <label>Téléphone</label>
+                          <span>{selectedPatient.phone}</span>
+                        </div>
+                        <div className="pdf-patient-field">
+                          <label>Email</label>
+                          <span>{selectedPatient.email || '—'}</span>
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                </div>
+
+                {/* ── Content (rendered form) ── */}
+                <div className="pdf-preview-content">
+                  {activeForm==='CONTRAT_SOINS'&&<div className="pdf-rendered-form">{renderContratSoins()}</div>}
+                  {activeForm==='CONTRAT_MENAGE'&&<div className="pdf-rendered-form">{renderContratMenage()}</div>}
+                  {activeForm==='EVAL_MENAGE'&&<div className="pdf-rendered-form">{renderEvalMenage()}</div>}
+                  {activeForm==='ALLOC_AVS'&&<div className="pdf-rendered-form">{renderAllocAVS()}</div>}
+                  {activeForm==='MOYENS_AVS'&&<div className="pdf-rendered-form">{renderMoyensAVS()}</div>}
+                  {activeForm==='CERTIF_MED'&&<div className="pdf-rendered-form">{renderCertifMed()}</div>}
+                  {activeForm==='ORD_INCONT'&&<div className="pdf-rendered-form">{renderOrdonnanceIncont()}</div>}
+                  {activeForm==='LIMA_INCONT'&&<div className="pdf-rendered-form">{renderLimaIncont()}</div>}
+                  {activeForm==='SUIVI_INCONT'&&<div className="pdf-rendered-form">{renderSuiviIncont()}</div>}
+                  {activeForm==='DOSSIER_TRANSFERT'&&<div className="pdf-rendered-form">{renderDossierTransfert()}</div>}
+                </div>
+
+                {/* ── Signatures Block ── */}
+                <div className="pdf-signatures-official">
+                  <div className="pdf-sig-block">
+                    <div className="pdf-sig-line"></div>
+                    <span className="pdf-sig-label">Date et signature du Patient / Représentant</span>
+                    <span className="pdf-sig-name">{selectedPatient.name}</span>
+                  </div>
+                  <div className="pdf-sig-block">
+                    <div className="pdf-sig-line"></div>
+                    <span className="pdf-sig-label">Pour SA24 Sàrl — Le Directeur</span>
+                    <span className="pdf-sig-name">Van Hieu Do, Infirmier</span>
+                  </div>
+                </div>
+
+                {/* ── Confidentiality Notice ── */}
+                <div className="pdf-confidentiality">
+                  <strong>CONFIDENTIEL</strong> — Document contenant des données personnelles et médicales protégées par la Loi fédérale sur la protection des données (LPD, RS 235.1). Toute reproduction, diffusion ou utilisation non autorisée est strictement interdite.
+                </div>
+
+                {/* ── Official Footer ── */}
+                <div className="pdf-official-footer">
+                  <div className="pdf-footer-left">
+                    <strong>Soins & Accompagnement 24 Sàrl</strong><br/>
+                    Rue de l'Envers 19, 2605 Sonceboz · Suisse<br/>
+                    IDE : CHE-123.456.789 · TVA : CHE-123.456.789 TVA
+                  </div>
+                  <div className="pdf-footer-right">
+                    {refNumber}<br/>
+                    Généré le {format(new Date(), 'dd.MM.yyyy à HH:mm', { locale: fr })}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </motion.div>);
+      })()}</AnimatePresence>
     </div>
   );
 

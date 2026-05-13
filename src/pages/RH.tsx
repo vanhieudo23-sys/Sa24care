@@ -57,6 +57,15 @@ const RH = () => {
     }
   };
 
+  const [searchTerm, setSearchTerm] = useState('');
+
+  const filteredStaff = Array.isArray(staffList) 
+    ? staffList.filter(s => 
+        (s.firstName + ' ' + s.lastName).toLowerCase().includes(searchTerm.toLowerCase()) ||
+        s.role?.toLowerCase().includes(searchTerm.toLowerCase())
+      )
+    : [];
+
   return (
     <Layout title="Ressources Humaines & Personnel">
       <div className="rh-page-v2">
@@ -76,7 +85,12 @@ const RH = () => {
               <div className="action-bar-v2">
                 <div className="search-container-rh">
                   <Search size={18} />
-                  <input type="text" placeholder="Rechercher un collaborateur par nom, rôle ou spécialité..." />
+                  <input 
+                    type="text" 
+                    placeholder="Rechercher un collaborateur par nom, rôle..." 
+                    value={searchTerm}
+                    onChange={(e) => setSearchTerm(e.target.value)}
+                  />
                 </div>
                 <button className="primary-btn" onClick={() => setShowAddModal(true)}>
                   <Plus size={18} /> Nouveau collaborateur
@@ -85,9 +99,13 @@ const RH = () => {
 
               {loading ? (
                 <div className="loading-state">Initialisation des dossiers personnels...</div>
+              ) : !Array.isArray(staffList) ? (
+                <div className="error-state glass">Erreur de chargement des données. Veuillez réessayer.</div>
+              ) : filteredStaff.length === 0 ? (
+                <div className="empty-state glass">Aucun collaborateur trouvé.</div>
               ) : (
                 <div className="staff-grid-v2">
-                  {staffList.map(staff => (
+                  {filteredStaff.map(staff => (
                     <div key={staff.id} className="staff-card-v2 glass">
                       <div className="sc-header">
                         <div className="sc-avatar">{staff.firstName?.charAt(0)}{staff.lastName?.charAt(0)}</div>
@@ -97,7 +115,7 @@ const RH = () => {
                         </div>
                       </div>
                       <div className="sc-body">
-                         <div className="sc-item"><span>Contrat</span><strong>{staff.contractType}</strong></div>
+                         <div className="sc-item"><span>Contrat</span><strong>{staff.contractType || 'CDI'}</strong></div>
                          <div className="sc-item"><span>Taux</span><strong>{(staff.rate || 45)} CHF/h</strong></div>
                       </div>
                       <div className="sc-footer">

@@ -1,12 +1,13 @@
 import { Router, Request, Response } from 'express';
 import { PrismaClient } from '@prisma/client';
 import { authenticateJWT, AuthRequest } from '../middleware/auth';
-import { getPlanningData } from '../controllers/planning.controller';
+import { getPlanningData, savePlanningChanges } from '../controllers/planning.controller';
 
 const router = Router();
 const prisma = new PrismaClient();
 
 router.post('/planning-data', authenticateJWT, getPlanningData);
+router.post('/save-changes', authenticateJWT, savePlanningChanges);
 
 // Get all staff members
 router.get('/staff', authenticateJWT, async (req: Request, res: Response) => {

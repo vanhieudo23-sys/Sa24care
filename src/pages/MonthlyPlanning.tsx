@@ -11,10 +11,10 @@ import {
 } from 'date-fns';
 import { fr } from 'date-fns/locale';
 
+import { motion, AnimatePresence } from 'framer-motion';
 import Layout from '../components/Layout';
-import { YEAR_2026_PRESTATIONS } from '../data/year2026';
-import { MANUAL_PLANNING_2026 } from '../data/manualPlanning2026';
 import { getStaff } from '../services';
+import api from '../services/api';
 import './MonthlyPlanning.css';
 
 const STATUS_LEGEND = [
@@ -47,12 +47,13 @@ const MonthlyPlanning = ({
   const [overrides, setOverrides] = useState<Record<string, string>>({});
   const [absenceModal, setAbsenceModal] = useState<{ isOpen: boolean; empId: string; empName: string } | null>(null);
   const [employees, setEmployees] = useState<any[]>([]);
+  const [availabilities, setAvailabilities] = useState<any[]>([]);
   const [loading, setLoading] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
   const [debouncedSearch, setDebouncedSearch] = useState('');
   const [currentPage, setCurrentPage] = useState(1);
   const [totalPages, setTotalPages] = useState(1);
-  const itemsPerPage = isStaffView ? 1 : 20;
+  const itemsPerPage = isStaffView ? 1 : 40; // Increased to show more staff in premium view
 
   const currentMonthStr = format(currentDate, 'yyyy-MM');
   const days = useMemo(() => eachDayOfInterval({ 
@@ -60,75 +61,44 @@ const MonthlyPlanning = ({
     end: endOfMonth(currentDate) 
   }), [currentDate]);
 
-  const monthlyPrestations = useMemo(() => {
-    return YEAR_2026_PRESTATIONS.filter(p => p.date.startsWith(currentMonthStr));
-  }, [currentMonthStr]);
-  
-  const fetchEmployees = async (page = 1, search = '') => {
-    if (isStaffView && employeeId) {
-      setEmployees([{ id: employeeId, name: 'Mon Planning', hiringDate: '2020-01-01' }]);
-      setTotalPages(1);
-      return;
-    }
+  const fetchPlanningData = async () => {
     setLoading(true);
     try {
-      const response = await getStaff({ page, limit: itemsPerPage, search });
-      const staffData = Array.isArray(response) ? response : (response.staff || []);
-      const totalPagesData = response.pagination?.totalPages || 1;
-      setEmployees(staffData.map((emp: any) => ({
-        id: emp.id.toString(),
-        name: `${emp.firstName} ${emp.lastName}`,
-        hiringDate: emp.hiringDate,
-        endDate: emp.endDate
-      })));
-      setTotalPages(totalPagesData);
-    } catch (err) { console.error(err); } finally { setLoading(false); }
+      const response = await api.post('/planning/planning-data', { 
+        month: currentMonthStr 
+      });
+      if (response.data.success) {
+        setEmployees(response.data.employees.map((emp: any) => ({
+          id: emp.id,
+          name: `${emp.firstName} ${emp.lastName}`,
+          hiringDate: emp.entryDate
+        })));
+        setAvailabilities(response.data.availabilities);
+      }
+    } catch (err) {
+      console.error('Failed to fetch planning data:', err);
+    } finally {
+      setLoading(false);
+    }
   };
 
   useEffect(() => {
-    const timer = setTimeout(() => setDebouncedSearch(searchTerm), 500);
-    return () => clearTimeout(timer);
-  }, [searchTerm]);
+    fetchPlanningData();
+  }, [currentDate, debouncedSearch]);
 
-  useEffect(() => { fetchEmployees(currentPage, debouncedSearch); }, [currentPage, debouncedSearch, currentDate, employeeId, isStaffView]);
-
-  const workDayMap = useMemo(() => {
-    const map = new Map<string, Map<string, string>>();
-    monthlyPrestations.forEach((p: any) => {
-      if (p.employeeId && p.date) {
-        if (!map.has(p.employeeId)) map.set(p.employeeId, new Map());
-        let status = 'T';
-        const notes = (p.notes || '').toUpperCase();
-        const code = (p.code || '').toUpperCase();
-        if (code === 'C' || code === 'CONGE') status = 'C';
-        else if (code === 'M' || code === 'MALADIE') status = 'M';
-        else if (code === 'V' || code === 'VACANCES') status = 'V';
-        else if (code === 'A' || code === 'ACCIDENT') status = 'A';
-        else if (code === 'MA' || code === 'MATERNITE') status = 'Ma';
-        else if (code === 'MI' || code === 'MILITAIRE') status = 'Mi';
-        else if (code === 'EC' || code === 'ECOLE') status = 'Ec';
-        else if (code === 'D' || code === 'DEMENAGEMENT') status = 'D';
-        else if (code === 'I' || code === 'INDISPONIBLE') status = 'I';
-        if (status === 'T') {
-          if (notes.includes('CONGE') || notes.includes('OFF')) status = 'C';
-          else if (notes.includes('MALADIE')) status = 'M';
-          else if (notes.includes('VACANCES')) status = 'V';
-          else if (notes.includes('ACCIDENT')) status = 'A';
-          else if (notes.includes('ANNULÉ')) status = 'C';
-        }
-        map.get(p.employeeId)!.set(p.date, status);
-      }
+  const availabilityMap = useMemo(() => {
+    const map = new Map<string, string>();
+    availabilities.forEach((a: any) => {
+      const dateStr = format(new Date(a.date), 'yyyy-MM-dd');
+      map.set(`${a.employeeId}::${dateStr}`, a.type);
     });
     return map;
-  }, [monthlyPrestations]);
+  }, [availabilities]);
 
   const getStatus = useCallback((empId: string, dateStr: string) => {
     const key = `${empId}::${dateStr}`;
-    if (overrides[key]) return overrides[key];
-    const dayManual = MANUAL_PLANNING_2026[dateStr];
-    if (dayManual && dayManual[empId]) return dayManual[empId];
-    return workDayMap.get(empId)?.get(dateStr) || '';
-  }, [overrides, workDayMap]);
+    return overrides[key] || availabilityMap.get(key) || '';
+  }, [overrides, availabilityMap]);
 
   const handleCellClick = (empId: string, dateStr: string) => {
     const targetDate = new Date(dateStr);
@@ -146,7 +116,27 @@ const MonthlyPlanning = ({
   };
 
   const [showSaved, setShowSaved] = useState(false);
-  const handleValidate = () => { setShowSaved(true); setTimeout(() => setShowSaved(false), 3000); };
+  const handleValidate = async () => {
+    const changes = Object.entries(overrides).map(([key, type]) => {
+      const [employeeId, date] = key.split('::');
+      return { employeeId, date, type };
+    });
+
+    if (changes.length === 0) return;
+
+    setLoading(true);
+    try {
+      await api.post('/planning/save-changes', { changes });
+      setShowSaved(true);
+      setTimeout(() => setShowSaved(false), 3000);
+      setOverrides({});
+      fetchPlanningData();
+    } catch (err) {
+      console.error('Failed to save changes:', err);
+    } finally {
+      setLoading(false);
+    }
+  };
 
   const renderStatusCell = (status: string) => {
     const config = STATUS_LEGEND.find(s => s.code === status);
@@ -161,15 +151,28 @@ const MonthlyPlanning = ({
   };
 
   const content = (
-    <div className="v7-planning-wrapper">
+    <motion.div 
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      className="v7-planning-wrapper glass-effect"
+    >
       <header className="v7-planning-header">
         <div className="v7-header-left">
            <div className="v7-month-nav">
-              <button onClick={() => setCurrentDate(subMonths(currentDate, 1))}><ChevronLeft size={20}/></button>
-              <h2>{format(currentDate, 'MMMM yyyy', { locale: fr })}</h2>
-              <button onClick={() => setCurrentDate(addMonths(currentDate, 1))}><ChevronRight size={20}/></button>
+              <motion.button whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }} onClick={() => setCurrentDate(subMonths(currentDate, 1))}><ChevronLeft size={20}/></motion.button>
+              <AnimatePresence mode="wait">
+                <motion.h2 
+                  key={currentMonthStr}
+                  initial={{ opacity: 0, x: -10 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  exit={{ opacity: 0, x: 10 }}
+                >
+                  {format(currentDate, 'MMMM yyyy', { locale: fr })}
+                </motion.h2>
+              </AnimatePresence>
+              <motion.button whileHover={{ scale: 1.1 }} whileTap={{ scale: 0.9 }} onClick={() => setCurrentDate(addMonths(currentDate, 1))}><ChevronRight size={20}/></motion.button>
            </div>
-           <div className="v7-search-wrap">
+           <div className="v7-search-wrap glass-input">
               <Search size={18} />
               <input placeholder="Filtrer collaborateur..." value={searchTerm} onChange={e => setSearchTerm(e.target.value)} />
            </div>
@@ -177,21 +180,28 @@ const MonthlyPlanning = ({
 
         <div className="v7-status-palette">
           {STATUS_LEGEND.map(s => (
-            <button key={s.code} className={`v7-status-pill ${activeStatus === s.code ? 'active' : ''}`}
-              style={{'--s-color': s.color} as any} onClick={() => setActiveStatus(s.code)}>
+            <motion.button 
+              key={s.code} 
+              whileHover={{ y: -2 }}
+              whileTap={{ scale: 0.95 }}
+              className={`v7-status-pill ${activeStatus === s.code ? 'active' : ''}`}
+              style={{'--s-color': s.color} as any} 
+              onClick={() => setActiveStatus(s.code)}
+            >
               <s.icon size={14}/> <span>{s.label}</span>
-            </button>
+            </motion.button>
           ))}
           <button className="v7-status-pill del" onClick={() => setActiveStatus(null)}><X size={14}/><span>Effacer</span></button>
         </div>
 
         <div className="v7-header-actions">
-           <button className="v7-btn-secondary" onClick={() => setAbsenceModal({isOpen:true, empId:'', empName:'Tout le personnel'})}><Plus size={18}/> Absence</button>
-           <button className="v7-btn-primary" onClick={handleValidate}><CheckCircle2 size={18}/> Valider</button>
+           <button className="v7-btn-primary" onClick={handleValidate} disabled={Object.keys(overrides).length === 0}>
+             <Save size={18}/> Enregistrer {Object.keys(overrides).length > 0 && `(${Object.keys(overrides).length})`}
+           </button>
         </div>
       </header>
 
-      <div className="v7-grid-container">
+      <div className="v7-grid-container custom-scrollbar">
         <table className="v7-planning-table">
           <thead>
             <tr>
@@ -204,43 +214,52 @@ const MonthlyPlanning = ({
                   </div>
                 </th>
               ))}
-              <th className="sticky-col-right">Total T</th>
+              <th className="sticky-col-right">T</th>
             </tr>
           </thead>
           <tbody>
-            {loading ? <tr><td colSpan={days.length + 2} className="v7-loading-cell"><Activity size={32} className="spinning" /></td></tr> :
-              employees.map(emp => (
-                <tr key={emp.id}>
-                  <td className="sticky-col emp-cell">
-                    <strong>{emp.name}</strong>
-                    <span>Engagé le {emp.hiringDate ? format(new Date(emp.hiringDate), 'dd.MM.yy') : '-'}</span>
-                  </td>
-                  {days.map(d => {
-                    const ds = format(d, 'yyyy-MM-dd');
-                    const status = getStatus(emp.id, ds);
-                    return (
-                      <td key={ds} className={`v7-day-cell ${isWeekend(d) ? 'weekend' : ''} ${isToday(d) ? 'today' : ''}`}
-                        onClick={() => handleCellClick(emp.id, ds)}>
-                        {status && renderStatusCell(status)}
-                      </td>
-                    );
-                  })}
-                  <td className="sticky-col-right total-cell">{calculateTotalT(emp.id)}</td>
-                </tr>
-              ))
-            }
+            {loading && employees.length === 0 ? (
+              <tr><td colSpan={days.length + 2} className="v7-loading-cell"><Activity size={32} className="spinning" /></td></tr>
+            ) : (
+              <AnimatePresence>
+                {employees.map((emp, idx) => (
+                  <motion.tr 
+                    key={emp.id}
+                    initial={{ opacity: 0, x: -20 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: idx * 0.03 }}
+                  >
+                    <td className="sticky-col emp-cell">
+                      <div className="emp-info">
+                        <strong>{emp.name}</strong>
+                        <span>{emp.role || 'Soignant'}</span>
+                      </div>
+                    </td>
+                    {days.map(d => {
+                      const ds = format(d, 'yyyy-MM-dd');
+                      const status = getStatus(emp.id, ds);
+                      return (
+                        <motion.td 
+                          key={ds} 
+                          whileHover={{ backgroundColor: 'rgba(255,255,255,0.1)' }}
+                          className={`v7-day-cell ${isWeekend(d) ? 'weekend' : ''} ${isToday(d) ? 'today' : ''} ${overrides[`${emp.id}::${ds}`] ? 'changed' : ''}`}
+                          onClick={() => handleCellClick(emp.id, ds)}
+                        >
+                          {status && renderStatusCell(status)}
+                        </motion.td>
+                      );
+                    })}
+                    <td className="sticky-col-right total-cell">{calculateTotalT(emp.id)}</td>
+                  </motion.tr>
+                ))}
+              </AnimatePresence>
+            )}
           </tbody>
         </table>
       </div>
 
       <footer className="v7-planning-footer">
-        <div className="v7-year-selector">
-          {[2025, 2026, 2027].map(y => (
-            <button key={y} className={currentDate.getFullYear() === y ? 'active' : ''} 
-              onClick={() => setCurrentDate(new Date(y, currentDate.getMonth(), 1))}>{y}</button>
-          ))}
-        </div>
-        <div className="v7-month-selector">
+        <div className="v7-month-selector glass-pill">
           {MONTHS.map((m, i) => (
             <button key={m} className={currentDate.getMonth() === i ? 'active' : ''}
               onClick={() => setCurrentDate(setMonth(currentDate, i))}>{m.substring(0,3)}</button>
@@ -248,8 +267,16 @@ const MonthlyPlanning = ({
         </div>
       </footer>
 
-      {showSaved && <div className="v7-toast"><CheckCircle2 size={20}/> <span>Planning mis à jour</span></div>}
-    </div>
+      {showSaved && (
+        <motion.div 
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          className="v7-toast"
+        >
+          <CheckCircle2 size={20}/> <span>Planning mis à jour avec succès</span>
+        </motion.div>
+      )}
+    </motion.div>
   );
 
   return noLayout ? content : <Layout title="Planning Mensuel">{content}</Layout>;

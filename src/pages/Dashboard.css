@@ -201,14 +201,48 @@
 .kpi-card-v7.amber .kpi-icon { background: #fffbeb; color: #d97706; }
 .kpi-card-v7.purple .kpi-icon { background: #f5f3ff; color: #7c3aed; }
 
+.kpi-data {
+  display: flex;
+  flex-direction: column;
+}
+
+.kpi-data .label {
+  font-size: 0.9rem;
+  font-weight: 750;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
 .kpi-data .value {
-  font-size: 3.25rem;
+  font-size: 2.25rem;
   font-weight: 950;
   color: var(--text-main);
-  margin: 8px 0;
-  letter-spacing: -0.06em;
-  line-height: 1;
+  margin: 4px 0;
+  letter-spacing: -0.04em;
+  line-height: 1.1;
 }
+
+.kpi-data .value small {
+  font-size: 1rem;
+  font-weight: 750;
+  color: var(--text-muted);
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+.kpi-data .trend {
+  font-size: 0.85rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 4px;
+}
+
+.kpi-data .trend.positive { color: #10b981; }
+.kpi-data .trend.negative { color: #ef4444; }
+.kpi-data .trend.neutral { color: var(--text-muted); }
 
 .kpi-bg-icon {
   position: absolute;
@@ -293,21 +327,50 @@
 }
 
 .ai-insight-card-v7 {
-  background: linear-gradient(165deg, #0f172a, #1e293b);
+  background: linear-gradient(165deg, #1e293b, #0f172a);
   border-radius: var(--radius-3xl);
-  padding: 3rem;
+  padding: 2.5rem;
   color: var(--white);
-  box-shadow: 0 35px 70px rgba(0,0,0,0.3);
-  border: 1px solid rgba(255,255,255,0.1);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+  border: 1.5px solid rgba(255,255,255,0.1);
   position: relative;
+  overflow: hidden;
+}
+
+.ai-insight-card-v7::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.05) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.ai-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 850;
+  font-size: 1.1rem;
+  color: #10b981;
 }
 
 .ai-content p {
-  font-size: 1.1rem;
-  line-height: 1.7;
-  font-weight: 500;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  font-weight: 600;
   margin: 1.5rem 0 2rem;
-  opacity: 0.9;
+  color: #e2e8f0;
+  opacity: 1;
+}
+
+.ai-content p strong {
+  color: #ffffff;
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
 }
 
 .ai-action-btn {
@@ -348,6 +411,93 @@
 .activity-item-v7:hover {
   border-color: var(--primary-color);
   transform: translateX(8px);
+}
+
+/* ── Loading State ───────────────────── */
+.dash-v7-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 5rem 2rem;
+  color: var(--text-muted);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+/* ── Chart Summary (Charges / Analytics) ─ */
+.chart-summary-v7 {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1rem 0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--glass-border);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.summary-row strong {
+  font-size: 1.15rem;
+  font-weight: 850;
+  color: var(--text-main);
+}
+
+.summary-row.total {
+  border-bottom: none;
+  font-weight: 800;
+  color: var(--text-main);
+  font-size: 1.1rem;
+}
+
+.summary-row.total strong {
+  color: var(--primary-color);
+  font-size: 1.4rem;
+}
+
+/* ── Team Stats (replaces fake avatars) ── */
+.team-stats-v7 {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  background: var(--white);
+  border-radius: var(--radius-2xl);
+  border: 1.5px solid var(--glass-border);
+}
+
+.team-stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0.5rem;
+  border-radius: var(--radius-lg);
+  transition: all 0.3s;
+}
+
+.team-stat-row:hover {
+  background: var(--bg-color);
+  transform: translateX(4px);
+}
+
+.team-stat-label {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.team-stat-value {
+  font-size: 1.1rem;
+  font-weight: 850;
+  color: var(--text-main);
 }
 
 /* ── Responsive ──────────────────────── */

@@ -2,44 +2,113 @@ import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import Layout from '../components/Layout';
 import {
-  TrendingUp, TrendingDown, DollarSign, Users, UserPlus,
-  Activity, Calendar, CreditCard, FileText, Heart,
+  TrendingUp, TrendingDown, DollarSign, Users,
+  Activity, Calendar, CreditCard, FileText,   
   Stethoscope, Package, Building2, BarChart3, ArrowRight,
-  Clock, CheckCircle2, AlertTriangle, ChevronRight,
-  Sparkles, Bell, Zap, Search, MoreHorizontal, Home
+  Clock, AlertTriangle, ChevronRight,
+  Sparkles, Home
 } from 'lucide-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import api from '../services/api';
-import NotificationSystem from '../components/notifications/NotificationSystem';
 import './Dashboard.css';
+
+interface Invoice {
+  id: string;
+  amount: number;
+  date: string;
+}
+
+interface UserStats {
+  total: number;
+  admins: number;
+  staff: number;
+  nurses: number;
+  employees: number;
+}
+
+interface FinancialData {
+  income: number;
+  expenses: number;
+  netResult: number;
+  details: {
+    invoices: number;
+    salaries: number;
+    other: number;
+  };
+}
+
+const MONTHS_SHORT = ['Jan', 'Fév', 'Mar', 'Avr', 'Mai', 'Juin', 'Juil', 'Aoû', 'Sep', 'Oct', 'Nov', 'Déc'];
 
 const Dashboard = () => {
   const navigate = useNavigate();
-  const [stats, setStats] = useState<any>({});
   const [loading, setLoading] = useState(true);
   const [currentTime, setCurrentTime] = useState(new Date());
+  const [chartTab, setChartTab] = useState<'revenue' | 'charges' | 'analytics'>('revenue');
+
+  const [patientCount, setPatientCount] = useState<number | null>(null);
+  const [userStats, setUserStats] = useState<UserStats>({ total: 0, admins: 0, staff: 0, nurses: 0, employees: 0 });
+  const [financialData, setFinancialData] = useState<FinancialData>({ income: 0, expenses: 0, netResult: 0, details: { invoices: 0, salaries: 0, other: 0 } });
+  const [monthlyRevenue, setMonthlyRevenue] = useState<Array<{ month: string; revenue: number }>>([]);
+  const [unpaidTotal, setUnpaidTotal] = useState<number | null>(null);
 
   useEffect(() => {
     const timer = setInterval(() => setCurrentTime(new Date()), 1000);
-    const fetchData = async () => {
+
+    const fetchDashboardData = async () => {
       try {
-        const [billingRes] = await Promise.allSettled([
-          api.get('/billing/stats'),
+        const [patientsRes, usersRes, accountingRes, invoicesRes] = await Promise.allSettled([
+          api.get('/patients'),
+          api.get('/users/stats'),
+          api.get('/accounting/reports/pl'),
+          api.get('/billing/invoices'),
         ]);
-        const billingStats = billingRes.status === 'fulfilled' ? billingRes.value.data : {};
-        setStats(billingStats);
+
+        if (patientsRes.status === 'fulfilled') {
+          const patients = patientsRes.value.data;
+          setPatientCount(Array.isArray(patients) ? patients.length : 0);
+        }
+        if (usersRes.status === 'fulfilled') {
+          setUserStats(usersRes.value.data);
+        }
+        if (accountingRes.status === 'fulfilled') {
+          setFinancialData(accountingRes.value.data);
+        }
+        if (invoicesRes.status === 'fulfilled') {
+          const invoices: Invoice[] = invoicesRes.value.data;
+          const now = new Date();
+          const months: Array<{ month: string; revenue: number }> = [];
+          for (let i = 11; i >= 0; i--) {
+            const d = new Date(now.getFullYear(), now.getMonth() - i, 1);
+            const monthLabel = MONTHS_SHORT[d.getMonth()];
+            const monthStart = new Date(d.getFullYear(), d.getMonth(), 1);
+            const monthEnd = new Date(d.getFullYear(), d.getMonth() + 1, 0, 23, 59, 59);
+            const monthlyTotal = invoices
+              .filter(inv => {
+                const invDate = new Date(inv.date);
+                return invDate >= monthStart && invDate <= monthEnd;
+              })
+              .reduce((sum, inv) => sum + inv.amount, 0);
+            months.push({ month: monthLabel, revenue: monthlyTotal });
+          }
+          setMonthlyRevenue(months);
+
+          const unpaid = invoices
+            .filter(inv => inv.status !== 'PAID' && inv.status !== 'paid')
+            .reduce((sum, inv) => sum + inv.amount, 0);
+          setUnpaidTotal(unpaid);
+        }
       } catch (e) {
-        console.log('Stats not yet available');
+        console.error('Dashboard fetch error:', e);
       } finally {
         setLoading(false);
       }
     };
-    fetchData();
+
+    fetchDashboardData();
     return () => clearInterval(timer);
   }, []);
 
-  const caMensuel = stats?.chiffreAffairesMensuel || 142500;
-  const enAttente = stats?.encaissementEnAttente || 28400;
+  const maxBar = Math.max(...monthlyRevenue.map(m => m.revenue), 1);
 
   const quickLinks = [
     { label: 'Patients', path: '/patients', icon: Users, color: '#3b82f6', desc: 'Gestion des dossiers' },
@@ -51,228 +120,321 @@ const Dashboard = () => {
     { label: 'Stocks', path: '/stocks', icon: Package, color: '#f97316', desc: 'Fournitures' },
     { label: 'Partenaires', path: '/partenaires', icon: Building2, color: '#14b8a6', desc: 'Réseau externe' },
     { label: 'Soignants', path: '/hub-soignants', icon: Stethoscope, color: '#6366f1', desc: 'Commandes & Suivi' },
-    { label: 'Divers', path: '/hub-divers', icon: Package, color: '#94a3b8', desc: 'Stocks & Amélioration' },
+    { label: 'Divers', path: '/hub-divers', icon: Package, color: '#94a3b8', desc: 'Matériel & Amélioration' },
     { label: 'Plan Ménage', path: '/plan-menage', icon: Home, color: '#f43f5e', desc: 'Protocoles de nettoyage' },
   ];
-
-  const monthlyRevenue = [
-    { month: 'Jan', value: 118, charges: 72 },
-    { month: 'Fév', value: 125, charges: 78 },
-    { month: 'Mar', value: 138, charges: 81 },
-    { month: 'Avr', value: 142, charges: 85 },
-    { month: 'Mai', value: 156, charges: 88 },
-    { month: 'Juin', value: 148, charges: 82 },
-    { month: 'Juil', value: 162, charges: 90 },
-    { month: 'Aoû', value: 155, charges: 87 },
-    { month: 'Sep', value: 170, charges: 95 },
-    { month: 'Oct', value: 165, charges: 92 },
-    { month: 'Nov', value: 178, charges: 98 },
-    { month: 'Déc', value: 195, charges: 105 },
-  ];
-
-  const maxBar = Math.max(...monthlyRevenue.map(m => Math.max(m.value, m.charges)));
 
   return (
     <Layout title="" showBack>
       <div className="cf-admin-dashboard-v7">
-        
         <header className="dash-v7-header-premium">
           <div className="welcome-banner-v7">
             <div className="welcome-avatar-v7">D</div>
             <div className="welcome-content-v7">
-              <motion.h1 
+              <motion.h1
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ opacity: 1, x: 0 }}
                 className="welcome-title-v7"
               >
-                Bonjour, Direction <Sparkles size={24} className="sparkle-icon" />
+                Bonjour, Direction
               </motion.h1>
               <p className="welcome-subtitle-v7">
-                Vue d'ensemble de SA24 CARE • {currentTime.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}
+                Vue d'ensemble de SA24 CARE · {currentTime.toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' })}
               </p>
             </div>
           </div>
 
           <div className="header-controls-v7">
-            <div className="dash-search-premium">
-              <Search size={18} />
-              <input type="text" placeholder="Rechercher patient, facture, dossier..." />
-            </div>
-            
             <div className="header-status-v7">
               <div className="clock-glass-v7">
                 <Clock size={16} />
                 <span>{currentTime.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}</span>
               </div>
-              <NotificationSystem />
             </div>
           </div>
         </header>
 
-        <div className="dash-v7-grid">
-          <div className="dash-v7-main-col">
-            
-            <section className="dash-v7-section">
-              <div className="section-header">
-                <h3>Indicateurs Clés</h3>
-                <button className="text-btn">Voir rapport financier <ChevronRight size={16} /></button>
-              </div>
-              <div className="kpi-grid-v7">
-                <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 blue">
-                  <div className="kpi-icon"><DollarSign size={24} /></div>
-                  <div className="kpi-data">
-                    <span className="label">Chiffre d'Affaires</span>
-                    <span className="value">{caMensuel.toLocaleString()} <small>CHF</small></span>
-                    <span className="trend positive"><TrendingUp size={14} /> +12.5%</span>
-                  </div>
-                  <div className="kpi-bg-icon"><DollarSign size={80} /></div>
-                </motion.div>
-
-                <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 green">
-                  <div className="kpi-icon"><Users size={24} /></div>
-                  <div className="kpi-data">
-                    <span className="label">Patients Actifs</span>
-                    <span className="value">603</span>
-                    <span className="trend positive"><TrendingUp size={14} /> +14 ce mois</span>
-                  </div>
-                  <div className="kpi-bg-icon"><Users size={80} /></div>
-                </motion.div>
-
-                <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 amber">
-                  <div className="kpi-icon"><Clock size={24} /></div>
-                  <div className="kpi-data">
-                    <span className="label">Encaissement Attendu</span>
-                    <span className="value">{enAttente.toLocaleString()} <small>CHF</small></span>
-                    <span className="trend neutral">248 factures</span>
-                  </div>
-                  <div className="kpi-bg-icon"><Clock size={80} /></div>
-                </motion.div>
-
-                <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 purple">
-                  <div className="kpi-icon"><Activity size={24} /></div>
-                  <div className="kpi-data">
-                    <span className="label">Taux Occupation</span>
-                    <span className="value">87%</span>
-                    <span className="trend positive"><TrendingUp size={14} /> +3.2%</span>
-                  </div>
-                  <div className="kpi-bg-icon"><Activity size={80} /></div>
-                </motion.div>
-              </div>
-            </section>
-
-            <section className="dash-v7-section">
-              <div className="section-header">
-                <h3>Croissance & Revenus</h3>
-                <div className="chart-tabs">
-                  <button className="tab-btn active">Revenus</button>
-                  <button className="tab-btn">Charges</button>
-                  <button className="tab-btn">Analytique</button>
+        {loading ? (
+          <div className="dash-v7-loading">
+            <motion.div
+              animate={{ rotate: 360 }}
+              transition={{ repeat: Infinity, duration: 1, ease: 'linear' }}
+              style={{ width: 40, height: 40, border: '3px solid #e2e8f0', borderTopColor: '#10b981', borderRadius: '50%' }}
+            />
+            <p>Chargement du tableau de bord...</p>
+          </div>
+        ) : (
+          <div className="dash-v7-grid">
+            <div className="dash-v7-main-col">
+              <section className="dash-v7-section">
+                <div className="section-header">
+                  <h3>Indicateurs Clés</h3>
+                  <button className="text-btn" onClick={() => navigate('/hub-financier')}>
+                    Voir rapport financier <ChevronRight size={16} />
+                  </button>
                 </div>
-              </div>
-              <div className="chart-card-v7">
-                <div className="chart-legend-v7">
-                  <div className="legend-item"><span className="dot blue"></span> Revenus bruts</div>
-                  <div className="legend-item"><span className="dot amber"></span> Charges fixes</div>
-                </div>
-                <div className="v7-bar-chart">
-                  {monthlyRevenue.map((m, i) => (
-                    <div key={i} className="v7-bar-group">
-                      <div className="v7-bar-stack">
-                        <motion.div 
-                          initial={{ height: 0 }}
-                          animate={{ height: `${(m.value / maxBar) * 100}%` }}
-                          className="bar-v7 revenue"
-                        />
-                        <motion.div 
-                          initial={{ height: 0 }}
-                          animate={{ height: `${(m.charges / maxBar) * 100}%` }}
-                          className="bar-v7 charges"
-                        />
-                      </div>
-                      <span className="bar-label-v7">{m.month}</span>
+                <div className="kpi-grid-v7">
+                  <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 blue">
+                    <div className="kpi-icon"><DollarSign size={24} /></div>
+                    <div className="kpi-data">
+                      <span className="label">Chiffre d'Affaires</span>
+                      <span className="value">
+                        {financialData.income.toLocaleString()} <small>CHF</small>
+                      </span>
+                      <span className="trend neutral">
+                        {financialData.details.invoices.toLocaleString()} CHF facturés
+                      </span>
                     </div>
+                    <div className="kpi-bg-icon"><DollarSign size={80} /></div>
+                  </motion.div>
+
+                  <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 green">
+                    <div className="kpi-icon"><Users size={24} /></div>
+                    <div className="kpi-data">
+                      <span className="label">Patients Actifs</span>
+                      <span className="value">{patientCount !== null ? patientCount : '—'}</span>
+                      <span className="trend neutral">
+                        {userStats.total} collaborateurs
+                      </span>
+                    </div>
+                    <div className="kpi-bg-icon"><Users size={80} /></div>
+                  </motion.div>
+
+                  <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 amber">
+                    <div className="kpi-icon"><Clock size={24} /></div>
+                    <div className="kpi-data">
+                      <span className="label">Encaissement Attendu</span>
+                      <span className="value">
+                        {unpaidTotal !== null ? unpaidTotal.toLocaleString() : '—'} <small>CHF</small>
+                      </span>
+                      <span className="trend neutral">Factures en attente</span>
+                    </div>
+                    <div className="kpi-bg-icon"><Clock size={80} /></div>
+                  </motion.div>
+
+                  <motion.div whileHover={{ y: -5 }} className="kpi-card-v7 purple">
+                    <div className="kpi-icon"><Activity size={24} /></div>
+                    <div className="kpi-data">
+                      <span className="label">Résultat Net</span>
+                      <span className="value">
+                        {financialData.netResult.toLocaleString()} <small>CHF</small>
+                      </span>
+                      <span className={financialData.netResult >= 0 ? 'trend positive' : 'trend negative'}>
+                        {financialData.netResult >= 0 ? <TrendingUp size={14} /> : <TrendingDown size={14} />}
+                        {' '}Résultat comptable
+                      </span>
+                    </div>
+                    <div className="kpi-bg-icon"><Activity size={80} /></div>
+                  </motion.div>
+                </div>
+              </section>
+
+              <section className="dash-v7-section">
+                <div className="section-header">
+                  <h3>Croissance & Revenus</h3>
+                  <div className="chart-tabs">
+                    <button
+                      className={`tab-btn ${chartTab === 'revenue' ? 'active' : ''}`}
+                      onClick={() => setChartTab('revenue')}
+                    >
+                      Revenus
+                    </button>
+                    <button
+                      className={`tab-btn ${chartTab === 'charges' ? 'active' : ''}`}
+                      onClick={() => setChartTab('charges')}
+                    >
+                      Charges
+                    </button>
+                    <button
+                      className={`tab-btn ${chartTab === 'analytics' ? 'active' : ''}`}
+                      onClick={() => setChartTab('analytics')}
+                    >
+                      Analytique
+                    </button>
+                  </div>
+                </div>
+                <div className="chart-card-v7">
+                  {chartTab === 'revenue' && (
+                    <>
+                      <div className="chart-legend-v7">
+                        <div className="legend-item"><span className="dot blue"></span> Revenus bruts mensuels</div>
+                      </div>
+                      <div className="v7-bar-chart">
+                        {monthlyRevenue.map((m, i) => (
+                          <div key={i} className="v7-bar-group">
+                            <div className="v7-bar-stack">
+                              <motion.div
+                                initial={{ height: 0 }}
+                                animate={{ height: `${(m.revenue / maxBar) * 100}%` }}
+                                className="bar-v7 revenue"
+                              />
+                            </div>
+                            <span className="bar-label-v7">{m.month}</span>
+                          </div>
+                        ))}
+                      </div>
+                    </>
+                  )}
+                  {chartTab === 'charges' && (
+                    <div className="chart-summary-v7">
+                      <div className="summary-row">
+                        <span>Salaires</span>
+                        <strong>{financialData.details.salaries.toLocaleString()} CHF</strong>
+                      </div>
+                      <div className="summary-row">
+                        <span>Autres charges</span>
+                        <strong>{financialData.details.other.toLocaleString()} CHF</strong>
+                      </div>
+                      <div className="summary-row total">
+                        <span>Total charges</span>
+                        <strong>{financialData.expenses.toLocaleString()} CHF</strong>
+                      </div>
+                    </div>
+                  )}
+                  {chartTab === 'analytics' && (
+                    <div className="chart-summary-v7">
+                      <div className="summary-row">
+                        <span>Revenus totaux</span>
+                        <strong>{financialData.income.toLocaleString()} CHF</strong>
+                      </div>
+                      <div className="summary-row">
+                        <span>Charges totales</span>
+                        <strong>{financialData.expenses.toLocaleString()} CHF</strong>
+                      </div>
+                      <div className="summary-row total">
+                        <span>Marge nette</span>
+                        <strong>{financialData.netResult.toLocaleString()} CHF</strong>
+                      </div>
+                    </div>
+                  )}
+                </div>
+              </section>
+
+              <section className="dash-v7-section">
+                <div className="section-header">
+                  <h3>Raccourcis de Gestion</h3>
+                </div>
+                <div className="quick-access-v7">
+                  {quickLinks.map((link, i) => (
+                    <button
+                      key={i}
+                      className="quick-card-v7"
+                      onClick={() => navigate(link.path)}
+                    >
+                      <div className="quick-icon-v7" style={{ background: `${link.color}15`, color: link.color }}>
+                        <link.icon size={22} />
+                      </div>
+                      <div className="quick-info-v7">
+                        <strong>{link.label}</strong>
+                        <span>{link.desc}</span>
+                      </div>
+                      <ChevronRight size={18} className="arrow" />
+                    </button>
                   ))}
                 </div>
-              </div>
-            </section>
-
-            <section className="dash-v7-section">
-              <div className="section-header">
-                <h3>Raccourcis de Gestion</h3>
-              </div>
-              <div className="quick-access-v7">
-                {quickLinks.map((link, i) => (
-                  <button
-                    key={i}
-                    className="quick-card-v7"
-                    onClick={() => navigate(link.path)}
-                  >
-                    <div className="quick-icon-v7" style={{ background: `${link.color}15`, color: link.color }}>
-                      <link.icon size={22} />
-                    </div>
-                    <div className="quick-info-v7">
-                      <strong>{link.label}</strong>
-                      <span>{link.desc}</span>
-                    </div>
-                    <ChevronRight size={18} className="arrow" />
-                  </button>
-                ))}
-              </div>
-            </section>
-          </div>
-
-          <div className="dash-v7-side-col">
-            <div className="ai-insight-card-v7">
-              <div className="ai-header">
-                <Sparkles size={20} />
-                <span>Insights SA24 AI</span>
-              </div>
-              <div className="ai-content">
-                <p><strong>Hausse d'activité détectée:</strong> Le volume de facturation a augmenté de 15%. Pensez à vérifier les dossiers OPAS en attente pour optimiser les encaissements.</p>
-                <button className="ai-action-btn">Analyser les dossiers</button>
-              </div>
+              </section>
             </div>
 
-            <div className="recent-activity-v7">
-              <div className="section-header">
-                <h3>Activités Récentes</h3>
-                <button className="icon-btn" style={{ background: 'transparent', border: 'none' }}><MoreHorizontal size={18} /></button>
+            <div className="dash-v7-side-col">
+              <div className="ai-insight-card-v7">
+                <div className="ai-header">
+                  <Sparkles size={20} />
+                  <span>Insights SA24 AI</span>
+                </div>
+                <div className="ai-content">
+                  <p>
+                    <strong>Aperçu financier :</strong>
+                    {financialData.netResult >= 0
+                      ? ` Résultat net positif de ${financialData.netResult.toLocaleString()} CHF. Continuez à optimiser les encaissements.`
+                      : ` Résultat net déficitaire. Pensez à vérifier les charges et relancer les factures en attente.`}
+                  </p>
+                  <button className="ai-action-btn" onClick={() => navigate('/opas')}>
+                    Analyser les dossiers OPAS
+                  </button>
+                </div>
               </div>
-              <div className="activity-list-v7">
-                {[
-                  { icon: UserPlus, color: '#3b82f6', text: 'Nouveau patient: Hans-Ulrich Schmid', time: 'Il y a 10 min' },
-                  { icon: CheckCircle2, color: '#10b981', text: 'Facture #4502 validée', time: 'Il y a 25 min' },
-                  { icon: AlertTriangle, color: '#f59e0b', text: 'Retard planning: Tournée Sud', time: 'Il y a 1h' },
-                  { icon: DollarSign, color: '#7c3aed', text: 'Paiement reçu: 4,250 CHF', time: 'Il y a 2h' },
-                ].map((act, i) => (
-                  <div key={i} className="activity-item-v7">
-                    <div className="act-icon-v7" style={{ background: `${act.color}15`, color: act.color }}>
-                      <act.icon size={16} />
+
+              <div className="recent-activity-v7">
+                <div className="section-header">
+                  <h3>Activités Récentes</h3>
+                  <button
+                    className="icon-btn"
+                    style={{ background: 'transparent', border: 'none' }}
+                    onClick={() => navigate('/hub-financier')}
+                  >
+                    <ArrowRight size={18} />
+                  </button>
+                </div>
+                <div className="activity-list-v7">
+                  <div className="activity-item-v7">
+                    <div className="act-icon-v7" style={{ background: '#eff6ff', color: '#3b82f6' }}>
+                      <DollarSign size={16} />
                     </div>
                     <div className="act-details-v7">
-                      <p>{act.text}</p>
-                      <span>{act.time}</span>
+                      <p>Revenus totaux : {financialData.income.toLocaleString()} CHF</p>
+                      <span>Facturation</span>
                     </div>
                   </div>
-                ))}
+                  <div className="activity-item-v7">
+                    <div className="act-icon-v7" style={{ background: '#f0fdf4', color: '#10b981' }}>
+                      <Users size={16} />
+                    </div>
+                    <div className="act-details-v7">
+                      <p>{patientCount !== null ? patientCount : '—'} patients enregistrés</p>
+                      <span>Dossiers patients</span>
+                    </div>
+                  </div>
+                  <div className="activity-item-v7">
+                    <div className="act-icon-v7" style={{ background: '#fffbeb', color: '#d97706' }}>
+                      <AlertTriangle size={16} />
+                    </div>
+                    <div className="act-details-v7">
+                      <p>{unpaidTotal !== null ? `${unpaidTotal.toLocaleString()} CHF` : '—'} en attente</p>
+                      <span>Encaissements</span>
+                    </div>
+                  </div>
+                  <div className="activity-item-v7">
+                    <div className="act-icon-v7" style={{ background: '#f5f3ff', color: '#7c3aed' }}>
+                      <BarChart3 size={16} />
+                    </div>
+                    <div className="act-details-v7">
+                      <p>Résultat net : {financialData.netResult.toLocaleString()} CHF</p>
+                      <span>Comptabilité</span>
+                    </div>
+                  </div>
+                </div>
+                <button className="view-all-btn" onClick={() => navigate('/hub-financier')}>
+                  Historique complet
+                </button>
               </div>
-              <button className="view-all-btn">Historique complet</button>
-            </div>
 
-            <div className="team-status-v7">
-               <div className="section-header">
-                 <h3>Équipe Active</h3>
-                 <span className="online-count">12 en ligne</span>
-               </div>
-               <div className="team-avatars-v7">
-                 {[1, 2, 3, 4, 5].map(i => (
-                   <div key={i} className="avatar-v7" />
-                 ))}
-                 <div className="avatar-more-v7">+7</div>
-               </div>
+              <div className="team-status-v7">
+                <div className="section-header">
+                  <h3>Effectifs</h3>
+                  <span className="online-count">{userStats.total} au total</span>
+                </div>
+                <div className="team-stats-v7">
+                  <div className="team-stat-row" onClick={() => navigate('/rh')} style={{ cursor: 'pointer' }}>
+                    <span className="team-stat-label">Admins</span>
+                    <span className="team-stat-value">{userStats.admins}</span>
+                  </div>
+                  <div className="team-stat-row" onClick={() => navigate('/hub-soignants')} style={{ cursor: 'pointer' }}>
+                    <span className="team-stat-label">Soignants</span>
+                    <span className="team-stat-value">{userStats.staff}</span>
+                  </div>
+                  <div className="team-stat-row" onClick={() => navigate('/hub-soignants')} style={{ cursor: 'pointer' }}>
+                    <span className="team-stat-label">Infirmiers</span>
+                    <span className="team-stat-value">{userStats.nurses}</span>
+                  </div>
+                  <div className="team-stat-row" onClick={() => navigate('/rh')} style={{ cursor: 'pointer' }}>
+                    <span className="team-stat-label">Employés</span>
+                    <span className="team-stat-value">{userStats.employees}</span>
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
+        )}
       </div>
     </Layout>
   );

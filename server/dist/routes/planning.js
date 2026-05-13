@@ -7,6 +7,7 @@ const planning_controller_1 = require("../controllers/planning.controller");
 const router = (0, express_1.Router)();
 const prisma = new client_1.PrismaClient();
 router.post('/planning-data', auth_1.authenticateJWT, planning_controller_1.getPlanningData);
+router.post('/save-changes', auth_1.authenticateJWT, planning_controller_1.savePlanningChanges);
 // Get all staff members
 router.get('/staff', auth_1.authenticateJWT, async (req, res) => {
     try {

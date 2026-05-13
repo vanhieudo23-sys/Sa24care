@@ -11,9 +11,11 @@ import {
   Camera, Heart, X, Save, LogOut,
   Activity, Thermometer, Droplets, Search,
   ArrowRightLeft, User, Users, Shield, Mail, Palette,
-  Briefcase, FileText, GraduationCap, Calendar, Phone, MapPin, Clock
+  Briefcase, FileText, GraduationCap, Calendar, Phone, MapPin, Clock,
+  Languages
 } from 'lucide-react';
 import ThemeSelector from '../components/ThemeSelector';
+import Translator from '../components/Translator';
 import { useStaffPlanning } from '../context/StaffPlanningContext';
 import { useAuthContext } from '../context/AuthContext';
 import type { PrestationWithTracking } from '../types';
@@ -30,7 +32,7 @@ const DashboardSoignant: React.FC<{ noLayout?: boolean; excludedEmployeeIds?: st
 
   const handleLogout = () => { logout(); navigate('/login'); };
 
-  const [activeTab, setActiveTab] = useState<'tournee' | 'equipe'>('tournee');
+  const [activeTab, setActiveTab] = useState<'tournee' | 'equipe' | 'traducteur'>('tournee');
   const [showProfile, setShowProfile] = useState(false);
 
   const visibleCaregivers = useMemo(() => {
@@ -247,6 +249,10 @@ const DashboardSoignant: React.FC<{ noLayout?: boolean; excludedEmployeeIds?: st
           <Users size={22} />
           Équipe
         </button>
+        <button className={`cf-pill-btn ${activeTab === 'traducteur' ? 'active' : ''}`} onClick={() => setActiveTab('traducteur')}>
+          <Languages size={22} />
+          Traducteur
+        </button>
       </nav>
 
       {/* Tournée content */}
@@ -304,6 +310,11 @@ const DashboardSoignant: React.FC<{ noLayout?: boolean; excludedEmployeeIds?: st
         <div className="ds-equipe-embed">
           <PlanningPrestations noLayout hideActions externalDate={new Date()} />
         </div>
+      )}
+
+      {/* Traducteur content */}
+      {activeTab === 'traducteur' && (
+        <Translator />
       )}
 
 

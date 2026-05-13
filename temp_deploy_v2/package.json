@@ -1,0 +1,60 @@
+{
+  "name": "sa24care",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:server": "cd server && npm install && npx tsc",
+    "start": "node server.cjs",
+    "start:prod": "pm2 start ecosystem.config.cjs --env production",
+    "stop:prod": "pm2 stop ecosystem.config.cjs",
+    "logs:prod": "pm2 logs sa24care-prod",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "postinstall": "npm install --prefix server && npx prisma generate --schema=./server/prisma/schema.prisma && npm run build && npm run build:server"
+  },
+  "dependencies": {
+    "axios": "^1.15.0",
+    "date-fns": "^4.1.0",
+    "framer-motion": "^12.38.0",
+    "lucide-react": "^1.8.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.14.1",
+    "jspdf": "^2.5.1",
+    "jspdf-autotable": "^3.8.2",
+    "html2canvas": "^1.4.1",
+    "express": "^4.18.2",
+    "tesseract.js": "^5.1.0",
+    "recharts": "^2.12.0",
+    "clsx": "^2.1.0",
+    "tailwind-merge": "^2.2.0",
+    "@prisma/client": "^5.12.1",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.4",
+    "@types/node": "^24.12.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "eslint": "^9.39.4",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.5.2",
+    "globals": "^17.4.0",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.58.0",
+    "vite": "^8.0.4",
+    "prisma": "^5.12.1",
+    "tsx": "^4.7.1"
+  },
+  "prisma": {
+    "seed": "npx tsx server/prisma/seed.ts"
+  }
+}
